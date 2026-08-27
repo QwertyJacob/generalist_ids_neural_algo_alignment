@@ -1,0 +1,1770 @@
+{
+  "Neural Algorithmic Reasoning Velickovic Blundell": [
+    {
+      "paperId": "438a91dae6c0c7be7457055258699c0ccc40f43b",
+      "externalIds": {
+        "DBLP": "journals/corr/abs-2105-02761",
+        "PubMedCentral": "8276006",
+        "ArXiv": "2105.02761",
+        "DOI": "10.1016/j.patter.2021.100273",
+        "CorpusId": 233864602,
+        "PubMed": "34286298"
+      },
+      "publicationVenue": {
+        "id": "17bac89e-3dba-467a-b9d4-71e3baefb08b",
+        "name": "Patterns",
+        "type": "journal",
+        "issn": "2666-3899",
+        "url": "https://www.cell.com/patterns",
+        "alternate_urls": [
+          "https://www.sciencedirect.com/journal/patterns"
+        ]
+      },
+      "title": "Neural algorithmic reasoning",
+      "venue": "Patterns",
+      "year": 2021,
+      "openAccessPdf": {
+        "url": "http://www.cell.com/article/S2666389921000994/pdf",
+        "status": "GOLD",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2105.02761, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "3444569",
+          "name": "Petar Velickovic"
+        },
+        {
+          "authorId": "1723876",
+          "name": "C. Blundell"
+        }
+      ],
+      "abstract": "We present neural algorithmic reasoning\u2014the art of building neural networks that are able to execute algorithmic computation\u2014and provide our opinion on its transformative potential for running classical algorithms on inputs previously considered inaccessible to them."
+    },
+    {
+      "paperId": "487ca567a0f2e3ef4ea11c1deccbd2312b2f46be",
+      "externalIds": {
+        "ArXiv": "2103.01043",
+        "DBLP": "journals/corr/abs-2103-01043",
+        "CorpusId": 232092653
+      },
+      "publicationVenue": {
+        "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+        "name": "arXiv.org",
+        "alternate_names": [
+          "ArXiv"
+        ],
+        "issn": "2331-8422",
+        "url": "https://arxiv.org"
+      },
+      "title": "Persistent Message Passing",
+      "venue": "arXiv.org",
+      "year": 2021,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2103.01043, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "1679743",
+          "name": "Heiko Strathmann"
+        },
+        {
+          "authorId": "39393520",
+          "name": "M. Barekatain"
+        },
+        {
+          "authorId": "1723876",
+          "name": "C. Blundell"
+        },
+        {
+          "authorId": "3444569",
+          "name": "Petar Velickovic"
+        }
+      ],
+      "abstract": "Graph neural networks (GNNs) are a powerful inductive bias for modelling algorithmic reasoning procedures and data structures. Their prowess was mainly demonstrated on tasks featuring Markovian dynamics, where querying any associated data structure depends only on its latest state. For many tasks of interest, however, it may be highly beneficial to support efficient data structure queries dependent on previous states. This requires tracking the data structure's evolution through time, placing significant pressure on the GNN's latent representations. We introduce Persistent Message Passing (PMP), a mechanism which endows GNNs with capability of querying past state by explicitly persisting it: rather than overwriting node representations, it creates new nodes whenever required. PMP generalises out-of-distribution to more than 2x larger test inputs on dynamic temporal range queries, significantly outperforming GNNs which overwrite states."
+    },
+    {
+      "paperId": "1d6ca8d8401e14bbb764d35ba13a9505af0dcc2f",
+      "externalIds": {
+        "DBLP": "journals/tmlr/Klindt23",
+        "CorpusId": 258765695
+      },
+      "publicationVenue": null,
+      "title": "Controlling Neural Network Smoothness for Neural Algorithmic Reasoning",
+      "venue": "Trans. Mach. Learn. Res.",
+      "year": 2023,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://openreview.net/forum?id=JnsGy9uWtI, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2307009631",
+          "name": "D. Klindt"
+        }
+      ],
+      "abstract": null
+    },
+    {
+      "paperId": "50125145b0e4cfe42fc9b15822f1b3b0a5f978cc",
+      "externalIds": {
+        "DBLP": "journals/corr/abs-2409-07154",
+        "ArXiv": "2409.07154",
+        "DOI": "10.48550/arXiv.2409.07154",
+        "CorpusId": 272593536
+      },
+      "publicationVenue": {
+        "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+        "name": "arXiv.org",
+        "alternate_names": [
+          "ArXiv"
+        ],
+        "issn": "2331-8422",
+        "url": "https://arxiv.org"
+      },
+      "title": "Recurrent Aggregators in Neural Algorithmic Reasoning",
+      "venue": "arXiv.org",
+      "year": 2024,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2409.07154, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2400638369",
+          "name": "Kai Xu"
+        },
+        {
+          "authorId": "2261482840",
+          "name": "Petar Veli\u010dkovi\u0107"
+        }
+      ],
+      "abstract": "Neural algorithmic reasoning (NAR) is an emerging field that seeks to design neural networks that mimic classical algorithmic computations. Today, graph neural networks (GNNs) are widely used in neural algorithmic reasoners due to their message passing framework and permutation equivariance. In this extended abstract, we challenge this design choice, and replace the equivariant aggregation function with a recurrent neural network. While seemingly counter-intuitive, this approach has appropriate grounding when nodes have a natural ordering -- and this is the case frequently in established reasoning benchmarks like CLRS-30. Indeed, our recurrent NAR (RNAR) model performs very strongly on such tasks, while handling many others gracefully. A notable achievement of RNAR is its decisive state-of-the-art result on the Heapsort and Quickselect tasks, both deemed as a significant challenge for contemporary neural algorithmic reasoners -- especially the latter, where RNAR achieves a mean micro-F1 score of 87%."
+    },
+    {
+      "paperId": "dcf3caaf797f4496241c7375c0e8ede8cc5616f1",
+      "externalIds": {
+        "ArXiv": "2211.01980",
+        "DBLP": "journals/corr/abs-2211-01980",
+        "DOI": "10.48550/arXiv.2211.01980",
+        "CorpusId": 253265173
+      },
+      "publicationVenue": {
+        "id": "d9720b90-d60b-48bc-9df8-87a30b9a60dd",
+        "name": "Neural Information Processing Systems",
+        "type": "conference",
+        "alternate_names": [
+          "Neural Inf Process Syst",
+          "NeurIPS",
+          "NIPS"
+        ],
+        "url": "http://neurips.cc/"
+      },
+      "title": "Learning to Configure Computer Networks with Neural Algorithmic Reasoning",
+      "venue": "Neural Information Processing Systems",
+      "year": 2022,
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2211.01980",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2211.01980, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2150869869",
+          "name": "Luca Beurer-Kellner"
+        },
+        {
+          "authorId": "1736447",
+          "name": "Martin T. Vechev"
+        },
+        {
+          "authorId": "2562998",
+          "name": "Laurent Vanbever"
+        },
+        {
+          "authorId": "3444569",
+          "name": "Petar Velickovic"
+        }
+      ],
+      "abstract": "We present a new method for scaling automatic configuration of computer networks. The key idea is to relax the computationally hard search problem of finding a configuration that satisfies a given specification into an approximate objective amenable to learning-based techniques. Based on this idea, we train a neural algorithmic model which learns to generate configurations likely to (fully or partially) satisfy a given specification under existing routing protocols. By relaxing the rigid satisfaction guarantees, our approach (i) enables greater flexibility: it is protocol-agnostic, enables cross-protocol reasoning, and does not depend on hardcoded rules; and (ii) finds configurations for much larger computer networks than previously possible. Our learned synthesizer is up to 490x faster than state-of-the-art SMT-based methods, while producing configurations which on average satisfy more than 93% of the provided requirements."
+    }
+  ],
+  "The CLRS Algorithmic Reasoning Benchmark": [
+    {
+      "paperId": "9332dd9afa389d8d273e1713a6e1ca98797c6e5f",
+      "externalIds": {
+        "DBLP": "journals/corr/abs-2205-15659",
+        "ArXiv": "2205.15659",
+        "DOI": "10.48550/arXiv.2205.15659",
+        "CorpusId": 249210177
+      },
+      "publicationVenue": {
+        "id": "fc0a208c-acb7-47dc-a0d4-af8190e21d29",
+        "name": "International Conference on Machine Learning",
+        "type": "conference",
+        "alternate_names": [
+          "ICML",
+          "Int Conf Mach Learn"
+        ],
+        "url": "https://icml.cc/"
+      },
+      "title": "The CLRS Algorithmic Reasoning Benchmark",
+      "venue": "International Conference on Machine Learning",
+      "year": 2022,
+      "openAccessPdf": {
+        "url": "http://arxiv.org/pdf/2205.15659",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2205.15659, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "1742197495",
+          "name": "Petar Velivckovi'c"
+        },
+        {
+          "authorId": "36045539",
+          "name": "Adri\u00e0 Puigdom\u00e8nech Badia"
+        },
+        {
+          "authorId": "2508525",
+          "name": "D. Budden"
+        },
+        {
+          "authorId": "1996134",
+          "name": "Razvan Pascanu"
+        },
+        {
+          "authorId": "4194027",
+          "name": "Andrea Banino"
+        },
+        {
+          "authorId": "1798558",
+          "name": "Mikhail Dashevskiy"
+        },
+        {
+          "authorId": "2315504",
+          "name": "R. Hadsell"
+        },
+        {
+          "authorId": "1723876",
+          "name": "C. Blundell"
+        }
+      ],
+      "abstract": "Learning representations of algorithms is an emerging area of machine learning, seeking to bridge concepts from neural networks with classical algorithms. Several important works have investigated whether neural networks can effectively reason like algorithms, typically by learning to execute them. The common trend in the area, however, is to generate targeted kinds of algorithmic data to evaluate specific hypotheses, making results hard to transfer across publications, and increasing the barrier of entry. To consolidate progress and work towards unified evaluation, we propose the CLRS Algorithmic Reasoning Benchmark, covering classical algorithms from the Introduction to Algorithms textbook. Our benchmark spans a variety of algorithmic reasoning procedures, including sorting, searching, dynamic programming, graph algorithms, string algorithms and geometric algorithms. We perform extensive experiments to demonstrate how several popular algorithmic reasoning baselines perform on these tasks, and consequently, highlight links to several open challenges. Our library is readily available at https://github.com/deepmind/clrs."
+    },
+    {
+      "paperId": "de673c0967831cc6b24e6d299ee4ac37c262b129",
+      "externalIds": {
+        "DBLP": "journals/corr/abs-2406-04229",
+        "ArXiv": "2406.04229",
+        "DOI": "10.48550/arXiv.2406.04229",
+        "CorpusId": 270285552
+      },
+      "publicationVenue": {
+        "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+        "name": "arXiv.org",
+        "alternate_names": [
+          "ArXiv"
+        ],
+        "issn": "2331-8422",
+        "url": "https://arxiv.org"
+      },
+      "title": "The CLRS-Text Algorithmic Reasoning Language Benchmark",
+      "venue": "arXiv.org",
+      "year": 2024,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.04229, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "72361999",
+          "name": "L. Markeeva"
+        },
+        {
+          "authorId": "2294875611",
+          "name": "Sean McLeish"
+        },
+        {
+          "authorId": "6675568",
+          "name": "Borja Ibarz"
+        },
+        {
+          "authorId": "2304952757",
+          "name": "Wilfried Bounsi"
+        },
+        {
+          "authorId": "2304951894",
+          "name": "Olga Kozlova"
+        },
+        {
+          "authorId": "1492155662",
+          "name": "Alex Vitvitskyi"
+        },
+        {
+          "authorId": "2279830503",
+          "name": "Charles Blundell"
+        },
+        {
+          "authorId": "2294872863",
+          "name": "Tom Goldstein"
+        },
+        {
+          "authorId": "102604362",
+          "name": "Avi Schwarzschild"
+        },
+        {
+          "authorId": "1742197495",
+          "name": "Petar Velivckovi'c"
+        }
+      ],
+      "abstract": "Eliciting reasoning capabilities from language models (LMs) is a critical direction on the path towards building intelligent systems. Most recent studies dedicated to reasoning focus on out-of-distribution performance on procedurally-generated synthetic benchmarks, bespoke-built to evaluate specific skills only. This trend makes results hard to transfer across publications, slowing down progress. Three years ago, a similar issue was identified and rectified in the field of neural algorithmic reasoning, with the advent of the CLRS benchmark. CLRS is a dataset generator comprising graph execution traces of classical algorithms from the Introduction to Algorithms textbook. Inspired by this, we propose CLRS-Text -- a textual version of these algorithmic traces. Out of the box, CLRS-Text is capable of procedurally generating trace data for thirty diverse, challenging algorithmic tasks across any desirable input distribution, while offering a standard pipeline in which any additional algorithmic tasks may be created in the benchmark. We fine-tune and evaluate various LMs as generalist executors on this benchmark, validating prior work and revealing a novel, interesting challenge for the LM reasoning community. Our code is available at https://github.com/google-deepmind/clrs/tree/master/clrs/_src/clrs_text."
+    },
+    {
+      "paperId": "69d09faace0c2da9f23fc161d4e416e63316dfcb",
+      "externalIds": {
+        "DBLP": "journals/corr/abs-2309-12253",
+        "ArXiv": "2309.12253",
+        "DOI": "10.48550/arXiv.2309.12253",
+        "CorpusId": 262083987
+      },
+      "publicationVenue": {
+        "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+        "name": "arXiv.org",
+        "alternate_names": [
+          "ArXiv"
+        ],
+        "issn": "2331-8422",
+        "url": "https://arxiv.org"
+      },
+      "title": "SALSA-CLRS: A Sparse and Scalable Benchmark for Algorithmic Reasoning",
+      "venue": "arXiv.org",
+      "year": 2023,
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2309.12253",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2309.12253, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2305481379",
+          "name": "Julian Minder"
+        },
+        {
+          "authorId": "2083572783",
+          "name": "Florian Gr\u00f6tschla"
+        },
+        {
+          "authorId": "2192056653",
+          "name": "Jo\u00ebl Mathys"
+        },
+        {
+          "authorId": "2075356250",
+          "name": "R. Wattenhofer"
+        }
+      ],
+      "abstract": "We introduce an extension to the CLRS algorithmic learning benchmark, prioritizing scalability and the utilization of sparse representations. Many algorithms in CLRS require global memory or information exchange, mirrored in its execution model, which constructs fully connected (not sparse) graphs based on the underlying problem. Despite CLRS's aim of assessing how effectively learned algorithms can generalize to larger instances, the existing execution model becomes a significant constraint due to its demanding memory requirements and runtime (hard to scale). However, many important algorithms do not demand a fully connected graph; these algorithms, primarily distributed in nature, align closely with the message-passing paradigm employed by Graph Neural Networks. Hence, we propose SALSA-CLRS, an extension of the current CLRS benchmark specifically with scalability and sparseness in mind. Our approach includes adapted algorithms from the original CLRS benchmark and introduces new problems from distributed and randomized algorithms. Moreover, we perform a thorough empirical evaluation of our benchmark. Code is publicly available at https://github.com/jkminder/SALSA-CLRS."
+    },
+    {
+      "paperId": "5c194eaad1291ffb80872a666c05fbc6951d2d51",
+      "externalIds": {
+        "DBLP": "conf/iclr/BohdeLSJ24",
+        "ArXiv": "2403.04929",
+        "DOI": "10.48550/arXiv.2403.04929",
+        "CorpusId": 268296896
+      },
+      "publicationVenue": {
+        "id": "939c6e1d-0d17-4d6e-8a82-66d960df0e40",
+        "name": "International Conference on Learning Representations",
+        "type": "conference",
+        "alternate_names": [
+          "Int Conf Learn Represent",
+          "ICLR"
+        ],
+        "url": "https://iclr.cc/"
+      },
+      "title": "On the Markov Property of Neural Algorithmic Reasoning: Analyses and Methods",
+      "venue": "International Conference on Learning Representations",
+      "year": 2024,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.04929, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2223648322",
+          "name": "Montgomery Bohde"
+        },
+        {
+          "authorId": "38813990",
+          "name": "Meng Liu"
+        },
+        {
+          "authorId": "2223648674",
+          "name": "Alexandra Saxton"
+        },
+        {
+          "authorId": "2265639861",
+          "name": "Shuiwang Ji"
+        }
+      ],
+      "abstract": "Neural algorithmic reasoning is an emerging research direction that endows neural networks with the ability to mimic algorithmic executions step-by-step. A common paradigm in existing designs involves the use of historical embeddings in predicting the results of future execution steps. Our observation in this work is that such historical dependence intrinsically contradicts the Markov nature of algorithmic reasoning tasks. Based on this motivation, we present our ForgetNet, which does not use historical embeddings and thus is consistent with the Markov nature of the tasks. To address challenges in training ForgetNet at early stages, we further introduce G-ForgetNet, which uses a gating mechanism to allow for the selective integration of historical embeddings. Such an enhanced capability provides valuable computational pathways during the model's early training phase. Our extensive experiments, based on the CLRS-30 algorithmic reasoning benchmark, demonstrate that both ForgetNet and G-ForgetNet achieve better generalization capability than existing methods. Furthermore, we investigate the behavior of the gating mechanism, highlighting its degree of alignment with our intuitions and its effectiveness for robust performance."
+    },
+    {
+      "paperId": "d4a8a61fdf42c3f8d53703b692a41b51c5ff5be0",
+      "externalIds": {
+        "DBLP": "conf/nips/GeorgievWBL24",
+        "ArXiv": "2410.15059",
+        "DOI": "10.48550/arXiv.2410.15059",
+        "CorpusId": 273501659
+      },
+      "publicationVenue": {
+        "id": "d9720b90-d60b-48bc-9df8-87a30b9a60dd",
+        "name": "Neural Information Processing Systems",
+        "type": "conference",
+        "alternate_names": [
+          "Neural Inf Process Syst",
+          "NeurIPS",
+          "NIPS"
+        ],
+        "url": "http://neurips.cc/"
+      },
+      "title": "Deep Equilibrium Algorithmic Reasoning",
+      "venue": "Neural Information Processing Systems",
+      "year": 2024,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.15059, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "1713791843",
+          "name": "Dobrik Georgiev"
+        },
+        {
+          "authorId": "143881580",
+          "name": "JJ Wilson"
+        },
+        {
+          "authorId": "2330243624",
+          "name": "Davide Buffelli"
+        },
+        {
+          "authorId": "2283768451",
+          "name": "Pietro Li\u00f3"
+        }
+      ],
+      "abstract": "Neural Algorithmic Reasoning (NAR) research has demonstrated that graph neural networks (GNNs) could learn to execute classical algorithms. However, most previous approaches have always used a recurrent architecture, where each iteration of the GNN matches an iteration of the algorithm. In this paper we study neurally solving algorithms from a different perspective: since the algorithm's solution is often an equilibrium, it is possible to find the solution directly by solving an equilibrium equation. Our approach requires no information on the ground-truth number of steps of the algorithm, both during train and test time. Furthermore, the proposed method improves the performance of GNNs on executing algorithms and is a step towards speeding up existing NAR models. Our empirical evidence, leveraging algorithms from the CLRS-30 benchmark, validates that one can train a network to solve algorithmic problems by directly finding the equilibrium. We discuss the practical implementation of such models and propose regularisations to improve the performance of these equilibrium reasoners."
+    }
+  ],
+  "Geometric Deep Learning Grids Groups Graphs Geodesics and Gauges": [
+    {
+      "paperId": "14014c024674991149f3ecf9314c93f7e029ef1a",
+      "externalIds": {
+        "ArXiv": "2104.13478",
+        "DBLP": "journals/corr/abs-2104-13478",
+        "CorpusId": 233423603
+      },
+      "publicationVenue": {
+        "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+        "name": "arXiv.org",
+        "alternate_names": [
+          "ArXiv"
+        ],
+        "issn": "2331-8422",
+        "url": "https://arxiv.org"
+      },
+      "title": "Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges",
+      "venue": "arXiv.org",
+      "year": 2021,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2104.13478, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "1732570",
+          "name": "M. Bronstein"
+        },
+        {
+          "authorId": "143627859",
+          "name": "Joan Bruna"
+        },
+        {
+          "authorId": "2056266",
+          "name": "Taco Cohen"
+        },
+        {
+          "authorId": "1742197495",
+          "name": "Petar Velivckovi'c"
+        }
+      ],
+      "abstract": "The last decade has witnessed an experimental revolution in data science and machine learning, epitomised by deep learning methods. Indeed, many high-dimensional learning tasks previously thought to be beyond reach -- such as computer vision, playing Go, or protein folding -- are in fact feasible with appropriate computational scale. Remarkably, the essence of deep learning is built from two simple algorithmic principles: first, the notion of representation or feature learning, whereby adapted, often hierarchical, features capture the appropriate notion of regularity for each task, and second, learning by local gradient-descent type methods, typically implemented as backpropagation. While learning generic functions in high dimensions is a cursed estimation problem, most tasks of interest are not generic, and come with essential pre-defined regularities arising from the underlying low-dimensionality and structure of the physical world. This text is concerned with exposing these regularities through unified geometric principles that can be applied throughout a wide spectrum of applications. Such a 'geometric unification' endeavour, in the spirit of Felix Klein's Erlangen Program, serves a dual purpose: on one hand, it provides a common mathematical framework to study the most successful neural network architectures, such as CNNs, RNNs, GNNs, and Transformers. On the other hand, it gives a constructive procedure to incorporate prior physical knowledge into neural architectures and provide principled way to build future architectures yet to be invented."
+    }
+  ],
+  "Group Equivariant Convolutional Networks Cohen Welling": [
+    {
+      "paperId": "fafcaf5ca3fab8dc4fad15c2391c0fdb4a7dc005",
+      "externalIds": {
+        "DBLP": "conf/iclr/Janvier23",
+        "ArXiv": "1602.07576",
+        "MAG": "2952054889",
+        "CorpusId": 609898
+      },
+      "publicationVenue": {
+        "id": "fc0a208c-acb7-47dc-a0d4-af8190e21d29",
+        "name": "International Conference on Machine Learning",
+        "type": "conference",
+        "alternate_names": [
+          "ICML",
+          "Int Conf Mach Learn"
+        ],
+        "url": "https://icml.cc/"
+      },
+      "title": "Group Equivariant Convolutional Networks",
+      "venue": "International Conference on Machine Learning",
+      "year": 2016,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1602.07576, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2056266",
+          "name": "Taco Cohen"
+        },
+        {
+          "authorId": "1678311",
+          "name": "M. Welling"
+        }
+      ],
+      "abstract": "We introduce Group equivariant Convolutional Neural Networks (G-CNNs), a natural generalization of convolutional neural networks that reduces sample complexity by exploiting symmetries. G-CNNs use G-convolutions, a new type of layer that enjoys a substantially higher degree of weight sharing than regular convolution layers. G-convolutions increase the expressive capacity of the network without increasing the number of parameters. Group convolution layers are easy to use and can be implemented with negligible computational overhead for discrete groups generated by translations, reflections and rotations. G-CNNs achieve state of the art results on CI- FAR10 and rotated MNIST."
+    },
+    {
+      "paperId": "06771c59b08bec9a7fb344d7d9eac80269258407",
+      "externalIds": {
+        "ArXiv": "1807.00583",
+        "DBLP": "journals/corr/abs-1807-00583",
+        "MAG": "2811216304",
+        "CorpusId": 49559896
+      },
+      "publicationVenue": {
+        "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+        "name": "arXiv.org",
+        "alternate_names": [
+          "ArXiv"
+        ],
+        "issn": "2331-8422",
+        "url": "https://arxiv.org"
+      },
+      "title": "Sample Efficient Semantic Segmentation using Rotation Equivariant Convolutional Networks",
+      "venue": "arXiv.org",
+      "year": 2018,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1807.00583, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "14327727",
+          "name": "J. Linmans"
+        },
+        {
+          "authorId": "46258792",
+          "name": "Jim Winkens"
+        },
+        {
+          "authorId": "46221215",
+          "name": "Bastiaan S. Veeling"
+        },
+        {
+          "authorId": "2056266",
+          "name": "Taco Cohen"
+        },
+        {
+          "authorId": "1678311",
+          "name": "M. Welling"
+        }
+      ],
+      "abstract": "We propose a semantic segmentation model that exploits rotation and reflection symmetries. We demonstrate significant gains in sample efficiency due to increased weight sharing, as well as improvements in robustness to symmetry transformations. The group equivariant CNN framework is extended for segmentation by introducing a new equivariant (G->Z2)-convolution that transforms feature maps on a group to planar feature maps. Also, equivariant transposed convolution is formulated for up-sampling in an encoder-decoder network. To demonstrate improvements in sample efficiency we evaluate on multiple data regimes of a rotation-equivariant segmentation task: cancer metastases detection in histopathology images. We further show the effectiveness of exploiting more symmetries by varying the size of the group."
+    },
+    {
+      "paperId": "e3e3898502c9d64e1f78a567b737dc0048c03500",
+      "externalIds": {
+        "MAG": "2909320927",
+        "CorpusId": 51948088
+      },
+      "publicationVenue": null,
+      "title": "Improved Semantic Segmentation for Histopathology using Rotation Equivariant Convolutional Networks",
+      "venue": "",
+      "year": 2018,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://openreview.net/pdf?id=SyXbz1hiM, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "46258792",
+          "name": "Jim Winkens"
+        },
+        {
+          "authorId": "14327727",
+          "name": "J. Linmans"
+        },
+        {
+          "authorId": "46221215",
+          "name": "Bastiaan S. Veeling"
+        },
+        {
+          "authorId": "2056266",
+          "name": "Taco Cohen"
+        },
+        {
+          "authorId": "1678311",
+          "name": "M. Welling"
+        }
+      ],
+      "abstract": null
+    },
+    {
+      "paperId": "071d21328297d3212901fd67a0f6b2a0f2b472fa",
+      "externalIds": {
+        "ArXiv": "2301.03019",
+        "DBLP": "journals/corr/abs-2301-03019",
+        "DOI": "10.48550/arXiv.2301.03019",
+        "CorpusId": 255546579
+      },
+      "publicationVenue": {
+        "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+        "name": "arXiv.org",
+        "alternate_names": [
+          "ArXiv"
+        ],
+        "issn": "2331-8422",
+        "url": "https://arxiv.org"
+      },
+      "title": "Equivariant and Steerable Neural Networks: A review with special emphasis on the symmetric group",
+      "venue": "arXiv.org",
+      "year": 2023,
+      "openAccessPdf": {
+        "url": "http://arxiv.org/pdf/2301.03019",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2301.03019, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2199848118",
+          "name": "Patrick Kr\u00fcger"
+        },
+        {
+          "authorId": "1765041",
+          "name": "H. Gottschalk"
+        }
+      ],
+      "abstract": "Convolutional neural networks revolutionized computer vision and na-trual language processing. Their e\ufb03ciency, as compared to fully connected neural networks, has its origin in the architecture, where convolutions re\ufb02ect the translation invariance in space and time in pattern or speech recognition tasks. Recently, Cohen and Welling have put this in the broader perspective of invariance under symmetry groups, which leads to the concept of group equivaiant neural networks and more generally steerable neural networks. In this article, we review the architecture of such networks including equivariant layers and \ufb01lter banks, activation with capsules and group pooling. We apply this formalism to the symmetric group, for which we work out a number of details on representations and capsules that are not found in the literature."
+    },
+    {
+      "paperId": "cb45a662232899abe38817f918660ce0fb2be37b",
+      "externalIds": {
+        "DBLP": "conf/icml/CohenWKW19",
+        "MAG": "2962748579",
+        "ArXiv": "1902.04615",
+        "CorpusId": 61153622
+      },
+      "publicationVenue": {
+        "id": "fc0a208c-acb7-47dc-a0d4-af8190e21d29",
+        "name": "International Conference on Machine Learning",
+        "type": "conference",
+        "alternate_names": [
+          "ICML",
+          "Int Conf Mach Learn"
+        ],
+        "url": "https://icml.cc/"
+      },
+      "title": "Gauge Equivariant Convolutional Networks and the Icosahedral CNN",
+      "venue": "International Conference on Machine Learning",
+      "year": 2019,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1902.04615, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2056266",
+          "name": "Taco Cohen"
+        },
+        {
+          "authorId": "47927975",
+          "name": "Maurice Weiler"
+        },
+        {
+          "authorId": "3103994",
+          "name": "Berkay Kicanaoglu"
+        },
+        {
+          "authorId": "2238638174",
+          "name": "Max Welling"
+        }
+      ],
+      "abstract": "The principle of equivariance to symmetry transformations enables a theoretically grounded approach to neural network architecture design. Equivariant networks have shown excellent performance and data efficiency on vision and medical imaging problems that exhibit symmetries. Here we show how this principle can be extended beyond global symmetries to local gauge transformations. This enables the development of a very general class of convolutional neural networks on manifolds that depend only on the intrinsic geometry, and which includes many popular methods from equivariant and geometric deep learning. We implement gauge equivariant CNNs for signals defined on the surface of the icosahedron, which provides a reasonable approximation of the sphere. By choosing to work with this very regular manifold, we are able to implement the gauge equivariant convolution using a single conv2d call, making it a highly scalable and practical alternative to Spherical CNNs. Using this method, we demonstrate substantial improvements over previous methods on the task of segmenting omnidirectional images and global climate patterns."
+    }
+  ],
+  "Emergent Symbols through Binding in External Memory ESBN": [
+    {
+      "paperId": "c4791fe1dc9c17bb939c18ac6d9b3ab819661a96",
+      "externalIds": {
+        "DBLP": "journals/corr/abs-2012-14601",
+        "ArXiv": "2012.14601",
+        "CorpusId": 229924317
+      },
+      "publicationVenue": {
+        "id": "939c6e1d-0d17-4d6e-8a82-66d960df0e40",
+        "name": "International Conference on Learning Representations",
+        "type": "conference",
+        "alternate_names": [
+          "Int Conf Learn Represent",
+          "ICLR"
+        ],
+        "url": "https://iclr.cc/"
+      },
+      "title": "Emergent Symbols through Binding in External Memory",
+      "venue": "International Conference on Learning Representations",
+      "year": 2020,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2012.14601, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2061175712",
+          "name": "Taylor W. Webb"
+        },
+        {
+          "authorId": "1679580951",
+          "name": "I. Sinha"
+        },
+        {
+          "authorId": "153564781",
+          "name": "Jonathan D. Cohen"
+        }
+      ],
+      "abstract": "A key aspect of human intelligence is the ability to infer abstract rules directly from high-dimensional sensory data, and to do so given only a limited amount of training experience. Deep neural network algorithms have proven to be a powerful tool for learning directly from high-dimensional data, but currently lack this capacity for data-efficient induction of abstract rules, leading some to argue that symbol-processing mechanisms will be necessary to account for this capacity. In this work, we take a step toward bridging this gap by introducing the Emergent Symbol Binding Network (ESBN), a recurrent network augmented with an external memory that enables a form of variable-binding and indirection. This binding mechanism allows symbol-like representations to emerge through the learning process without the need to explicitly incorporate symbol-processing machinery, enabling the ESBN to learn rules in a manner that is abstracted away from the particular entities to which those rules apply. Across a series of tasks, we show that this architecture displays nearly perfect generalization of learned rules to novel entities given only a limited number of training examples, and outperforms a number of other competitive neural network architectures."
+    },
+    {
+      "paperId": "177c9093a7af02426e6f401cac3494184fb1cef7",
+      "externalIds": {
+        "DBLP": "conf/nesy/CarzanigaHSR23",
+        "CorpusId": 259503453
+      },
+      "publicationVenue": {
+        "id": "b4a969d6-1ca3-4d4c-8eaf-07dac57ce0fa",
+        "name": "International Workshop on Neural-Symbolic Learning and Reasoning",
+        "type": "conference",
+        "alternate_names": [
+          "NeSy",
+          "Int Workshop Neural-symbolic Learn Reason",
+          "International Workshop Neural-Symbolic Learning and Reasoning"
+        ]
+      },
+      "title": "VSA-based Positional Encoding Can Replace Recurrent Networks in Emergent Symbol Binding",
+      "venue": "International Workshop on Neural-Symbolic Learning and Reasoning",
+      "year": 2023,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://ceur-ws.org/Vol-3432/paper27.pdf, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "1767652990",
+          "name": "F. Carzaniga"
+        },
+        {
+          "authorId": "50828564",
+          "name": "Michael Hersche"
+        },
+        {
+          "authorId": "145813530",
+          "name": "Kaspar Anton Schindler"
+        },
+        {
+          "authorId": "145044221",
+          "name": "Abbas Rahimi"
+        }
+      ],
+      "abstract": null
+    },
+    {
+      "paperId": "46b8378fdecc6b82928bb181f889242e8254b426",
+      "externalIds": {
+        "MAG": "3111493126",
+        "ArXiv": "2012.07172",
+        "DBLP": "journals/corr/abs-2012-07172",
+        "CorpusId": 229156161
+      },
+      "publicationVenue": {
+        "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+        "name": "arXiv.org",
+        "alternate_names": [
+          "ArXiv"
+        ],
+        "issn": "2331-8422",
+        "url": "https://arxiv.org"
+      },
+      "title": "A Memory-Augmented Neural Network Model of Abstract Rule Learning",
+      "venue": "arXiv.org",
+      "year": 2020,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2012.07172, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "1679580951",
+          "name": "I. Sinha"
+        },
+        {
+          "authorId": "2061175712",
+          "name": "Taylor W. Webb"
+        },
+        {
+          "authorId": "153564781",
+          "name": "Jonathan D. Cohen"
+        }
+      ],
+      "abstract": "Human intelligence is characterized by a remarkable ability to infer abstract rules from experience and apply these rules to novel domains. As such, designing neural network algorithms with this capacity is an important step toward the development of deep learning systems with more human-like intelligence. However, doing so is a major outstanding challenge, one that some argue will require neural networks to use explicit symbol-processing mechanisms. In this work, we focus on neural networks' capacity for arbitrary role-filler binding, the ability to associate abstract \"roles\" to context-specific \"fillers,\" which many have argued is an important mechanism underlying the ability to learn and apply rules abstractly. Using a simplified version of Raven's Progressive Matrices, a hallmark test of human intelligence, we introduce a sequential formulation of a visual problem-solving task that requires this form of binding. Further, we introduce the Emergent Symbol Binding Network (ESBN), a recurrent neural network model that learns to use an external memory as a binding mechanism. This mechanism enables symbol-like variable representations to emerge through the ESBN's training process without the need for explicit symbol-processing machinery. We empirically demonstrate that the ESBN successfully learns the underlying abstract rule structure of our task and perfectly generalizes this rule structure to novel fillers."
+    }
+  ],
+  "The relational bottleneck a general framework for structured learning": [],
+  "Abstractors Transformer Modules for Symbolic Message Passing and Relational Reasoning": [
+    {
+      "paperId": "d1edfcef3662c2aa9872f047593ecda8c8186284",
+      "externalIds": {
+        "DBLP": "journals/corr/abs-2304-00195",
+        "DOI": "10.48550/arXiv.2304.00195",
+        "CorpusId": 263895181
+      },
+      "publicationVenue": {
+        "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+        "name": "arXiv.org",
+        "alternate_names": [
+          "ArXiv"
+        ],
+        "issn": "2331-8422",
+        "url": "https://arxiv.org"
+      },
+      "title": "Abstractors: Transformer Modules for Symbolic Message Passing and Relational Reasoning",
+      "venue": "arXiv.org",
+      "year": 2023,
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2304.00195",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.48550/arXiv.2304.00195?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48550/arXiv.2304.00195, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2182913083",
+          "name": "Awni Altabaa"
+        },
+        {
+          "authorId": "2239195790",
+          "name": "Taylor Webb"
+        },
+        {
+          "authorId": "2239196981",
+          "name": "Jonathan D. Cohen"
+        },
+        {
+          "authorId": "2239195765",
+          "name": "John Lafferty"
+        }
+      ],
+      "abstract": null
+    }
+  ],
+  "Human-like systematic generalization through a meta-learning neural network Lake Baroni": [
+    {
+      "paperId": "dd4dfee7ad7a2ed179f9b2e80b83685b37661dbf",
+      "externalIds": {
+        "PubMedCentral": "10620072",
+        "DBLP": "journals/nature/LakeB23",
+        "DOI": "10.1038/s41586-023-06668-3",
+        "CorpusId": 264489248,
+        "PubMed": "37880371"
+      },
+      "publicationVenue": {
+        "id": "6c24a0a0-b07d-4d7b-a19b-fd09a3ed453a",
+        "name": "Nature",
+        "type": "journal",
+        "issn": "0028-0836",
+        "url": "https://www.nature.com/",
+        "alternate_urls": [
+          "http://www.nature.com/nature/",
+          "https://www.nature.com/nature/",
+          "http://www.nature.com/nature/archive/index.html"
+        ]
+      },
+      "title": "Human-like systematic generalization through a meta-learning neural network",
+      "venue": "Nature",
+      "year": 2023,
+      "openAccessPdf": {
+        "url": "https://www.nature.com/articles/s41586-023-06668-3.pdf",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10620072, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2373318",
+          "name": "B. Lake"
+        },
+        {
+          "authorId": "2261085515",
+          "name": "Marco Baroni"
+        }
+      ],
+      "abstract": "The meta-learning for compositionality approach achieves the systematicity and flexibility needed for human-like generalization. The power of human language and thought arises from systematic compositionality\u2014the algebraic ability to understand and produce novel combinations from known components. Fodor and Pylyshyn^ 1 famously argued that artificial neural networks lack this capacity and are therefore not viable models of the mind. Neural networks have advanced considerably in the years since, yet the systematicity challenge persists. Here we successfully address Fodor and Pylyshyn\u2019s challenge by providing evidence that neural networks can achieve human-like systematicity when optimized for their compositional skills. To do so, we introduce the meta-learning for compositionality (MLC) approach for guiding training through a dynamic stream of compositional tasks. To compare humans and machines, we conducted human behavioural experiments using an\u00a0instruction learning paradigm. After considering seven different models, we found that, in contrast to perfectly systematic but rigid probabilistic symbolic models, and perfectly flexible but unsystematic neural networks, only MLC achieves both the systematicity and flexibility needed for human-like generalization. MLC also advances the compositional skills of machine learning systems in several systematic generalization benchmarks. Our results show how a standard neural network architecture, optimized for its compositional skills, can mimic human systematic generalization in a head-to-head comparison."
+    },
+    {
+      "paperId": "9a97fc1008aea4c4ef923ef72588585b33fe6ae9",
+      "externalIds": {
+        "ArXiv": "2506.01820",
+        "DBLP": "journals/corr/abs-2506-01820",
+        "DOI": "10.48550/arXiv.2506.01820",
+        "CorpusId": 279120044
+      },
+      "publicationVenue": {
+        "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+        "name": "arXiv.org",
+        "alternate_names": [
+          "ArXiv"
+        ],
+        "issn": "2331-8422",
+        "url": "https://arxiv.org"
+      },
+      "title": "Fodor and Pylyshyn's Legacy - Still No Human-like Systematic Compositionality in Neural Networks",
+      "venue": "arXiv.org",
+      "year": 2025,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.01820, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2365041613",
+          "name": "Tim Nelson Woydt"
+        },
+        {
+          "authorId": "1387999893",
+          "name": "Moritz Willig"
+        },
+        {
+          "authorId": "2284666790",
+          "name": "Antonia W\u00fcst"
+        },
+        {
+          "authorId": "2219976807",
+          "name": "Lukas Helff"
+        },
+        {
+          "authorId": "2267915797",
+          "name": "Wolfgang Stammer"
+        },
+        {
+          "authorId": "2324453102",
+          "name": "Constantin A. Rothkopf"
+        },
+        {
+          "authorId": "2279279358",
+          "name": "Kristian Kersting"
+        }
+      ],
+      "abstract": "Strong meta-learning capabilities for systematic compositionality are emerging as an important skill for navigating the complex and changing tasks of today's world. However, in presenting models for robust adaptation to novel environments, it is important to refrain from making unsupported claims about the performance of meta-learning systems that ultimately do not stand up to scrutiny. While Fodor and Pylyshyn famously posited that neural networks inherently lack this capacity as they are unable to model compositional representations or structure-sensitive operations, and thus are not a viable model of the human mind, Lake and Baroni recently presented meta-learning as a pathway to compositionality. In this position paper, we critically revisit this claim and highlight limitations in the proposed meta-learning framework for compositionality. Our analysis shows that modern neural meta-learning systems can only perform such tasks, if at all, under a very narrow and restricted definition of a meta-learning setup. We therefore claim that `Fodor and Pylyshyn's legacy'persists, and to date, there is no human-like systematic compositionality learned in neural networks."
+    },
+    {
+      "paperId": "69df5b68fbf492341336b39b4cc9fcc74fff4d5f",
+      "externalIds": {
+        "DBLP": "conf/cogsci/RuisL22",
+        "ArXiv": "2202.10745",
+        "CorpusId": 247025691
+      },
+      "publicationVenue": {
+        "id": "9c06885c-ecb6-4a76-ba1e-fbad53521efd",
+        "name": "Annual Meeting of the Cognitive Science Society",
+        "type": "conference",
+        "alternate_names": [
+          "CogSci",
+          "Annu Meet Cogn Sci Soc"
+        ],
+        "url": "http://cognitivesciencesociety.org/"
+      },
+      "title": "Improving Systematic Generalization Through Modularity and Augmentation",
+      "venue": "Annual Meeting of the Cognitive Science Society",
+      "year": 2022,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2202.10745, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2065612731",
+          "name": "L. Ruis"
+        },
+        {
+          "authorId": "2373318",
+          "name": "B. Lake"
+        }
+      ],
+      "abstract": "Systematic generalization is the ability to combine known parts into novel meaning; an important aspect of efficient human learning, but a weakness of neural network learning. In this work, we investigate how two well-known modeling principles -- modularity and data augmentation -- affect systematic generalization of neural networks in grounded language learning. We analyze how large the vocabulary needs to be to achieve systematic generalization and how similar the augmented data needs to be to the problem at hand. Our findings show that even in the controlled setting of a synthetic benchmark, achieving systematic generalization remains very difficult. After training on an augmented dataset with almost forty times more adverbs than the original problem, a non-modular baseline is not able to systematically generalize to a novel combination of a known verb and adverb. When separating the task into cognitive processes like perception and navigation, a modular neural network is able to utilize the augmented data and generalize more systematically, achieving 70% and 40% exact match increase over state-of-the-art on two gSCAN tests that have not previously been improved. We hope that this work gives insight into the drivers of systematic generalization, and what we still need to improve for neural networks to learn more like humans do."
+    },
+    {
+      "paperId": "ec9af1dc868f87b809645ee3a9b492087cf567a1",
+      "externalIds": {
+        "DBLP": "journals/corr/abs-2606-14512",
+        "ArXiv": "2606.14512",
+        "DOI": "10.1162/tacl.a.743",
+        "CorpusId": 289264114
+      },
+      "publicationVenue": {
+        "id": "e0dbf116-86aa-418d-859f-a49952d7e44a",
+        "name": "Transactions of the Association for Computational Linguistics",
+        "type": "journal",
+        "alternate_names": [
+          "Trans Assoc Comput Linguistics",
+          "TACL"
+        ],
+        "issn": "2307-387X",
+        "url": "https://www.mitpressjournals.org/loi/tacl",
+        "alternate_urls": [
+          "http://www.transacl.org/"
+        ]
+      },
+      "title": "Fodor and Pylyshyn's Systematicity Challenge Still Stands",
+      "venue": "Transactions of the Association for Computational Linguistics",
+      "year": 2026,
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1162/tacl.a.743",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.14512, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2298080417",
+          "name": "Michael Goodale"
+        },
+        {
+          "authorId": "2351054247",
+          "name": "Salvador Mascarenhas"
+        }
+      ],
+      "abstract": "\n The recent successes of neural networks producing human-like language have caused significant stir in cognitive science, with many researchers arguing that classical puzzles about human cognition and challenges to artificial intelligence are being solved by neural networks. A notable case is the argument from systematicity due to Jerry Fodor and Zenon Pylyshyn, argues that humans display systematic biconditional dependencies. For example, someone can understand the sentence \u201cJohn saw Mary\u201d just in case that they understand the sentence \u201cMary saw John.\u201d Symbolic systems explain this systematicity of language and thought, while neural networks offer no immediate explanation. Several recent articles argue that this challenge has now been met by neural networks. In particular, Brenden Lake and Marco Baroni argue that their meta-learning for compositionality protocol matches and perhaps explains human systematicity. We demonstrate that these conclusions are premature. Among other results, we found that their model struggles to learn rules that are even slightly out of distribution compared to their training data. Furthermore, the model behaves unsystematically even on many within-distribution problems. We conclude that Fodor and Pylyshyn\u2019s challenge to neural networks remains unmet."
+    },
+    {
+      "paperId": "59c68fcf0af9f06bf936d58030f34e84da654f8b",
+      "externalIds": {
+        "MAG": "2026475322",
+        "DBLP": "journals/ijon/ChatzidimitriouM13",
+        "DOI": "10.1016/j.neucom.2012.09.022",
+        "CorpusId": 1645791
+      },
+      "publicationVenue": {
+        "id": "df12d289-f447-47d3-8846-75e39de3ab57",
+        "name": "Neurocomputing",
+        "type": "journal",
+        "issn": "0925-2312",
+        "url": "http://www.elsevier.com/locate/neucom",
+        "alternate_urls": [
+          "http://www.sciencedirect.com/science/journal/09252312"
+        ]
+      },
+      "title": "Adaptive reservoir computing through evolution and learning",
+      "venue": "Neurocomputing",
+      "year": 2013,
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.neucom.2012.09.022?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.neucom.2012.09.022, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2125391",
+          "name": "Kyriakos C. Chatzidimitriou"
+        },
+        {
+          "authorId": "143619722",
+          "name": "P. Mitkas"
+        }
+      ],
+      "abstract": null
+    }
+  ],
+  "Neural Message Passing for Quantum Chemistry Gilmer": [
+    {
+      "paperId": "e24cdf73b3e7e590c2fe5ecac9ae8aa983801367",
+      "externalIds": {
+        "MAG": "2952254971",
+        "DBLP": "conf/icml/GilmerSRVD17",
+        "ArXiv": "1704.01212",
+        "CorpusId": 9665943
+      },
+      "publicationVenue": {
+        "id": "fc0a208c-acb7-47dc-a0d4-af8190e21d29",
+        "name": "International Conference on Machine Learning",
+        "type": "conference",
+        "alternate_names": [
+          "ICML",
+          "Int Conf Mach Learn"
+        ],
+        "url": "https://icml.cc/"
+      },
+      "title": "Neural Message Passing for Quantum Chemistry",
+      "venue": "International Conference on Machine Learning",
+      "year": 2017,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1704.01212, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2058362",
+          "name": "J. Gilmer"
+        },
+        {
+          "authorId": "2601641",
+          "name": "S. Schoenholz"
+        },
+        {
+          "authorId": "119508204",
+          "name": "Patrick F. Riley"
+        },
+        {
+          "authorId": "1689108",
+          "name": "O. Vinyals"
+        },
+        {
+          "authorId": "35188630",
+          "name": "George E. Dahl"
+        }
+      ],
+      "abstract": "Supervised learning on molecules has incredible potential to be useful in chemistry, drug discovery, and materials science. Luckily, several promising and closely related neural network models invariant to molecular symmetries have already been described in the literature. These models learn a message passing algorithm and aggregation procedure to compute a function of their entire input graph. At this point, the next step is to find a particularly effective variant of this general approach and apply it to chemical prediction benchmarks until we either solve them or reach the limits of the approach. In this paper, we reformulate existing models into a single common framework we call Message Passing Neural Networks (MPNNs) and explore additional novel variations within this framework. Using MPNNs we demonstrate state of the art results on an important molecular property prediction benchmark; these results are strong enough that we believe future work should focus on datasets with larger molecules or more accurate ground truth labels."
+    },
+    {
+      "paperId": "f7d43774144863289ff62e9bb214f45097510dde",
+      "externalIds": {
+        "ArXiv": "2503.07397",
+        "DBLP": "journals/corr/abs-2503-07397",
+        "DOI": "10.48550/arXiv.2503.07397",
+        "CorpusId": 276928304
+      },
+      "publicationVenue": {
+        "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+        "name": "arXiv.org",
+        "alternate_names": [
+          "ArXiv"
+        ],
+        "issn": "2331-8422",
+        "url": "https://arxiv.org"
+      },
+      "title": "Q-MARL: A quantum-inspired algorithm using neural message passing for large-scale multi-agent reinforcement learning",
+      "venue": "arXiv.org",
+      "year": 2025,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.07397, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2349378122",
+          "name": "K. Vo"
+        },
+        {
+          "authorId": "2146114659",
+          "name": "Chin-Teng Lin"
+        }
+      ],
+      "abstract": "Inspired by a graph-based technique for predicting molecular properties in quantum chemistry -- atoms' position within molecules in three-dimensional space -- we present Q-MARL, a completely decentralised learning architecture that supports very large-scale multi-agent reinforcement learning scenarios without the need for strong assumptions like common rewards or agent order. The key is to treat each agent as relative to its surrounding agents in an environment that is presumed to change dynamically. Hence, in each time step, an agent is the centre of its own neighbourhood and also a neighbour to many other agents. Each role is formulated as a sub-graph, and each sub-graph is used as a training sample. A message-passing neural network supports full-scale vertex and edge interaction within a local neighbourhood, while a parameter governing the depth of the sub-graphs eases the training burden. During testing, an agent's actions are locally ensembled across all the sub-graphs that contain it, resulting in robust decisions. Where other approaches struggle to manage 50 agents, Q-MARL can easily marshal thousands. A detailed theoretical analysis proves improvement and convergence, and simulations with the typical collaborative and competitive scenarios show dramatically faster training speeds and reduced training losses."
+    },
+    {
+      "paperId": "d39f7f66c0cde20c83197e0a16caf3f496842a06",
+      "externalIds": {
+        "MAG": "3034077950",
+        "DOI": "10.1007/978-3-030-40245-7_10",
+        "CorpusId": 219903765
+      },
+      "publicationVenue": null,
+      "title": "Message Passing Neural Networks",
+      "venue": "",
+      "year": 2020,
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-40245-7_10?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-40245-7_10, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2058362",
+          "name": "J. Gilmer"
+        },
+        {
+          "authorId": "2601641",
+          "name": "S. Schoenholz"
+        },
+        {
+          "authorId": "119508204",
+          "name": "Patrick F. Riley"
+        },
+        {
+          "authorId": "1689108",
+          "name": "O. Vinyals"
+        },
+        {
+          "authorId": "35188630",
+          "name": "George E. Dahl"
+        }
+      ],
+      "abstract": null
+    },
+    {
+      "paperId": "d988ac3d53f5d609e10ad7e9408f1a0f2c1931b6",
+      "externalIds": {
+        "DOI": "10.1038/s41524-025-01698-z",
+        "CorpusId": 279841586
+      },
+      "publicationVenue": {
+        "id": "a7cc9d16-b88e-439c-a9bc-f7d032668c52",
+        "name": "npj Computational Materials",
+        "alternate_names": [
+          "npj Comput Mater"
+        ],
+        "issn": "2057-3960",
+        "url": "http://www.nature.com/npjcompumats/",
+        "alternate_urls": [
+          "http://0-search.proquest.com.pugwash.lib.warwick.ac.uk/publication/2041924",
+          "http://www.nature.com/npjcompumats/articles"
+        ]
+      },
+      "title": "Pretrained E(3)-equivariant message-passing neural networks with multi-level representations for organic molecule spectra prediction",
+      "venue": "npj Computational Materials",
+      "year": 2025,
+      "openAccessPdf": {
+        "url": "https://www.nature.com/articles/s41524-025-01698-z.pdf",
+        "status": "GOLD",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1038/s41524-025-01698-z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/s41524-025-01698-z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2319448438",
+          "name": "Yuzhi Xu"
+        },
+        {
+          "authorId": "2369591960",
+          "name": "Daqian Bian"
+        },
+        {
+          "authorId": "2366112435",
+          "name": "Cheng-Wei Ju"
+        },
+        {
+          "authorId": "2287927667",
+          "name": "Fanyu Zhao"
+        },
+        {
+          "authorId": "2366110762",
+          "name": "Pujun Xie"
+        },
+        {
+          "authorId": "2146019116",
+          "name": "Yuanqing Wang"
+        },
+        {
+          "authorId": "2293775823",
+          "name": "Wei Hu"
+        },
+        {
+          "authorId": "2276968844",
+          "name": "Zhenrong Sun"
+        },
+        {
+          "authorId": "2319448988",
+          "name": "John Z. H. Zhang"
+        },
+        {
+          "authorId": "2322622227",
+          "name": "Tong Zhu"
+        }
+      ],
+      "abstract": "Fast and accurate spectral prediction plays a crucial role in molecular design within fields such as pharmaceutical and materials science. Nevertheless, predicting molecular spectra typically requires quantum chemistry calculations, posing significant challenges for fast predictions and high-throughput screening. In this paper, we propose an equivariant, fast, and robust model, named EnviroDetaNet, which integrates molecular environment information. EnviroDetaNet employs an E(3)-equivariant message-passing neural network combining intrinsic atomic properties, spatial features, and environmental information, allowing it to comprehensively capture both local and global molecular information. Compared to state-of-the-art machine learning models, EnviroDetaNet excels in various predictive tasks and maintains high accuracy even with a 50% reduction in training data, demonstrating strong generalization capabilities. Ablation studies confirm that molecular environment information is crucial for improving model stability and accuracy. EnviroDetaNet also shows outstanding performance in spectral predictions for complex molecular systems, making it a powerful tool for accelerating molecular discovery."
+    },
+    {
+      "paperId": "c1a3a8775510e516e66200cc33d5c7dde5ee6b34",
+      "externalIds": {
+        "DBLP": "journals/corr/abs-2606-26873",
+        "ArXiv": "2606.26873",
+        "DOI": "10.48550/arXiv.2606.26873",
+        "CorpusId": 289625257
+      },
+      "publicationVenue": {
+        "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+        "name": "arXiv.org",
+        "alternate_names": [
+          "ArXiv"
+        ],
+        "issn": "2331-8422",
+        "url": "https://arxiv.org"
+      },
+      "title": "Scalable Message-Passing Quantum Graph Neural Networks in the Weisfeiler-Leman Hierarchy",
+      "venue": "arXiv.org",
+      "year": 2026,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.26873, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2303850823",
+          "name": "S. Raj"
+        },
+        {
+          "authorId": "2303849791",
+          "name": "Brian Coyle"
+        },
+        {
+          "authorId": "2154616788",
+          "name": "L\u00e9o Monbroussou"
+        },
+        {
+          "authorId": "1417712964",
+          "name": "A. J. Ferreira-Martins"
+        },
+        {
+          "authorId": "2314116570",
+          "name": "Renato M. S. Farias"
+        },
+        {
+          "authorId": "2265984575",
+          "name": "Elham Kashefi"
+        }
+      ],
+      "abstract": "Graphs provide a natural language for relational data in chemistry, biology and optimisation. Graph neural networks (GNNs) have driven much of the recent progress in learning from such data through message passing, a single primitive that generalises convolution and attention. Quantum counterparts have been proposed, but with limited connection to message passing and few guarantees on performance or scalability. More broadly, the trainability of variational quantum circuits is a recognised bottleneck for their wide applicability, and pre-training has emerged as one way to address it. Yet for a quantum model to be useful, it must offer expressivity guarantees along with demonstrable scalability. Here we show how a quantum graph neural network can be built to perform message passing, to be permutation equivariant, and to sit at a chosen level of the Weisfeiler-Leman hierarchy, the standard measure of how finely a model can tell graphs apart. We show that, as for classical GNNs, the training can be done first on small graph instances, allowing for a pre-training that can mitigate usual training issues, and its output can be read out at a cost that stays low as the graph grows. We validate the framework in large-scale simulations of up to 56 qubits across three datasets, on synthetic graphs that ordinary message passing cannot separate, on molecular property prediction, and on the travelling salesperson problem. Our framework opens a path for near-term quantum algorithms with theoretical guarantees and practical scalability, bringing the principles of graph learning into quantum circuit design."
+    }
+  ],
+  "Relational inductive biases deep learning graph networks Battaglia": [
+    {
+      "paperId": "3a58efcc4558727cc5c131c44923635da4524f33",
+      "externalIds": {
+        "ArXiv": "1806.01261",
+        "DBLP": "journals/corr/abs-1806-01261",
+        "MAG": "2805516822",
+        "CorpusId": 46935302
+      },
+      "publicationVenue": {
+        "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+        "name": "arXiv.org",
+        "alternate_names": [
+          "ArXiv"
+        ],
+        "issn": "2331-8422",
+        "url": "https://arxiv.org"
+      },
+      "title": "Relational inductive biases, deep learning, and graph networks",
+      "venue": "arXiv.org",
+      "year": 2018,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1806.01261, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2019153",
+          "name": "P. Battaglia"
+        },
+        {
+          "authorId": "2158860",
+          "name": "Jessica B. Hamrick"
+        },
+        {
+          "authorId": "2603033",
+          "name": "V. Bapst"
+        },
+        {
+          "authorId": "1398105826",
+          "name": "Alvaro Sanchez-Gonzalez"
+        },
+        {
+          "authorId": "3133079",
+          "name": "V. Zambaldi"
+        },
+        {
+          "authorId": "145478807",
+          "name": "Mateusz Malinowski"
+        },
+        {
+          "authorId": "2844530",
+          "name": "Andrea Tacchetti"
+        },
+        {
+          "authorId": "143724694",
+          "name": "David Raposo"
+        },
+        {
+          "authorId": "35030998",
+          "name": "Adam Santoro"
+        },
+        {
+          "authorId": null,
+          "name": "Ryan Faulkner"
+        },
+        {
+          "authorId": "1854385",
+          "name": "\u00c7aglar G\u00fcl\u00e7ehre"
+        },
+        {
+          "authorId": "2107148568",
+          "name": "H. F. Song"
+        },
+        {
+          "authorId": "5055381",
+          "name": "A. Ballard"
+        },
+        {
+          "authorId": "2058362",
+          "name": "J. Gilmer"
+        },
+        {
+          "authorId": "35188630",
+          "name": "George E. Dahl"
+        },
+        {
+          "authorId": "40348417",
+          "name": "Ashish Vaswani"
+        },
+        {
+          "authorId": "145254624",
+          "name": "Kelsey R. Allen"
+        },
+        {
+          "authorId": "36942233",
+          "name": "Charlie Nash"
+        },
+        {
+          "authorId": "2066201331",
+          "name": "Victoria Langston"
+        },
+        {
+          "authorId": "1745899",
+          "name": "Chris Dyer"
+        },
+        {
+          "authorId": "2801204",
+          "name": "N. Heess"
+        },
+        {
+          "authorId": "1688276",
+          "name": "Daan Wierstra"
+        },
+        {
+          "authorId": "143967473",
+          "name": "Pushmeet Kohli"
+        },
+        {
+          "authorId": "46378362",
+          "name": "M. Botvinick"
+        },
+        {
+          "authorId": "1689108",
+          "name": "O. Vinyals"
+        },
+        {
+          "authorId": "47002813",
+          "name": "Yujia Li"
+        },
+        {
+          "authorId": "1996134",
+          "name": "Razvan Pascanu"
+        }
+      ],
+      "abstract": "Artificial intelligence (AI) has undergone a renaissance recently, making major progress in key domains such as vision, language, control, and decision-making. This has been due, in part, to cheap data and cheap compute resources, which have fit the natural strengths of deep learning. However, many defining characteristics of human intelligence, which developed under much different pressures, remain out of reach for current approaches. In particular, generalizing beyond one's experiences--a hallmark of human intelligence from infancy--remains a formidable challenge for modern AI. \nThe following is part position paper, part review, and part unification. We argue that combinatorial generalization must be a top priority for AI to achieve human-like abilities, and that structured representations and computations are key to realizing this objective. Just as biology uses nature and nurture cooperatively, we reject the false choice between \"hand-engineering\" and \"end-to-end\" learning, and instead advocate for an approach which benefits from their complementary strengths. We explore how using relational inductive biases within deep learning architectures can facilitate learning about entities, relations, and rules for composing them. We present a new building block for the AI toolkit with a strong relational inductive bias--the graph network--which generalizes and extends various approaches for neural networks that operate on graphs, and provides a straightforward interface for manipulating structured knowledge and producing structured behaviors. We discuss how graph networks can support relational reasoning and combinatorial generalization, laying the foundation for more sophisticated, interpretable, and flexible patterns of reasoning. As a companion to this paper, we have released an open-source software library for building graph networks, with demonstrations of how to use them in practice."
+    },
+    {
+      "paperId": "039f622c74620bbcf86f07029e389710f65f72ab",
+      "externalIds": {
+        "CorpusId": 265039955
+      },
+      "publicationVenue": null,
+      "title": "Relational inductive biases , deep learning , and graph networks \u2217",
+      "venue": "",
+      "year": 2018,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://yobibyte.github.io/files/paper_notes/gn.pdf, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2265542669",
+          "name": "Peter Battaglia"
+        }
+      ],
+      "abstract": null
+    },
+    {
+      "paperId": "643ac3ef063c77eb02a3d52637c11fe028bfae28",
+      "externalIds": {
+        "DBLP": "journals/corr/abs-2006-11287",
+        "MAG": "3036548566",
+        "ArXiv": "2006.11287",
+        "CorpusId": 219966125
+      },
+      "publicationVenue": {
+        "id": "d9720b90-d60b-48bc-9df8-87a30b9a60dd",
+        "name": "Neural Information Processing Systems",
+        "type": "conference",
+        "alternate_names": [
+          "Neural Inf Process Syst",
+          "NeurIPS",
+          "NIPS"
+        ],
+        "url": "http://neurips.cc/"
+      },
+      "title": "Discovering Symbolic Models from Deep Learning with Inductive Biases",
+      "venue": "Neural Information Processing Systems",
+      "year": 2020,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2006.11287, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "32122523",
+          "name": "Miles Cranmer"
+        },
+        {
+          "authorId": "1398105826",
+          "name": "Alvaro Sanchez-Gonzalez"
+        },
+        {
+          "authorId": "2019153",
+          "name": "P. Battaglia"
+        },
+        {
+          "authorId": "1606128526",
+          "name": "Rui Xu"
+        },
+        {
+          "authorId": "2258272428",
+          "name": "K. Cranmer"
+        },
+        {
+          "authorId": "49071192",
+          "name": "D. Spergel"
+        },
+        {
+          "authorId": "21220036",
+          "name": "S. Ho"
+        }
+      ],
+      "abstract": "We develop a general approach to distill symbolic representations of a learned deep model by introducing strong inductive biases. We focus on Graph Neural Networks (GNNs). The technique works as follows: we first encourage sparse latent representations when we train a GNN in a supervised setting, then we apply symbolic regression to components of the learned model to extract explicit physical relations. We find the correct known equations, including force laws and Hamiltonians, can be extracted from the neural network. We then apply our method to a non-trivial cosmology example-a detailed dark matter simulation-and discover a new analytic formula which can predict the concentration of dark matter from the mass distribution of nearby cosmic structures. The symbolic expressions extracted from the GNN using our technique also generalized to out-of-distribution data better than the GNN itself. Our approach offers alternative directions for interpreting neural networks and discovering novel physical principles from the representations they learn."
+    },
+    {
+      "paperId": "9ea92ebeb7462f2db346cfa3281ad7497b1063d6",
+      "externalIds": {
+        "DBLP": "conf/iclr/ZambaldiRSBLBTR19",
+        "MAG": "2907502844",
+        "CorpusId": 59233950
+      },
+      "publicationVenue": {
+        "id": "939c6e1d-0d17-4d6e-8a82-66d960df0e40",
+        "name": "International Conference on Learning Representations",
+        "type": "conference",
+        "alternate_names": [
+          "Int Conf Learn Represent",
+          "ICLR"
+        ],
+        "url": "https://iclr.cc/"
+      },
+      "title": "Deep reinforcement learning with relational inductive biases",
+      "venue": "International Conference on Learning Representations",
+      "year": 2018,
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://openreview.net/pdf?id=HkxaFoC9KQ, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "3133079",
+          "name": "V. Zambaldi"
+        },
+        {
+          "authorId": "143724694",
+          "name": "David Raposo"
+        },
+        {
+          "authorId": "35030998",
+          "name": "Adam Santoro"
+        },
+        {
+          "authorId": "2603033",
+          "name": "V. Bapst"
+        },
+        {
+          "authorId": "47002813",
+          "name": "Yujia Li"
+        },
+        {
+          "authorId": "2256699276",
+          "name": "Igor Babuschkin"
+        },
+        {
+          "authorId": "2274623",
+          "name": "K. Tuyls"
+        },
+        {
+          "authorId": "40634311",
+          "name": "David P. Reichert"
+        },
+        {
+          "authorId": "2542999",
+          "name": "T. Lillicrap"
+        },
+        {
+          "authorId": "49860549",
+          "name": "Edward Lockhart"
+        },
+        {
+          "authorId": "1757629",
+          "name": "M. Shanahan"
+        },
+        {
+          "authorId": "2066201331",
+          "name": "Victoria Langston"
+        },
+        {
+          "authorId": "1996134",
+          "name": "Razvan Pascanu"
+        },
+        {
+          "authorId": "46378362",
+          "name": "M. Botvinick"
+        },
+        {
+          "authorId": "1689108",
+          "name": "O. Vinyals"
+        },
+        {
+          "authorId": "2019153",
+          "name": "P. Battaglia"
+        }
+      ],
+      "abstract": null
+    },
+    {
+      "paperId": "a88672ee8be537eb611d680ae58700d8dd5df0c9",
+      "externalIds": {
+        "DBLP": "journals/ml/FontanesiMPT25",
+        "DOI": "10.1007/s10994-025-06884-0",
+        "CorpusId": 282231308
+      },
+      "publicationVenue": {
+        "id": "22c9862f-a25e-40cd-9d31-d09e68a293e6",
+        "name": "Machine-mediated learning",
+        "type": "journal",
+        "alternate_names": [
+          "Mach learn",
+          "Machine Learning",
+          "Mach Learn"
+        ],
+        "issn": "0732-6718",
+        "alternate_issns": [
+          "0885-6125"
+        ],
+        "url": "http://www.springer.com/computer/artificial/journal/10994",
+        "alternate_urls": [
+          "https://link.springer.com/journal/10994",
+          "http://www.springer.com/west/home/computer/artificial?SGWID=4-147-70-35726603-0"
+        ]
+      },
+      "title": "Bridging XAI and spectral analysis to investigate the inductive biases of deep graph networks",
+      "venue": "Machine-mediated learning",
+      "year": 2025,
+      "openAccessPdf": {
+        "url": "https://link.springer.com/content/pdf/10.1007/s10994-025-06884-0.pdf",
+        "status": "HYBRID",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10994-025-06884-0?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10994-025-06884-0, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "authors": [
+        {
+          "authorId": "2266232848",
+          "name": "Michele Fontanesi"
+        },
+        {
+          "authorId": "2241344713",
+          "name": "Alessio Micheli"
+        },
+        {
+          "authorId": "51308344",
+          "name": "M. Podda"
+        },
+        {
+          "authorId": "2164597614",
+          "name": "Domenico Tortorella"
+        }
+      ],
+      "abstract": "Understanding the inductive bias of Deep Graph Networks (DGNs) is crucial because it reveals how these models generalize from training data to unseen data. Discovering these learning assumptions, and their alignment to the task\u2019s characteristics, allows informed architectural design choices and facilitates interpretation. With this goal, we analyze the different inductive biases of DGNs by relating the node-level explanations produced by explainable AI (XAI) methods to known network science measures of lower-order (local) and higher-order (increasingly global) connectivity. We then apply graph signal processing to refine this analysis at the granularity of the graph frequency spectrum spanned by the explanation signals. Our main finding is that different DGNs focus on different regions of the graph frequency spectrum, and in particular, high-frequency DGNs generalize by focusing on lower-order graph connectivity, while low-frequency DGNs generalize by recognizing higher-order graph structures. This characterization is first derived on synthetic benchmarks by showing that explanations align with network science measures sitting at the two extremes of the spectrum (Katz centrality in the high frequencies, and Fiedler eigenvector scores in the low frequencies). Moving to real-world chemical benchmarks, this result is generalized by showing that inductive biases do indeed lie on a continuum that corresponds to sub-regions of the frequency spectrum."
+    }
+  ]
+}

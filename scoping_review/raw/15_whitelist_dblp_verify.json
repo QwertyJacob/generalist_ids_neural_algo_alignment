@@ -1,0 +1,113 @@
+{
+  "snell_prototypical_2017": null,
+  "reed_neural_2016": {
+    "venue": "ICLR",
+    "year": "2016",
+    "key": "journals/corr/ReedF15",
+    "title": "Neural Programmer-Interpreters."
+  },
+  "das_tarmac_2020": {
+    "venue": "ICML",
+    "year": "2019",
+    "key": "conf/icml/DasGRBPRP19",
+    "title": "TarMAC: Targeted Multi-Agent Communication."
+  },
+  "ecker_rotation-equivariant_2018": {
+    "venue": "ICLR",
+    "year": "2019",
+    "key": "conf/iclr/EckerSFFCWCRTB19",
+    "title": "A rotation-equivariant convolutional neural network model of primary visual cortex."
+  },
+  "pritzel_neural_2017": {
+    "venue": "ICML",
+    "year": "2017",
+    "key": "conf/icml/PritzelUSBVHWB17",
+    "title": "Neural Episodic Control."
+  },
+  "khan_memory_2018": {
+    "venue": "ICLR",
+    "year": "2018",
+    "key": "conf/iclr/KhanZAK0L18",
+    "title": "Memory Augmented Control Networks."
+  },
+  "li_learning_2023": {
+    "venue": "CCS",
+    "year": "2023",
+    "key": "conf/ccs/LiWLLXRLL23",
+    "title": "Learning from Limited Heterogeneous Training Data: Meta-Learning for Unsupervised Zero-Day Web Attack Detection across Web Domains."
+  },
+  "le_stable_2024": {
+    "venue": "ICLR",
+    "year": "2025",
+    "key": "conf/iclr/00020D0V25",
+    "title": "Stable Hadamard Memory: Revitalizing Memory-Augmented Agents for Reinforcement Learning."
+  },
+  "steenkiste_relational_2018": {
+    "venue": "ICLR",
+    "year": "2018",
+    "key": "conf/iclr/SteenkisteCGS18",
+    "title": "Relational Neural Expectation Maximization: Unsupervised Discovery of Objects and their Interactions."
+  },
+  "ke_sparse_2018": null,
+  "friedman_learning_2023": null,
+  "malkin_gflownets_2023": {
+    "venue": "ICLR",
+    "year": "2023",
+    "key": "conf/iclr/MalkinLDJHEZB23",
+    "title": "GFlowNets and variational inference."
+  },
+  "rusu_meta-learning_2019": {
+    "venue": "ICLR",
+    "year": "2019",
+    "key": "conf/iclr/RusuRSVPOH19",
+    "title": "Meta-Learning with Latent Embedding Optimization."
+  },
+  "beck_xlstm_2024": {
+    "venue": "NeurIPS",
+    "year": "2024",
+    "key": "conf/nips/BeckPSAP0KBH24",
+    "title": "xLSTM: Extended Long Short-Term Memory."
+  },
+  "trask_neural_2018": {
+    "venue": "NeurIPS",
+    "year": "2018",
+    "key": "conf/nips/TraskHRRDB18",
+    "title": "Neural Arithmetic Logic Units."
+  },
+  "santoro_relational_2018": {
+    "venue": "NeurIPS",
+    "year": "2018",
+    "key": "conf/nips/SantoroFRRCWWVP18",
+    "title": "Relational recurrent neural networks."
+  },
+  "romero_fitnets_2015": {
+    "venue": "ICLR",
+    "year": "2015",
+    "key": "journals/corr/RomeroBKCGB14",
+    "title": "FitNets: Hints for Thin Deep Nets."
+  },
+  "vinyals_matching_2017": {
+    "venue": "NIPS",
+    "year": "2016",
+    "key": "conf/nips/VinyalsBLKW16",
+    "title": "Matching Networks for One Shot Learning."
+  },
+  "fortunato_generalization_2020": {
+    "venue": "NeurIPS",
+    "year": "2019",
+    "key": "conf/nips/FortunatoTFHBBD19",
+    "title": "Generalization of Reinforcement Learners with Working and Episodic Memory."
+  },
+  "altabaa_learning_2024": {
+    "venue": "Trans. Mach. Learn. Res.",
+    "year": "2024",
+    "key": "journals/tmlr/AltabaaL24",
+    "title": "Learning Hierarchical Relational Representations through Relational Convolutions."
+  },
+  "mialon_augmented_2023": {
+    "venue": "Trans. Mach. Learn. Res.",
+    "year": "2023",
+    "key": "journals/tmlr/MialonDLNPRRSDC23",
+    "title": "Augmented Language Models: a Survey."
+  }
+}

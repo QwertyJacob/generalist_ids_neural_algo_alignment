@@ -1,0 +1,781 @@
+{
+  "ARXIV:2203.15544": {
+    "arxiv_id": "2203.15544v3",
+    "url": "http://arxiv.org/abs/2203.15544v3",
+    "title": "Graph Neural Networks are Dynamic Programmers",
+    "published": "2022-03-29T13:27:28Z",
+    "updated": "2022-10-10T19:22:18Z",
+    "summary": "Recent advances in neural algorithmic reasoning with graph neural networks (GNNs) are propped up by the notion of algorithmic alignment. Broadly, a neural network will be better at learning to execute a reasoning task (in terms of sample complexity) if its individual components align well with the target algorithm. Specifically, GNNs are claimed to align with dynamic programming (DP), a general problem-solving strategy which expresses many polynomial-time algorithms. However, has this alignment truly been demonstrated and theoretically quantified? Here we show, using methods from category theory and abstract algebra, that there exists an intricate connection between GNNs and DP, going well beyond the initial observations over individual algorithms such as Bellman-Ford. Exposing this connection, we easily verify several prior findings in the literature, produce better-grounded GNN architectures for edge-centric tasks, and demonstrate empirical results on the CLRS algorithmic reasoning benchmark. We hope our exposition will serve as a foundation for building stronger algorithmically aligned GNNs.",
+    "authors": [
+      "Andrew Dudzik",
+      "Petar Veli\u010dkovi\u0107"
+    ],
+    "comment": "To appear at NeurIPS 2022. 18 pages, 4 figures",
+    "journal_ref": null,
+    "primary_category": "cs.LG",
+    "_topics": [
+      "algorithmic alignment",
+      "snowball:Neural Algorithmic Reasoning Velickovic  (cites)",
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (refs)",
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (cites)"
+    ],
+    "_venue": "NeurIPS",
+    "_venue_source": "arxiv_metadata",
+    "_sources": [
+      "round1_arxiv",
+      "round2_s2_snowball",
+      "round2_s2_topic:algorithmic alignment"
+    ],
+    "_raw_venue": "NeurIPS",
+    "s2_paper_id": "901b764318aa8cc887d511f0f04666fed87ccfd6",
+    "_s2_confirmed_venue_name": "Neural Information Processing Systems",
+    "_s2_paper_id_confirmed": "901b764318aa8cc887d511f0f04666fed87ccfd6",
+    "_bib_key": "dudzik_graph_2022"
+  },
+  "ARXIV:1905.13211": {
+    "arxiv_id": "1905.13211v4",
+    "url": "http://arxiv.org/abs/1905.13211v4",
+    "title": "What Can Neural Networks Reason About?",
+    "published": "2019-05-30T17:53:30Z",
+    "updated": "2020-02-15T06:56:25Z",
+    "summary": "Neural networks have succeeded in many reasoning tasks. Empirically, these tasks require specialized network structures, e.g., Graph Neural Networks (GNNs) perform well on many such tasks, but less structured networks fail. Theoretically, there is limited understanding of why and when a network structure generalizes better than others, although they have equal expressive power. In this paper, we develop a framework to characterize which reasoning tasks a network can learn well, by studying how well its computation structure aligns with the algorithmic structure of the relevant reasoning process. We formally define this algorithmic alignment and derive a sample complexity bound that decreases with better alignment. This framework offers an explanation for the empirical success of popular reasoning models, and suggests their limitations. As an example, we unify seemingly different reasoning tasks, such as intuitive physics, visual question answering, and shortest paths, via the lens of a powerful algorithmic paradigm, dynamic programming (DP). We show that GNNs align with DP and thus are expected to solve these tasks. On several reasoning tasks, our theory is supported by empirical results.",
+    "authors": [
+      "Keyulu Xu",
+      "Jingling Li",
+      "Mozhi Zhang",
+      "Simon S. Du",
+      "Ken-ichi Kawarabayashi",
+      "Stefanie Jegelka"
+    ],
+    "comment": null,
+    "journal_ref": null,
+    "primary_category": "cs.LG",
+    "_topics": [
+      "algorithmic alignment",
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (refs)"
+    ],
+    "_venue": "ICLR",
+    "_venue_source": "dblp_lookup_verified",
+    "_dblp_year": "2020",
+    "_sources": [
+      "round1_arxiv",
+      "round2_s2_snowball",
+      "round2_s2_topic:algorithmic alignment"
+    ],
+    "_raw_venue": "ICLR",
+    "s2_paper_id": "271b31b41782d11c5176a260f0ecdf2611b21e77",
+    "_s2_confirmed_venue_name": "International Conference on Learning Representations",
+    "_s2_paper_id_confirmed": "271b31b41782d11c5176a260f0ecdf2611b21e77",
+    "_bib_key": "xu_what_2020"
+  },
+  "ARXIV:2012.14601": {
+    "arxiv_id": "2012.14601v2",
+    "url": "http://arxiv.org/abs/2012.14601v2",
+    "title": "Emergent Symbols through Binding in External Memory",
+    "published": "2020-12-29T04:28:32Z",
+    "updated": "2021-03-10T01:13:38Z",
+    "summary": "A key aspect of human intelligence is the ability to infer abstract rules directly from high-dimensional sensory data, and to do so given only a limited amount of training experience. Deep neural network algorithms have proven to be a powerful tool for learning directly from high-dimensional data, but currently lack this capacity for data-efficient induction of abstract rules, leading some to argue that symbol-processing mechanisms will be necessary to account for this capacity. In this work, we take a step toward bridging this gap by introducing the Emergent Symbol Binding Network (ESBN), a recurrent network augmented with an external memory that enables a form of variable-binding and indirection. This binding mechanism allows symbol-like representations to emerge through the learning process without the need to explicitly incorporate symbol-processing machinery, enabling the ESBN to learn rules in a manner that is abstracted away from the particular entities to which those rules apply. Across a series of tasks, we show that this architecture displays nearly perfect generalization of learned rules to novel entities given only a limited number of training examples, and outperforms a number of other competitive neural network architectures.",
+    "authors": [
+      "Taylor W. Webb",
+      "Ishan Sinha",
+      "Jonathan D. Cohen"
+    ],
+    "comment": null,
+    "journal_ref": null,
+    "primary_category": "cs.AI",
+    "_topics": [
+      "variable binding",
+      "memory-augmented variable binding"
+    ],
+    "_venue": "ICLR",
+    "_venue_source": "dblp_lookup_verified",
+    "_dblp_year": "2021",
+    "_sources": [
+      "round1_arxiv",
+      "round2_s2_topic:memory-augmented variable binding"
+    ],
+    "_raw_venue": "ICLR",
+    "s2_paper_id": "c4791fe1dc9c17bb939c18ac6d9b3ab819661a96",
+    "_s2_confirmed_venue_name": "International Conference on Learning Representations",
+    "_s2_paper_id_confirmed": "c4791fe1dc9c17bb939c18ac6d9b3ab819661a96",
+    "_bib_key": "webb_emergent_2021"
+  },
+  "ARXIV:2010.12621": {
+    "arxiv_id": "2010.12621v1",
+    "url": "http://arxiv.org/abs/2010.12621v1",
+    "title": "Learning to Execute Programs with Instruction Pointer Attention Graph Neural Networks",
+    "published": "2020-10-23T19:12:30Z",
+    "updated": "2020-10-23T19:12:30Z",
+    "summary": "Graph neural networks (GNNs) have emerged as a powerful tool for learning software engineering tasks including code completion, bug finding, and program repair. They benefit from leveraging program structure like control flow graphs, but they are not well-suited to tasks like program execution that require far more sequential reasoning steps than number of GNN propagation steps. Recurrent neural networks (RNNs), on the other hand, are well-suited to long sequential chains of reasoning, but they do not naturally incorporate program structure and generally perform worse on the above tasks. Our aim is to achieve the best of both worlds, and we do so by introducing a novel GNN architecture, the Instruction Pointer Attention Graph Neural Networks (IPA-GNN), which achieves improved systematic generalization on the task of learning to execute programs using control flow graphs. The model arises by considering RNNs operating on program traces with branch decisions as latent variables. The IPA-GNN can be seen either as a continuous relaxation of the RNN model or as a GNN variant more tailored to execution. To test the models, we propose evaluating systematic generalization on learning to execute using control flow graphs, which tests sequential reasoning and use of program structure. More practically, we evaluate these models on the task of learning to execute partial programs, as might arise if using the model as a heuristic function in program synthesis. Results show that the IPA-GNN outperforms a variety of RNN and GNN baselines on both tasks.",
+    "authors": [
+      "David Bieber",
+      "Charles Sutton",
+      "Hugo Larochelle",
+      "Daniel Tarlow"
+    ],
+    "comment": "Accepted at NeurIPS 2020",
+    "journal_ref": null,
+    "primary_category": "cs.LG",
+    "_topics": [
+      "systematic/compositional generalization"
+    ],
+    "_venue": "NeurIPS",
+    "_venue_source": "arxiv_metadata",
+    "_sources": [
+      "round1_arxiv"
+    ],
+    "_raw_venue": "NeurIPS",
+    "_s2_confirmed_venue_name": "Neural Information Processing Systems",
+    "_s2_paper_id_confirmed": "5f818ecbfce3bc44325a4f8ef2d744bc94006d6c",
+    "s2_paper_id": "5f818ecbfce3bc44325a4f8ef2d744bc94006d6c",
+    "_bib_key": "bieber_learning_2020"
+  },
+  "ARXIV:2306.13411": {
+    "arxiv_id": "2306.13411v2",
+    "url": "http://arxiv.org/abs/2306.13411v2",
+    "title": "Neural Algorithmic Reasoning Without Intermediate Supervision",
+    "published": "2023-06-23T09:57:44Z",
+    "updated": "2023-11-01T14:28:11Z",
+    "summary": "Neural algorithmic reasoning is an emerging area of machine learning focusing on building models that can imitate the execution of classic algorithms, such as sorting, shortest paths, etc. One of the main challenges is to learn algorithms that are able to generalize to out-of-distribution data, in particular with significantly larger input sizes. Recent work on this problem has demonstrated the advantages of learning algorithms step-by-step, giving models access to all intermediate steps of the original algorithm. In this work, we instead focus on learning neural algorithmic reasoning only from the input-output pairs without appealing to the intermediate supervision. We propose simple but effective architectural improvements and also build a self-supervised objective that can regularise intermediate computations of the model without access to the algorithm trajectory. We demonstrate that our approach is competitive to its trajectory-supervised counterpart on tasks from the CLRS Algorithmic Reasoning Benchmark and achieves new state-of-the-art results for several problems, including sorting, where we obtain significant improvements. Thus, learning without intermediate supervision is a promising direction for further research on neural reasoners.",
+    "authors": [
+      "Gleb Rodionov",
+      "Liudmila Prokhorenkova"
+    ],
+    "comment": "37th Conference on Neural Information Processing Systems (NeurIPS 2023)",
+    "journal_ref": null,
+    "primary_category": "cs.LG",
+    "_topics": [
+      "neural algorithmic reasoning (broad)",
+      "snowball:Neural Algorithmic Reasoning Velickovic  (cites)",
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (cites)"
+    ],
+    "_venue": "NeurIPS",
+    "_venue_source": "arxiv_metadata",
+    "_sources": [
+      "round1_arxiv",
+      "round2_s2_snowball",
+      "round2_s2_topic:neural algorithmic reasoning (broad)"
+    ],
+    "_raw_venue": "NeurIPS",
+    "s2_paper_id": "fdeb7beaa031ac77e41ef1571387b4c3dca0bfca",
+    "_s2_confirmed_venue_name": "Neural Information Processing Systems",
+    "_s2_paper_id_confirmed": "fdeb7beaa031ac77e41ef1571387b4c3dca0bfca",
+    "_bib_key": "rodionov_neural_2023"
+  },
+  "ARXIV:2402.11628": {
+    "arxiv_id": "2402.11628v3",
+    "url": "http://arxiv.org/abs/2402.11628v3",
+    "title": "Discrete Neural Algorithmic Reasoning",
+    "published": "2024-02-18T16:03:04Z",
+    "updated": "2025-08-13T12:40:31Z",
+    "summary": "Neural algorithmic reasoning aims to capture computations with neural networks by training models to imitate the execution of classical algorithms. While common architectures are expressive enough to contain the correct model in the weight space, current neural reasoners struggle to generalize well on out-of-distribution data. On the other hand, classical computations are not affected by distributional shifts as they can be described as transitions between discrete computational states. In this work, we propose to force neural reasoners to maintain the execution trajectory as a combination of finite predefined states. To achieve this, we separate discrete and continuous data flows and describe the interaction between them. Trained with supervision on the algorithm's state transitions, such models are able to perfectly align with the original algorithm. To show this, we evaluate our approach on multiple algorithmic problems and achieve perfect test scores both in single-task and multitask setups. Moreover, the proposed architectural choice allows us to prove the correctness of the learned algorithms for any test data.",
+    "authors": [
+      "Gleb Rodionov",
+      "Liudmila Prokhorenkova"
+    ],
+    "comment": "Forty-Second International Conference on Machine Learning (ICML 2025)",
+    "journal_ref": null,
+    "primary_category": "cs.LG",
+    "_topics": [
+      "neural algorithmic reasoning (broad)",
+      "snowball:Neural Algorithmic Reasoning Velickovic  (cites)",
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (cites)"
+    ],
+    "_venue": "ICML",
+    "_venue_source": "arxiv_metadata",
+    "_sources": [
+      "round1_arxiv",
+      "round2_s2_snowball",
+      "round2_s2_topic:neural algorithmic reasoning (broad)"
+    ],
+    "_raw_venue": "ICML",
+    "s2_paper_id": "87d18b630d99dbf58cb6f30313d2302c81308223",
+    "_s2_confirmed_venue_name": "International Conference on Machine Learning",
+    "_s2_paper_id_confirmed": "87d18b630d99dbf58cb6f30313d2302c81308223",
+    "_bib_key": "rodionov_discrete_2024"
+  },
+  "ARXIV:2211.00692": {
+    "arxiv_id": "2211.00692v2",
+    "url": "http://arxiv.org/abs/2211.00692v2",
+    "title": "Towards Better Out-of-Distribution Generalization of Neural Algorithmic Reasoning Tasks",
+    "published": "2022-11-01T18:33:20Z",
+    "updated": "2023-03-18T08:23:33Z",
+    "summary": "In this paper, we study the OOD generalization of neural algorithmic reasoning tasks, where the goal is to learn an algorithm (e.g., sorting, breadth-first search, and depth-first search) from input-output pairs using deep neural networks. First, we argue that OOD generalization in this setting is significantly different than common OOD settings. For example, some phenomena in OOD generalization of image classifications such as \\emph{accuracy on the line} are not observed here, and techniques such as data augmentation methods do not help as assumptions underlying many augmentation techniques are often violated. Second, we analyze the main challenges (e.g., input distribution shift, non-representative data generation, and uninformative validation metrics) of the current leading benchmark, i.e., CLRS \\citep{deepmind2021clrs}, which contains 30 algorithmic reasoning tasks. We propose several solutions, including a simple-yet-effective fix to the input distribution shift and improved data generation. Finally, we propose an attention-based 2WL-graph neural network (GNN) processor which complements message-passing GNNs so their combination outperforms the state-of-the-art model by a 3% margin averaged over all algorithms. Our code is available at: \\url{https://github.com/smahdavi4/clrs}.",
+    "authors": [
+      "Sadegh Mahdavi",
+      "Kevin Swersky",
+      "Thomas Kipf",
+      "Milad Hashemi",
+      "Christos Thrampoulidis",
+      "Renjie Liao"
+    ],
+    "comment": "Transactions on Machine Learning Research (TMLR), 2023",
+    "journal_ref": null,
+    "primary_category": "cs.LG",
+    "_topics": [
+      "neural algorithmic reasoning (broad)"
+    ],
+    "_venue": "TMLR",
+    "_venue_source": "arxiv_metadata",
+    "_sources": [
+      "round1_arxiv",
+      "round2_s2_topic:neural algorithmic reasoning (broad)"
+    ],
+    "_raw_venue": "TMLR",
+    "s2_paper_id": "57196d1c3a7d8a3c8b074886858969dc16cb61d4",
+    "_s2_confirmed_venue_name": "Trans. Mach. Learn. Res.",
+    "_s2_paper_id_confirmed": "57196d1c3a7d8a3c8b074886858969dc16cb61d4",
+    "_bib_key": "mahdavi_towards_2023"
+  },
+  "ARXIV:1910.10593": {
+    "s2_paper_id": "a4a1a70b7cd477de254f88662787406dcd40d8bb",
+    "arxiv_id": "1910.10593",
+    "title": "Neural Execution of Graph Algorithms",
+    "published": "2019-01-01T00:00:00Z",
+    "summary": "Graph Neural Networks (GNNs) are a powerful representational tool for solving problems on graph-structured inputs. In almost all cases so far, however, they have been applied to directly recovering a final solution from raw inputs, without explicit guidance on how to structure their problem-solving. Here, instead, we focus on learning in the space of algorithms: we train several state-of-the-art GNN architectures to imitate individual steps of classical graph algorithms, parallel (breadth-first search, Bellman-Ford) as well as sequential (Prim's algorithm). As graph algorithms usually rely on making discrete decisions within neighbourhoods, we hypothesise that maximisation-based message passing neural networks are best-suited for such objectives, and validate this claim empirically. We also demonstrate how learning in the space of algorithms can yield new opportunities for positive transfer between tasks---showing how learning a shortest-path algorithm can be substantially improved when simultaneously learning a reachability algorithm.",
+    "s2_venue": "International Conference on Learning Representations",
+    "s2_publication_venue": {
+      "id": "939c6e1d-0d17-4d6e-8a82-66d960df0e40",
+      "name": "International Conference on Learning Representations",
+      "type": "conference",
+      "alternate_names": [
+        "Int Conf Learn Represent",
+        "ICLR"
+      ],
+      "url": "https://iclr.cc/"
+    },
+    "_venue": "international conference on learning representations",
+    "_venue_source": "s2_snowball_venue_field",
+    "_topics": [
+      "snowball:Neural Algorithmic Reasoning Velickovic  (refs)",
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (refs)"
+    ],
+    "_s2_source": [
+      "snowball:Neural Algorithmic Reasoning Velickovic  (refs)",
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (refs)"
+    ],
+    "_sources": [
+      "round2_s2_snowball"
+    ],
+    "_raw_venue": "international conference on learning representations",
+    "_s2_confirmed_venue_name": "International Conference on Learning Representations",
+    "_s2_paper_id_confirmed": "a4a1a70b7cd477de254f88662787406dcd40d8bb",
+    "_bib_key": "velickovic_neural_2020"
+  },
+  "ARXIV:2211.01980": {
+    "s2_paper_id": "dcf3caaf797f4496241c7375c0e8ede8cc5616f1",
+    "arxiv_id": "2211.01980",
+    "title": "Learning to Configure Computer Networks with Neural Algorithmic Reasoning",
+    "published": "2022-01-01T00:00:00Z",
+    "summary": "We present a new method for scaling automatic configuration of computer networks. The key idea is to relax the computationally hard search problem of finding a configuration that satisfies a given specification into an approximate objective amenable to learning-based techniques. Based on this idea, we train a neural algorithmic model which learns to generate configurations likely to (fully or partially) satisfy a given specification under existing routing protocols. By relaxing the rigid satisfaction guarantees, our approach (i) enables greater flexibility: it is protocol-agnostic, enables cross-protocol reasoning, and does not depend on hardcoded rules; and (ii) finds configurations for much larger computer networks than previously possible. Our learned synthesizer is up to 490x faster than state-of-the-art SMT-based methods, while producing configurations which on average satisfy more than 93% of the provided requirements.",
+    "s2_venue": "Neural Information Processing Systems",
+    "s2_publication_venue": {
+      "id": "d9720b90-d60b-48bc-9df8-87a30b9a60dd",
+      "name": "Neural Information Processing Systems",
+      "type": "conference",
+      "alternate_names": [
+        "Neural Inf Process Syst",
+        "NeurIPS",
+        "NIPS"
+      ],
+      "url": "http://neurips.cc/"
+    },
+    "_venue": "neural information processing systems",
+    "_venue_source": "s2_snowball_venue_field",
+    "_topics": [
+      "snowball:Neural Algorithmic Reasoning Velickovic  (cites)",
+      "neural algorithmic reasoning (broad)"
+    ],
+    "_s2_source": [
+      "snowball:Neural Algorithmic Reasoning Velickovic  (cites)"
+    ],
+    "_sources": [
+      "round2_s2_snowball",
+      "round2_s2_topic:neural algorithmic reasoning (broad)"
+    ],
+    "_raw_venue": "neural information processing systems",
+    "_s2_confirmed_venue_name": "Neural Information Processing Systems",
+    "_s2_paper_id_confirmed": "dcf3caaf797f4496241c7375c0e8ede8cc5616f1",
+    "_bib_key": "beurer-kellner_learning_2022"
+  },
+  "ARXIV:2105.14491": {
+    "s2_paper_id": "ab30672c8c5e4787f6a5985f26a8f281f0db2fb8",
+    "arxiv_id": "2105.14491",
+    "title": "How Attentive are Graph Attention Networks?",
+    "published": "2021-01-01T00:00:00Z",
+    "summary": "Graph Attention Networks (GATs) are one of the most popular GNN architectures and are considered as the state-of-the-art architecture for representation learning with graphs. In GAT, every node attends to its neighbors given its own representation as the query. However, in this paper we show that GAT computes a very limited kind of attention: the ranking of the attention scores is unconditioned on the query node. We formally define this restricted kind of attention as static attention and distinguish it from a strictly more expressive dynamic attention. Because GATs use a static attention mechanism, there are simple graph problems that GAT cannot express: in a controlled problem, we show that static attention hinders GAT from even fitting the training data. To remove this limitation, we introduce a simple fix by modifying the order of operations and propose GATv2: a dynamic graph attention variant that is strictly more expressive than GAT. We perform an extensive evaluation and show that GATv2 outperforms GAT across 11 OGB and other benchmarks while we match their parametric costs. Our code is available at https://github.com/tech-srl/how_attentive_are_gats . GATv2 is available as part of the PyTorch Geometric library, the Deep Graph Library, and the TensorFlow GNN library.",
+    "s2_venue": "International Conference on Learning Representations",
+    "s2_publication_venue": {
+      "id": "939c6e1d-0d17-4d6e-8a82-66d960df0e40",
+      "name": "International Conference on Learning Representations",
+      "type": "conference",
+      "alternate_names": [
+        "Int Conf Learn Represent",
+        "ICLR"
+      ],
+      "url": "https://iclr.cc/"
+    },
+    "_venue": "international conference on learning representations",
+    "_venue_source": "s2_snowball_venue_field",
+    "_topics": [
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (refs)"
+    ],
+    "_s2_source": [
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (refs)"
+    ],
+    "_sources": [
+      "round2_s2_snowball"
+    ],
+    "_raw_venue": "international conference on learning representations",
+    "_s2_confirmed_venue_name": "International Conference on Learning Representations",
+    "_s2_paper_id_confirmed": "ab30672c8c5e4787f6a5985f26a8f281f0db2fb8",
+    "_bib_key": "brody_how_2022"
+  },
+  "ARXIV:2006.08084": {
+    "s2_paper_id": "af7307c05027fb6c5e907cdcb29af0b149db7056",
+    "arxiv_id": "2006.08084",
+    "title": "Neural Execution Engines: Learning to Execute Subroutines",
+    "published": "2020-01-01T00:00:00Z",
+    "summary": "A significant effort has been made to train neural networks that replicate algorithmic reasoning, but they often fail to learn the abstract concepts underlying these algorithms. This is evidenced by their inability to generalize to data distributions that are outside of their restricted training sets, namely larger inputs and unseen data. We study these generalization issues at the level of numerical subroutines that comprise common algorithms like sorting, shortest paths, and minimum spanning trees. First, we observe that transformer-based sequence-to-sequence models can learn subroutines like sorting a list of numbers, but their performance rapidly degrades as the length of lists grows beyond those found in the training set. We demonstrate that this is due to attention weights that lose fidelity with longer sequences, particularly when the input numbers are numerically similar. To address the issue, we propose a learned conditional masking mechanism, which enables the model to strongly generalize far outside of its training range with near-perfect accuracy on a variety of algorithms. Second, to generalize to unseen data, we show that encoding numbers with a binary representation leads to embeddings with rich structure once trained on downstream tasks like addition or multiplication. This allows the embedding to handle missing data by faithfully interpolating numbers not seen during training.",
+    "s2_venue": "Neural Information Processing Systems",
+    "s2_publication_venue": {
+      "id": "d9720b90-d60b-48bc-9df8-87a30b9a60dd",
+      "name": "Neural Information Processing Systems",
+      "type": "conference",
+      "alternate_names": [
+        "Neural Inf Process Syst",
+        "NeurIPS",
+        "NIPS"
+      ],
+      "url": "http://neurips.cc/"
+    },
+    "_venue": "neural information processing systems",
+    "_venue_source": "s2_snowball_venue_field",
+    "_topics": [
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (refs)"
+    ],
+    "_s2_source": [
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (refs)"
+    ],
+    "_sources": [
+      "round2_s2_snowball"
+    ],
+    "_raw_venue": "neural information processing systems",
+    "_s2_confirmed_venue_name": "Neural Information Processing Systems",
+    "_s2_paper_id_confirmed": "af7307c05027fb6c5e907cdcb29af0b149db7056",
+    "_bib_key": "yan_neural_2020"
+  },
+  "ARXIV:1906.05381": {
+    "s2_paper_id": "3eb44cc190093ba35e5cb6c54d107cd9220d58f5",
+    "arxiv_id": "1906.05381",
+    "title": "Compositional generalization through meta sequence-to-sequence learning",
+    "published": "2019-01-01T00:00:00Z",
+    "summary": "People can learn a new concept and use it compositionally, understanding how to \"blicket twice\" after learning how to \"blicket.\" In contrast, powerful sequence-to-sequence (seq2seq) neural networks fail such tests of compositionality, especially when composing new concepts together with existing concepts. In this paper, I show how memory-augmented neural networks can be trained to generalize compositionally through meta seq2seq learning. In this approach, models train on a series of seq2seq problems to acquire the compositional skills needed to solve new seq2seq problems. Meta se2seq learning solves several of the SCAN tests for compositional learning and can learn to apply implicit rules to variables.",
+    "s2_venue": "Neural Information Processing Systems",
+    "s2_publication_venue": {
+      "id": "d9720b90-d60b-48bc-9df8-87a30b9a60dd",
+      "name": "Neural Information Processing Systems",
+      "type": "conference",
+      "alternate_names": [
+        "Neural Inf Process Syst",
+        "NeurIPS",
+        "NIPS"
+      ],
+      "url": "http://neurips.cc/"
+    },
+    "_venue": "neural information processing systems",
+    "_venue_source": "s2_snowball_venue_field",
+    "_topics": [
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (refs)",
+      "snowball:Human-like systematic generalization thr (refs)"
+    ],
+    "_s2_source": [
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (refs)",
+      "snowball:Human-like systematic generalization thr (refs)"
+    ],
+    "_sources": [
+      "round2_s2_snowball"
+    ],
+    "_raw_venue": "neural information processing systems",
+    "_s2_confirmed_venue_name": "Neural Information Processing Systems",
+    "_s2_paper_id_confirmed": "3eb44cc190093ba35e5cb6c54d107cd9220d58f5",
+    "_bib_key": "lake_compositional_2019"
+  },
+  "ARXIV:1710.10903": {
+    "s2_paper_id": "33998aff64ce51df8dee45989cdca4b6b1329ec4",
+    "arxiv_id": "1710.10903",
+    "title": "Graph Attention Networks",
+    "published": "2017-01-01T00:00:00Z",
+    "summary": "We present graph attention networks (GATs), novel neural network architectures that operate on graph-structured data, leveraging masked self-attentional layers to address the shortcomings of prior methods based on graph convolutions or their approximations. By stacking layers in which nodes are able to attend over their neighborhoods' features, we enable (implicitly) specifying different weights to different nodes in a neighborhood, without requiring any kind of costly matrix operation (such as inversion) or depending on knowing the graph structure upfront. In this way, we address several key challenges of spectral-based graph neural networks simultaneously, and make our model readily applicable to inductive as well as transductive problems. Our GAT models have achieved or matched state-of-the-art results across four established transductive and inductive graph benchmarks: the Cora, Citeseer and Pubmed citation network datasets, as well as a protein-protein interaction dataset (wherein test graphs remain unseen during training).",
+    "s2_venue": "International Conference on Learning Representations",
+    "s2_publication_venue": {
+      "id": "939c6e1d-0d17-4d6e-8a82-66d960df0e40",
+      "name": "International Conference on Learning Representations",
+      "type": "conference",
+      "alternate_names": [
+        "Int Conf Learn Represent",
+        "ICLR"
+      ],
+      "url": "https://iclr.cc/"
+    },
+    "_venue": "international conference on learning representations",
+    "_venue_source": "s2_snowball_venue_field",
+    "_topics": [
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (refs)",
+      "snowball:Relational inductive biases deep learnin (refs)"
+    ],
+    "_s2_source": [
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (refs)",
+      "snowball:Relational inductive biases deep learnin (refs)"
+    ],
+    "_sources": [
+      "round2_s2_snowball"
+    ],
+    "_raw_venue": "international conference on learning representations",
+    "_s2_confirmed_venue_name": "International Conference on Learning Representations",
+    "_s2_paper_id_confirmed": "33998aff64ce51df8dee45989cdca4b6b1329ec4",
+    "_bib_key": "velickovic_graph_2018"
+  },
+  "ARXIV:1704.01212": {
+    "s2_paper_id": "e24cdf73b3e7e590c2fe5ecac9ae8aa983801367",
+    "arxiv_id": "1704.01212",
+    "title": "Neural Message Passing for Quantum Chemistry",
+    "published": "2017-01-01T00:00:00Z",
+    "summary": "Supervised learning on molecules has incredible potential to be useful in chemistry, drug discovery, and materials science. Luckily, several promising and closely related neural network models invariant to molecular symmetries have already been described in the literature. These models learn a message passing algorithm and aggregation procedure to compute a function of their entire input graph. At this point, the next step is to find a particularly effective variant of this general approach and apply it to chemical prediction benchmarks until we either solve them or reach the limits of the approach. In this paper, we reformulate existing models into a single common framework we call Message Passing Neural Networks (MPNNs) and explore additional novel variations within this framework. Using MPNNs we demonstrate state of the art results on an important molecular property prediction benchmark; these results are strong enough that we believe future work should focus on datasets with larger molecules or more accurate ground truth labels.",
+    "s2_venue": "International Conference on Machine Learning",
+    "s2_publication_venue": {
+      "id": "fc0a208c-acb7-47dc-a0d4-af8190e21d29",
+      "name": "International Conference on Machine Learning",
+      "type": "conference",
+      "alternate_names": [
+        "ICML",
+        "Int Conf Mach Learn"
+      ],
+      "url": "https://icml.cc/"
+    },
+    "_venue": "international conference on machine learning",
+    "_venue_source": "s2_snowball_venue_field",
+    "_topics": [
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (refs)",
+      "snowball:Relational inductive biases deep learnin (refs)"
+    ],
+    "_s2_source": [
+      "snowball:The CLRS Algorithmic Reasoning Benchmark (refs)",
+      "snowball:Relational inductive biases deep learnin (refs)"
+    ],
+    "_sources": [
+      "round2_s2_snowball"
+    ],
+    "_raw_venue": "international conference on machine learning",
+    "_s2_confirmed_venue_name": "International Conference on Machine Learning",
+    "_s2_paper_id_confirmed": "e24cdf73b3e7e590c2fe5ecac9ae8aa983801367",
+    "_bib_key": "gilmer_neural_2017"
+  },
+  "ARXIV:1905.10307": {
+    "s2_paper_id": "3880fa12f4a19e839f812819eda42a631278535f",
+    "arxiv_id": "1905.10307",
+    "title": "An Explicitly Relational Neural Network Architecture",
+    "published": "2019-01-01T00:00:00Z",
+    "summary": "With a view to bridging the gap between deep learning and symbolic AI, we present a novel end-to-end neural network architecture that learns to form propositional representations with an explicitly relational structure from raw pixel data. In order to evaluate and analyse the architecture, we introduce a family of simple visual relational reasoning tasks of varying complexity. We show that the proposed architecture, when pre-trained on a curriculum of such tasks, learns to generate reusable representations that better facilitate subsequent learning on previously unseen tasks when compared to a number of baseline architectures. The workings of a successfully trained model are visualised to shed some light on how the architecture functions.",
+    "s2_venue": "International Conference on Machine Learning",
+    "s2_publication_venue": {
+      "id": "fc0a208c-acb7-47dc-a0d4-af8190e21d29",
+      "name": "International Conference on Machine Learning",
+      "type": "conference",
+      "alternate_names": [
+        "ICML",
+        "Int Conf Mach Learn"
+      ],
+      "url": "https://icml.cc/"
+    },
+    "_venue": "international conference on machine learning",
+    "_venue_source": "s2_snowball_venue_field",
+    "_topics": [
+      "snowball:Emergent Symbols through Binding in Exte (refs)"
+    ],
+    "_s2_source": [
+      "snowball:Emergent Symbols through Binding in Exte (refs)"
+    ],
+    "_sources": [
+      "round2_s2_snowball"
+    ],
+    "_raw_venue": "international conference on machine learning",
+    "_s2_confirmed_venue_name": "International Conference on Machine Learning",
+    "_s2_paper_id_confirmed": "3880fa12f4a19e839f812819eda42a631278535f",
+    "_bib_key": "shanahan_explicitly_2020"
+  },
+  "ARXIV:1807.04225": {
+    "s2_paper_id": "acc43abe319bca7652a91f7d4ca6187049fb82e4",
+    "arxiv_id": "1807.04225",
+    "title": "Measuring abstract reasoning in neural networks",
+    "published": "2018-01-01T00:00:00Z",
+    "summary": "Whether neural networks can learn abstract reasoning or whether they merely rely on superficial statistics is a topic of recent debate. Here, we propose a dataset and challenge designed to probe abstract reasoning, inspired by a well-known human IQ test. To succeed at this challenge, models must cope with various generalisation `regimes' in which the training and test data differ in clearly-defined ways. We show that popular models such as ResNets perform poorly, even when the training and test sets differ only minimally, and we present a novel architecture, with a structure designed to encourage reasoning, that does significantly better. When we vary the way in which the test questions and training data differ, we find that our model is notably proficient at certain forms of generalisation, but notably weak at others. We further show that the model's ability to generalise improves markedly if it is trained to predict symbolic explanations for its answers. Altogether, we introduce and explore ways to both measure and induce stronger abstract reasoning in neural networks. Our freely-available dataset should motivate further progress in this direction.",
+    "s2_venue": "International Conference on Machine Learning",
+    "s2_publication_venue": {
+      "id": "fc0a208c-acb7-47dc-a0d4-af8190e21d29",
+      "name": "International Conference on Machine Learning",
+      "type": "conference",
+      "alternate_names": [
+        "ICML",
+        "Int Conf Mach Learn"
+      ],
+      "url": "https://icml.cc/"
+    },
+    "_venue": "international conference on machine learning",
+    "_venue_source": "s2_snowball_venue_field",
+    "_topics": [
+      "snowball:Emergent Symbols through Binding in Exte (refs)"
+    ],
+    "_s2_source": [
+      "snowball:Emergent Symbols through Binding in Exte (refs)"
+    ],
+    "_sources": [
+      "round2_s2_snowball"
+    ],
+    "_raw_venue": "international conference on machine learning",
+    "_s2_confirmed_venue_name": "International Conference on Machine Learning",
+    "_s2_paper_id_confirmed": "acc43abe319bca7652a91f7d4ca6187049fb82e4",
+    "_bib_key": "barrett_measuring_2018"
+  },
+  "ARXIV:1706.01427": {
+    "s2_paper_id": "007112213ece771be72cbecfd59f048209facabd",
+    "arxiv_id": "1706.01427",
+    "title": "A simple neural network module for relational reasoning",
+    "published": "2017-01-01T00:00:00Z",
+    "summary": "Relational reasoning is a central component of generally intelligent behavior, but has proven difficult for neural networks to learn. In this paper we describe how to use Relation Networks (RNs) as a simple plug-and-play module to solve problems that fundamentally hinge on relational reasoning. We tested RN-augmented networks on three tasks: visual question answering using a challenging dataset called CLEVR, on which we achieve state-of-the-art, super-human performance; text-based question answering using the bAbI suite of tasks; and complex reasoning about dynamic physical systems. Then, using a curated dataset called Sort-of-CLEVR we show that powerful convolutional networks do not have a general capacity to solve relational questions, but can gain this capacity when augmented with RNs. Our work shows how a deep learning architecture equipped with an RN module can implicitly discover and learn to reason about entities and their relations.",
+    "s2_venue": "Neural Information Processing Systems",
+    "s2_publication_venue": {
+      "id": "d9720b90-d60b-48bc-9df8-87a30b9a60dd",
+      "name": "Neural Information Processing Systems",
+      "type": "conference",
+      "alternate_names": [
+        "Neural Inf Process Syst",
+        "NeurIPS",
+        "NIPS"
+      ],
+      "url": "http://neurips.cc/"
+    },
+    "_venue": "neural information processing systems",
+    "_venue_source": "s2_snowball_venue_field",
+    "_topics": [
+      "snowball:Emergent Symbols through Binding in Exte (refs)",
+      "snowball:Relational inductive biases deep learnin (refs)"
+    ],
+    "_s2_source": [
+      "snowball:Emergent Symbols through Binding in Exte (refs)",
+      "snowball:Relational inductive biases deep learnin (refs)"
+    ],
+    "_sources": [
+      "round2_s2_snowball"
+    ],
+    "_raw_venue": "neural information processing systems",
+    "_s2_confirmed_venue_name": "Neural Information Processing Systems",
+    "_s2_paper_id_confirmed": "007112213ece771be72cbecfd59f048209facabd",
+    "_bib_key": "santoro_simple_2017"
+  },
+  "ARXIV:2406.09949": {
+    "s2_paper_id": "62c22f4ce7f431e1e0e574d0508fc8496cb1cbe3",
+    "arxiv_id": "2406.09949",
+    "title": "Neural Concept Binder",
+    "published": "2024-01-01T00:00:00Z",
+    "summary": "The challenge in object-based visual reasoning lies in generating concept representations that are both descriptive and distinct. Achieving this in an unsupervised manner requires human users to understand the model's learned concepts and, if necessary, revise incorrect ones. To address this challenge, we introduce the Neural Concept Binder (NCB), a novel framework for deriving both discrete and continuous concept representations, which we refer to as\"concept-slot encodings\". NCB employs two types of binding:\"soft binding\", which leverages the recent SysBinder mechanism to obtain object-factor encodings, and subsequent\"hard binding\", achieved through hierarchical clustering and retrieval-based inference. This enables obtaining expressive, discrete representations from unlabeled images. Moreover, the structured nature of NCB's concept representations allows for intuitive inspection and the straightforward integration of external knowledge, such as human input or insights from other AI models like GPT-4. Additionally, we demonstrate that incorporating the hard binding mechanism preserves model performance while enabling seamless integration into both neural and symbolic modules for complex reasoning tasks. We validate the effectiveness of NCB through evaluations on our newly introduced CLEVR-Sudoku dataset.",
+    "s2_venue": "Neural Information Processing Systems",
+    "s2_publication_venue": {
+      "id": "d9720b90-d60b-48bc-9df8-87a30b9a60dd",
+      "name": "Neural Information Processing Systems",
+      "type": "conference",
+      "alternate_names": [
+        "Neural Inf Process Syst",
+        "NeurIPS",
+        "NIPS"
+      ],
+      "url": "http://neurips.cc/"
+    },
+    "_venue": "neural information processing systems",
+    "_venue_source": "s2_snowball_venue_field",
+    "_topics": [
+      "snowball:Emergent Symbols through Binding in Exte (cites)"
+    ],
+    "_s2_source": [
+      "snowball:Emergent Symbols through Binding in Exte (cites)"
+    ],
+    "_sources": [
+      "round2_s2_snowball"
+    ],
+    "_raw_venue": "neural information processing systems",
+    "_s2_confirmed_venue_name": "Neural Information Processing Systems",
+    "_s2_paper_id_confirmed": "62c22f4ce7f431e1e0e574d0508fc8496cb1cbe3",
+    "_bib_key": "stammer_neural_2024"
+  },
+  "ARXIV:2405.16727": {
+    "s2_paper_id": "2c33062b8f729cc000a6ac16d80dfd1d167f957a",
+    "arxiv_id": "2405.16727",
+    "title": "Disentangling and Integrating Relational and Sensory Information in Transformer Architectures",
+    "published": "2024-01-01T00:00:00Z",
+    "summary": "Relational reasoning is a central component of generally intelligent systems, enabling robust and data-efficient inductive generalization. Recent empirical evidence shows that many existing neural architectures, including Transformers, struggle with tasks requiring relational reasoning. In this work, we distinguish between two types of information: sensory information about the properties of individual objects, and relational information about the relationships between objects. While neural attention provides a powerful mechanism for controlling the flow of sensory information between objects, the Transformer lacks an explicit computational mechanism for routing and processing relational information. To address this limitation, we propose an architectural extension of the Transformer framework that we call the Dual Attention Transformer (DAT), featuring two distinct attention mechanisms: sensory attention for directing the flow of sensory information, and a novel relational attention mechanism for directing the flow of relational information. We empirically evaluate DAT on a diverse set of tasks ranging from synthetic relational benchmarks to complex real-world tasks such as language modeling and visual processing. Our results demonstrate that integrating explicit relational computational mechanisms into the Transformer architecture leads to significant performance gains in terms of data efficiency and parameter efficiency.",
+    "s2_venue": "International Conference on Machine Learning",
+    "s2_publication_venue": {
+      "id": "fc0a208c-acb7-47dc-a0d4-af8190e21d29",
+      "name": "International Conference on Machine Learning",
+      "type": "conference",
+      "alternate_names": [
+        "ICML",
+        "Int Conf Mach Learn"
+      ],
+      "url": "https://icml.cc/"
+    },
+    "_venue": "international conference on machine learning",
+    "_venue_source": "s2_snowball_venue_field",
+    "_topics": [
+      "snowball:Emergent Symbols through Binding in Exte (cites)"
+    ],
+    "_s2_source": [
+      "snowball:Emergent Symbols through Binding in Exte (cites)"
+    ],
+    "_sources": [
+      "round2_s2_snowball"
+    ],
+    "_raw_venue": "international conference on machine learning",
+    "_s2_confirmed_venue_name": "International Conference on Machine Learning",
+    "_s2_paper_id_confirmed": "2c33062b8f729cc000a6ac16d80dfd1d167f957a",
+    "_bib_key": "altabaa_disentangling_2024"
+  },
+  "ARXIV:2403.03458": {
+    "s2_paper_id": "f00eabea95656477e3b4800e800c08e990b5287c",
+    "arxiv_id": "2403.03458",
+    "title": "Slot Abstractors: Toward Scalable Abstract Visual Reasoning",
+    "published": "2024-01-01T00:00:00Z",
+    "summary": "Abstract visual reasoning is a characteristically human ability, allowing the identification of relational patterns that are abstracted away from object features, and the systematic generalization of those patterns to unseen problems. Recent work has demonstrated strong systematic generalization in visual reasoning tasks involving multi-object inputs, through the integration of slot-based methods used for extracting object-centric representations coupled with strong inductive biases for relational abstraction. However, this approach was limited to problems containing a single rule, and was not scalable to visual reasoning problems containing a large number of objects. Other recent work proposed Abstractors, an extension of Transformers that incorporates strong relational inductive biases, thereby inheriting the Transformer's scalability and multi-head architecture, but it has yet to be demonstrated how this approach might be applied to multi-object visual inputs. Here we combine the strengths of the above approaches and propose Slot Abstractors, an approach to abstract visual reasoning that can be scaled to problems involving a large number of objects and multiple relations among them. The approach displays state-of-the-art performance across four abstract visual reasoning tasks, as well as an abstract reasoning task involving real-world images.",
+    "s2_venue": "International Conference on Machine Learning",
+    "s2_publication_venue": {
+      "id": "fc0a208c-acb7-47dc-a0d4-af8190e21d29",
+      "name": "International Conference on Machine Learning",
+      "type": "conference",
+      "alternate_names": [
+        "ICML",
+        "Int Conf Mach Learn"
+      ],
+      "url": "https://icml.cc/"
+    },
+    "_venue": "international conference on machine learning",
+    "_venue_source": "s2_snowball_venue_field",
+    "_topics": [
+      "snowball:Emergent Symbols through Binding in Exte (cites)",
+      "snowball:Abstractors Transformer Modules for Symb (cites)"
+    ],
+    "_s2_source": [
+      "snowball:Emergent Symbols through Binding in Exte (cites)",
+      "snowball:Abstractors Transformer Modules for Symb (cites)"
+    ],
+    "_sources": [
+      "round2_s2_snowball"
+    ],
+    "_raw_venue": "international conference on machine learning",
+    "_s2_confirmed_venue_name": "International Conference on Machine Learning",
+    "_s2_paper_id_confirmed": "f00eabea95656477e3b4800e800c08e990b5287c",
+    "_bib_key": "mondal_slot_2024"
+  },
+  "ARXIV:2306.02500": {
+    "s2_paper_id": "fc1774419f418fb79451c0bde5d64ae4ce8d5b31",
+    "arxiv_id": "2306.02500",
+    "title": "Systematic Visual Reasoning through Object-Centric Relational Abstraction",
+    "published": "2023-01-01T00:00:00Z",
+    "summary": "Human visual reasoning is characterized by an ability to identify abstract patterns from only a small number of examples, and to systematically generalize those patterns to novel inputs. This capacity depends in large part on our ability to represent complex visual inputs in terms of both objects and relations. Recent work in computer vision has introduced models with the capacity to extract object-centric representations, leading to the ability to process multi-object visual inputs, but falling short of the systematic generalization displayed by human reasoning. Other recent models have employed inductive biases for relational abstraction to achieve systematic generalization of learned abstract rules, but have generally assumed the presence of object-focused inputs. Here, we combine these two approaches, introducing Object-Centric Relational Abstraction (OCRA), a model that extracts explicit representations of both objects and abstract relations, and achieves strong systematic generalization in tasks (including a novel dataset, CLEVR-ART, with greater visual complexity) involving complex visual displays.",
+    "s2_venue": "Neural Information Processing Systems",
+    "s2_publication_venue": {
+      "id": "d9720b90-d60b-48bc-9df8-87a30b9a60dd",
+      "name": "Neural Information Processing Systems",
+      "type": "conference",
+      "alternate_names": [
+        "Neural Inf Process Syst",
+        "NeurIPS",
+        "NIPS"
+      ],
+      "url": "http://neurips.cc/"
+    },
+    "_venue": "neural information processing systems",
+    "_venue_source": "s2_snowball_venue_field",
+    "_topics": [
+      "snowball:Emergent Symbols through Binding in Exte (cites)",
+      "snowball:Abstractors Transformer Modules for Symb (cites)"
+    ],
+    "_s2_source": [
+      "snowball:Emergent Symbols through Binding in Exte (cites)",
+      "snowball:Abstractors Transformer Modules for Symb (cites)"
+    ],
+    "_sources": [
+      "round2_s2_snowball"
+    ],
+    "_raw_venue": "neural information processing systems",
+    "_s2_confirmed_venue_name": "Neural Information Processing Systems",
+    "_s2_paper_id_confirmed": "fc1774419f418fb79451c0bde5d64ae4ce8d5b31",
+    "_bib_key": "webb_systematic_2023"
+  },
+  "ARXIV:2304.00195": {
+    "s2_paper_id": "cd7fb975393ea4fbc3d3f4cc0685a03b9ffc6c5e",
+    "arxiv_id": "2304.00195",
+    "title": "Abstractors and relational cross-attention: An inductive bias for explicit relational reasoning in Transformers",
+    "published": "2023-01-01T00:00:00Z",
+    "summary": "An extension of Transformers is proposed that enables explicit relational reasoning through a novel module called the Abstractor. At the core of the Abstractor is a variant of attention called relational cross-attention. The approach is motivated by an architectural inductive bias for relational learning that disentangles relational information from object-level features. This enables explicit relational reasoning, supporting abstraction and generalization from limited data. The Abstractor is first evaluated on simple discriminative relational tasks and compared to existing relational architectures. Next, the Abstractor is evaluated on purely relational sequence-to-sequence tasks, where dramatic improvements are seen in sample efficiency compared to standard Transformers. Finally, Abstractors are evaluated on a collection of tasks based on mathematical problem solving, where consistent improvements in performance and sample efficiency are observed.",
+    "s2_venue": "International Conference on Learning Representations",
+    "s2_publication_venue": {
+      "id": "939c6e1d-0d17-4d6e-8a82-66d960df0e40",
+      "name": "International Conference on Learning Representations",
+      "type": "conference",
+      "alternate_names": [
+        "Int Conf Learn Represent",
+        "ICLR"
+      ],
+      "url": "https://iclr.cc/"
+    },
+    "_venue": "international conference on learning representations",
+    "_venue_source": "s2_snowball_venue_field",
+    "_topics": [
+      "snowball:Emergent Symbols through Binding in Exte (cites)"
+    ],
+    "_s2_source": [
+      "snowball:Emergent Symbols through Binding in Exte (cites)"
+    ],
+    "_sources": [
+      "round2_s2_snowball"
+    ],
+    "_raw_venue": "international conference on learning representations",
+    "_s2_confirmed_venue_name": "International Conference on Learning Representations",
+    "_s2_paper_id_confirmed": "cd7fb975393ea4fbc3d3f4cc0685a03b9ffc6c5e",
+    "_bib_key": "altabaa_abstractors_2024"
+  },
+  "ARXIV:1706.02216": {
+    "s2_paper_id": "6b7d6e6416343b2a122f8416e69059ce919026ef",
+    "arxiv_id": "1706.02216",
+    "title": "Inductive Representation Learning on Large Graphs",
+    "published": "2017-01-01T00:00:00Z",
+    "summary": "Low-dimensional embeddings of nodes in large graphs have proved extremely useful in a variety of prediction tasks, from content recommendation to identifying protein functions. However, most existing approaches require that all nodes in the graph are present during training of the embeddings; these previous approaches are inherently transductive and do not naturally generalize to unseen nodes. Here we present GraphSAGE, a general, inductive framework that leverages node feature information (e.g., text attributes) to efficiently generate node embeddings for previously unseen data. Instead of training individual embeddings for each node, we learn a function that generates embeddings by sampling and aggregating features from a node's local neighborhood. Our algorithm outperforms strong baselines on three inductive node-classification benchmarks: we classify the category of unseen nodes in evolving information graphs based on citation and Reddit post data, and we show that our algorithm generalizes to completely unseen graphs using a multi-graph dataset of protein-protein interactions.",
+    "s2_venue": "Neural Information Processing Systems",
+    "s2_publication_venue": {
+      "id": "d9720b90-d60b-48bc-9df8-87a30b9a60dd",
+      "name": "Neural Information Processing Systems",
+      "type": "conference",
+      "alternate_names": [
+        "Neural Inf Process Syst",
+        "NeurIPS",
+        "NIPS"
+      ],
+      "url": "http://neurips.cc/"
+    },
+    "_venue": "neural information processing systems",
+    "_venue_source": "s2_snowball_venue_field",
+    "_topics": [
+      "snowball:Relational inductive biases deep learnin (refs)"
+    ],
+    "_s2_source": [
+      "snowball:Relational inductive biases deep learnin (refs)"
+    ],
+    "_sources": [
+      "round2_s2_snowball"
+    ],
+    "_raw_venue": "neural information processing systems",
+    "_s2_confirmed_venue_name": "Neural Information Processing Systems",
+    "_s2_paper_id_confirmed": "6b7d6e6416343b2a122f8416e69059ce919026ef",
+    "_bib_key": "hamilton_inductive_2017"
+  }
+}

@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Literature Coverage Validation — Generalist IDS via Neural Algorithmic Alignment</title>
+<meta name="description" content="Full methodology, results, and browsable paper list for the literature-coverage validation search conducted for this paper.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="hero" style="padding: 44px 0 40px;">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">← Project page</a> &middot; Complementary material</div>
+    <div class="kicker"><span class="dot"></span>Literature Coverage Validation &middot; PRISMA-ScR</div>
+    <h1 class="title" style="font-size: clamp(1.6rem, 3.4vw, 2.2rem);">The literature-coverage validation search behind this paper's taxonomy</h1>
+    <p class="subtitle">Full methodology, results, and a browsable list of every paper it surfaced</p>
+    <div class="badges">
+      <span class="badge">🗓️ Conducted August 2026</span>
+      <span class="badge">🔎 658 candidates screened</span>
+      <span class="badge">📚 218 eligible papers</span>
+      <span class="badge">⚙️ Fully scripted &amp; reproducible</span>
+    </div>
+  </div>
+</header>
+
+<nav class="toc">
+  <div class="wrap-wide">
+    <a href="#purpose">Purpose</a>
+    <a href="#flow">Results overview</a>
+    <a href="#sources">Sources</a>
+    <a href="#queries">14 queries</a>
+    <a href="#snowball">Citation snowball</a>
+    <a href="#screening">Screening rules</a>
+    <a href="#browse">Browse the papers</a>
+    <a href="#limits">Limitations</a>
+  </div>
+</nav>
+
+<main>
+
+  <section id="purpose">
+    <div class="wrap">
+      <div class="section-num">01</div>
+      <h2 class="section-title">Purpose &amp; framing</h2>
+      <div class="prose">
+        <p>The taxonomy of algorithmic inductive biases presented in the paper was developed from the authors' domain expertise — a conceptual/vision contribution, in the tradition of Grant and Booth's typology of review types, rather than an outcome-synthesising systematic review. This page documents a separate, bounded piece of work: a reproducible <b>literature-coverage validation search</b>, conducted after the taxonomy was already drafted, whose only purpose is to check &mdash; mechanically, independently of the authors' own judgement &mdash; how well the existing bibliography reflects the top tier of the relevant literature, and to surface any topically relevant work at those venues that the original synthesis missed.</p>
+        <p>The search follows <b>PRISMA-ScR</b>, the PRISMA extension for scoping reviews, which is the appropriate standard for a review that maps a concept space rather than pools quantitative outcomes across studies. Every step below is scripted, checkpointed, and re-runnable; the raw output of every step is published alongside the scripts in this repository's <a href="https://github.com/QwertyJacob/generalist_ids_neural_algo_alignment/tree/main/scoping_review"><code>scoping_review/</code></a> folder.</p>
+      </div>
+      <div class="stat-row">
+        <div class="stat-tile"><span class="stat-n">658</span><span class="stat-l">Candidates identified</span></div>
+        <div class="stat-tile"><span class="stat-n">218</span><span class="stat-l">Eligible papers</span></div>
+        <div class="stat-tile"><span class="stat-n">440</span><span class="stat-l">Excluded (venue)</span></div>
+        <div class="stat-tile"><span class="stat-n">23</span><span class="stat-l">Already cited</span></div>
+        <div class="stat-tile"><span class="stat-n">195</span><span class="stat-l">New candidates</span></div>
+        <div class="stat-tile"><span class="stat-n">14</span><span class="stat-l">Topic queries</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="wrap">
+      <div class="section-num">02</div>
+      <h2 class="section-title">Results overview</h2>
+      <p class="section-lede">Identification pooled three independent search passes; screening kept only papers confirmed at a venue on the allow-list.</p>
+
+      <div class="flow">
+        <div class="flow-box">
+          <b>Identification — 658 unique candidates</b>
+          <span>227 arXiv keyword search &middot; 131 Semantic Scholar citation-graph snowball &middot; 300 Semantic Scholar topic search<br>(deduplicated by arXiv&nbsp;ID / Semantic Scholar paperId / normalised title)</span>
+        </div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-box">
+          <b>Screening</b>
+          <span>Venue confirmed against the protocol allow-list, using arXiv self-reported metadata, DBLP title-verified lookup, and Semantic Scholar's structured venue fields</span>
+        </div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-branch">
+          <div class="flow-box excluded">
+            <b>Excluded — 440</b>
+            <span>No confirmed venue on the allow-list</span>
+          </div>
+          <div class="flow-box eligible">
+            <b>Eligible — 218</b>
+            <span>Confirmed at an allow-listed venue</span>
+          </div>
+        </div>
+        <div class="flow-arrow">↓ <span style="font-size:0.72rem; font-family:var(--sans);">split of the 218 eligible papers</span></div>
+        <div class="flow-branch">
+          <div class="flow-box cited">
+            <b>Already cited — 23</b>
+            <span>Independent rediscovery</span>
+          </div>
+          <div class="flow-box new">
+            <b>New — 195</b>
+            <span>Not yet cited in the manuscript</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <p><b>Reading the diagram:</b> of the 218 eligible papers, 23 were already in this paper's bibliography — an independent, mechanical search rediscovering a meaningful slice of what the authors had already cited from expertise. Of the 195 new candidates, only about 5 touch network intrusion detection or cybersecurity directly; the rest are machine-learning-theory work (geometric deep learning, compositional generalisation, representation learning, and related topics) with no security angle — consistent with this paper's explicitly forward-looking framing.</p>
+        <p>As a separate, narrower cross-check computed directly from citation metadata rather than from this search pool: 67 of the paper's 266 total citations (25.2%) independently confirm a venue on the same allow-list.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sources">
+    <div class="wrap">
+      <div class="section-num">03</div>
+      <h2 class="section-title">Data sources</h2>
+      <p class="section-lede">Three public, free databases, each used for what it is authoritative at.</p>
+      <div class="method-grid">
+        <div class="method-card">
+          <h4>arXiv API</h4>
+          <p>The preprint server most ML/security researchers post to. Reliable, fast, gives full abstracts, and authors often self-report their acceptance venue in the comment field. Used for the 14 topic-query keyword search (discovery).</p>
+        </div>
+        <div class="method-card">
+          <h4>Semantic Scholar API</h4>
+          <p>A large academic search engine with a citation graph and structured venue fields. Used both for citation-graph snowballing from seed papers and as a topic-query keyword search source, plus batch venue confirmation.</p>
+        </div>
+        <div class="method-card">
+          <h4>DBLP</h4>
+          <p>The standard computer-science bibliography. Authoritative and fast, with no rate-limit problems. Used as a venue-confirmation fallback whenever arXiv's self-reported metadata was missing or ambiguous, matched by exact title-word overlap.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="queries">
+    <div class="wrap-wide">
+      <div class="section-num">04</div>
+      <h2 class="section-title">The 14 topic queries</h2>
+      <p class="section-lede">One dedicated search per topic in the paper's stated scope, run against both arXiv (field-query syntax) and Semantic Scholar (plain-language search).</p>
+      <div class="table-scroll">
+        <table class="query-table">
+          <thead>
+            <tr><th>Topic</th><th>arXiv query</th><th>Semantic Scholar query</th></tr>
+          </thead>
+          <tbody id="query-table-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="snowball">
+    <div class="wrap">
+      <div class="section-num">05</div>
+      <h2 class="section-title">Citation-graph snowballing</h2>
+      <div class="prose">
+        <p>Beyond keyword search, the pipeline snowballed outward from ten seed papers anchoring this work's own rationale chain — the intellectual lineage of neural algorithmic reasoning, geometric deep learning, and the relational bottleneck that motivates the taxonomy. Nine of the ten resolved to a confident match (requiring at least 50% title-word overlap between the query and the top hit); the tenth returned no sufficiently similar result and was skipped rather than risk snowballing from the wrong paper.</p>
+      </div>
+      <ul class="seed-list" id="seed-list"></ul>
+      <div class="callout" style="margin-top:22px;">
+        <p>For each resolved seed, both its backward references and forward citations (up to 500 each) were pulled from Semantic Scholar, and an item was kept only if it satisfied <b>both</b>: (a) its own venue, taken directly from the API response, already matched the allow-list, <b>and</b> (b) its title or abstract hit one of the topic keywords from the 14 queries above. This is a deliberate AND, not an OR — an OR filter was tried first and pulled in hundreds of generically-worded machine-learning papers per highly-cited seed, which would have flooded the pool with noise rather than adding signal. The trade-off is precision over recall, stated as such in the limitations below.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="screening">
+    <div class="wrap">
+      <div class="section-num">06</div>
+      <h2 class="section-title">Screening &amp; eligibility criteria</h2>
+
+      <h3 style="font-family:var(--serif); font-size:1.1rem; margin: 8px 0 6px;">Venue allow-list</h3>
+      <p class="section-lede" style="margin-bottom:16px;">The evidence base was restricted, by protocol decision, to top-tier conferences (plus two community-run machine-learning journals of equivalent standing) across three fields — period, independent of topical fit.</p>
+      <div class="method-grid">
+        <div class="method-card">
+          <h4>Machine learning</h4>
+          <p>NeurIPS &middot; ICML &middot; ICLR &middot; JMLR &middot; TMLR</p>
+        </div>
+        <div class="method-card">
+          <h4>Cybersecurity</h4>
+          <p>IEEE S&amp;P &middot; USENIX Security &middot; ACM CCS &middot; NDSS</p>
+        </div>
+        <div class="method-card">
+          <h4>Computational neuroscience</h4>
+          <p>CCN (Cognitive Computational Neuroscience) &middot; COSYNE — included given the neuroscience grounding of several inductive biases surveyed in the paper.</p>
+        </div>
+      </div>
+
+      <h3 style="font-family:var(--serif); font-size:1.1rem; margin: 30px 0 6px;">How eligibility was decided</h3>
+      <div class="prose">
+        <p>Every inclusion or exclusion decision in this pipeline is <b>deterministic and mechanical</b>. A candidate's venue is resolved by exact/regular-expression matching against the fixed allow-list above (for example, a pattern like <code>\b(NeurIPS|NIPS|Neural Information Processing Systems)\b</code> checked against the venue string returned by each API). Title deduplication and seed-to-citation-graph matching use fixed word-overlap thresholds — simple percentage-based if/then rules, not a semantic similarity model. The 14 topic searches are literal keyword queries against each API's own query syntax, not a natural-language classification of relevance.</p>
+        <p>An automated research agent executed this scripted pipeline end-to-end against the live APIs, checkpointing after every single item so that a transient failure never lost more than one lookup's worth of work. No natural-language-understanding or NLP-based relevance model was used at any stage of screening — the entire eligibility decision reduces to regular-expression venue matching and conditional (if/then/else) logic over structured API fields.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="browse">
+    <div class="wrap-wide">
+      <div class="section-num">07</div>
+      <h2 class="section-title">Browse the 218 papers</h2>
+      <p class="section-lede">Every eligible paper this search surfaced — the 23 already cited in the manuscript, and the 195 new candidates left for readers to study. Search, filter, and follow through to each paper.</p>
+
+      <div class="browser-controls">
+        <input type="search" id="search-box" placeholder="Search title or author…">
+        <select id="filter-category">
+          <option value="all">All papers (218)</option>
+          <option value="cited">Already cited (23)</option>
+          <option value="new">New candidates (195)</option>
+        </select>
+        <select id="filter-venue">
+          <option value="all">All venues</option>
+        </select>
+        <select id="sort-by">
+          <option value="year-desc">Newest first</option>
+          <option value="year-asc">Oldest first</option>
+          <option value="title">Title A–Z</option>
+        </select>
+        <span class="browser-count" id="result-count"></span>
+      </div>
+
+      <div class="paper-list" id="paper-list">
+        <div class="paper-empty">Loading papers…</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="limits">
+    <div class="wrap">
+      <div class="section-num">08</div>
+      <h2 class="section-title">Limitations</h2>
+      <ul class="limits-list">
+        <li><b>Four sources, not an exhaustive multi-database search.</b> arXiv, Semantic Scholar, DBLP, and citation metadata derived from these. DBLP in particular does not index some smaller neuroscience-community venues relevant to this work's neuroscience-inspired biases (e.g. COSYNE, CCN), beyond the specific papers each already indexes.</li>
+        <li><b>The citation-graph snowball trades recall for precision.</b> Its AND filter (already at an in-scope venue, and topically on-keyword) will have missed topically relevant, venue-eligible papers that don't share vocabulary with the 14 keyword queries and are reachable only through citation paths beyond the nine resolved seeds.</li>
+        <li><b>This is a validation search, not the process by which the manuscript's sources were originally selected.</b> The manuscript's own bibliography was built from the authors' domain expertise; this search independently checks that bibliography's coverage and surfaces unread candidates — it does not retroactively describe how the original citations were chosen.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Cevallos-Moreno, Rizzardi, Sicari &amp; Coen-Porisini &middot; Universit&agrave; degli Studi dell'Insubria</p>
+    <p><a href="index.html">← Back to the project page</a> &middot; <a href="https://github.com/QwertyJacob/generalist_ids_neural_algo_alignment/tree/main/scoping_review">Scripts &amp; raw data on GitHub</a></p>
+  </div>
+</footer>
+
+<script>
+const QUERIES = [
+  ["algorithmic alignment", 'all:"algorithmic alignment" AND all:"neural network"', "algorithmic alignment neural network"],
+  ["neural algorithmic reasoning (broad)", 'all:"neural algorithmic reasoning"', "neural algorithmic reasoning"],
+  ["geometric DL / equivariance", 'all:"equivariant" AND all:"generalization" AND cat:cs.LG', "equivariant neural network generalization"],
+  ["OOD generalization", 'all:"out-of-distribution generalization" AND all:"deep learning"', "out-of-distribution generalization deep learning"],
+  ["GNN for intrusion detection", 'all:"graph neural network" AND all:"intrusion detection"', "graph neural network intrusion detection"],
+  ["message passing for network security", 'all:"message passing" AND all:"network security"', "message passing network security"],
+  ["variable binding", 'all:"variable binding" AND all:"neural network"', "variable binding neural network"],
+  ["relational bottleneck", 'all:"relational bottleneck"', "relational bottleneck structured learning"],
+  ["data-efficient rule learning", 'all:"rule learning" AND all:"data efficien*" AND all:"neural"', "data-efficient rule learning neural network"],
+  ["systematic/compositional generalization", 'all:"systematic generalization" AND all:"neural network"', "systematic compositional generalization neural network"],
+  ["memory-augmented variable binding", 'all:"memory-augmented" AND all:"binding"', "memory-augmented binding neural network"],
+  ["representation learning inductive bias", 'all:"representation learning" AND all:"inductive bias" AND all:"generalization"', "representation learning inductive bias generalization"],
+  ["neuroscience-inspired inductive bias", 'all:"neuroscience-inspired" AND all:"inductive bias"', "neuroscience-inspired inductive bias neural network"],
+  ["IDS generalization (deep learning)", 'all:"intrusion detection" AND all:"generalization" AND all:"deep learning"', "intrusion detection generalization deep learning"],
+];
+
+const SEEDS = [
+  "Neural Algorithmic Reasoning (Veličković & Blundell)",
+  "The CLRS Algorithmic Reasoning Benchmark",
+  "Geometric Deep Learning: Grids, Groups, Graphs, Geodesics and Gauges",
+  "Group Equivariant Convolutional Networks (Cohen & Welling)",
+  "Emergent Symbols through Binding in External Memory (ESBN)",
+  "The Relational Bottleneck as an Inductive Bias for Efficient Abstraction — not resolved (no confident match; skipped)",
+  "Abstractors: Transformer Modules for Symbolic Message Passing and Relational Reasoning",
+  "Human-like systematic generalization through a meta-learning neural network (Lake & Baroni)",
+  "Neural Message Passing for Quantum Chemistry (Gilmer et al.)",
+  "Relational inductive biases, deep learning, and graph networks (Battaglia et al.)",
+];
+
+const qBody = document.getElementById("query-table-body");
+QUERIES.forEach(([label, aq, sq]) => {
+  const tr = document.createElement("tr");
+  tr.innerHTML = `<td>${label}</td><td><code>${aq.replace(/</g,"&lt;")}</code></td><td><code>${sq}</code></td>`;
+  qBody.appendChild(tr);
+});
+
+const seedList = document.getElementById("seed-list");
+SEEDS.forEach(s => {
+  const li = document.createElement("li");
+  li.textContent = s;
+  seedList.appendChild(li);
+});
+
+let PAPERS = [];
+const listEl = document.getElementById("paper-list");
+const searchBox = document.getElementById("search-box");
+const catFilter = document.getElementById("filter-category");
+const venueFilter = document.getElementById("filter-venue");
+const sortBy = document.getElementById("sort-by");
+const countEl = document.getElementById("result-count");
+
+function render(){
+  const q = searchBox.value.trim().toLowerCase();
+  const cat = catFilter.value;
+  const venue = venueFilter.value;
+
+  let rows = PAPERS.filter(p => {
+    if (cat !== "all" && p.category !== cat) return false;
+    if (venue !== "all" && p.venue !== venue) return false;
+    if (q){
+      const hay = (p.title + " " + (p.authors||[]).join(" ")).toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  rows = rows.slice().sort((a,b) => {
+    if (sortBy.value === "year-asc") return (a.year||0) - (b.year||0);
+    if (sortBy.value === "title") return a.title.localeCompare(b.title);
+    return (b.year||0) - (a.year||0);
+  });
+
+  countEl.textContent = rows.length + " of " + PAPERS.length + " papers";
+
+  if (!rows.length){
+    listEl.innerHTML = '<div class="paper-empty">No papers match these filters.</div>';
+    return;
+  }
+
+  listEl.innerHTML = rows.map(p => {
+    const authors = (p.authors && p.authors.length) ? p.authors.join(", ") : "";
+    const meta = [authors, p.year].filter(Boolean).join(" · ");
+    const titleHtml = p.url
+      ? `<a href="${p.url}" target="_blank" rel="noopener">${escapeHtml(p.title)}</a>`
+      : escapeHtml(p.title);
+    return `<div class="paper-row">
+      <span class="paper-tag ${p.category}">${p.category === "cited" ? "Cited" : "New"}</span>
+      <span class="paper-main">
+        <span class="paper-title">${titleHtml}</span>
+        <span class="paper-meta">${escapeHtml(meta)}</span>
+      </span>
+      <span class="paper-venue">${escapeHtml(p.venue||"")}</span>
+    </div>`;
+  }).join("");
+}
+
+function escapeHtml(s){
+  return (s||"").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+
+fetch("data/scoping_review_papers.json")
+  .then(r => r.json())
+  .then(data => {
+    PAPERS = data;
+    const venues = Array.from(new Set(data.map(p => p.venue).filter(Boolean))).sort();
+    venues.forEach(v => {
+      const opt = document.createElement("option");
+      opt.value = v; opt.textContent = v;
+      venueFilter.appendChild(opt);
+    });
+    render();
+  })
+  .catch(() => {
+    listEl.innerHTML = '<div class="paper-empty">Could not load the paper list.</div>';
+  });
+
+[searchBox, catFilter, venueFilter, sortBy].forEach(el => {
+  el.addEventListener("input", render);
+  el.addEventListener("change", render);
+});
+</script>
+
+</body>
+</html>

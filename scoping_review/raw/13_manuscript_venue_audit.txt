@@ -1,0 +1,549 @@
+MANUSCRIPT CITATION VENUE AUDIT
+==============================================================================
+266 unique papers are \cite'd in sn-article.tex.
+67 of them are already at a whitelisted top-tier venue (25.2%).
+199 are cited from venues outside the current allow-list (74.8%).
+
+-- IN-SCOPE CITATIONS, by matched venue --
+
+[30] neural information processing systems
+    - xLSTM: Extended Long Short-Term Memory (2024) [beck_xlstm_2024]
+    - Learning to Configure Computer Networks with Neural Algorithmic Reasoning (2022) [beurer-kellner_learning_2022]
+    - Learning to execute programs with instruction pointer attention graph neural networks (2020) [bieber_learning_2020]
+    - A closer look at the training strategy for modern meta-learning (2020) [chen_closer_2020]
+    - Hypernetwork-based meta-learning for low-rank physics-informed neural networks (2023) [cho_hypernetwork-based_2023]
+    - Implicit generation and modeling with energy based models (2019) [du_implicit_2019]
+    - Graph Neural Networks are Dynamic Programmers (2022) [dudzik_graph_2022]
+    - Efficiently Identifying Task Groupings for Multi-Task Learning (2021) [fifty_efficiently_2021]
+    - Generalization of Reinforcement Learners with Working and Episodic Memory (2019) [fortunato_generalization_2020]
+    - Learning Transformer Programs (2023) [friedman_learning_2023]
+    - Inductive representation learning on large graphs (2017) [hamilton_inductive_2017]
+    - Sparse Attentive Backtracking: Temporal CreditAssignment Through Reminding (2018) [ke_sparse_2018]
+    - Learning latent subspaces in variational autoencoders (2018) [klys_learning_2018]
+    - Imagenet classification with deep convolutional neural networks (2012) [krizhevsky2012imagenet]
+    - On episodes, prototypical networks, and few-shot learning (2021) [laenen_episodes_2021]
+    - Compositional generalization through meta sequence-to-sequence learning (2019) [lake_compositional_2019]
+    - Meta-learning with implicit gradients (2019) [rajeswaran_meta-learning_2019]
+    - Neural algorithmic reasoning without intermediate supervision (2023) [rodionov_neural_2023]
+    - Relational recurrent neural networks (2018) [santoro_relational_2018]
+    - A simple neural network module for relational reasoning (2017) [santoro_simple_2017]
+    - Curriculum By Smoothing (2020) [sinha_curriculum_2020]
+    - Prototypical Networks for Few-shot Learning (2017) [snell_prototypical_2017]
+    - Neural Concept Binder (2024) [stammer_neural_2024]
+    - Neural Arithmetic Logic Units (2018) [trask_neural_2018]
+    - Attention is all you need (2017) [vaswani_attention_2017]
+    - Matching Networks for One Shot Learning (2016) [vinyals_matching_2017]
+    - Systematic Visual Reasoning through Object-Centric Relational Abstraction (2023) [webb_systematic_2023]
+    - Neural Execution Engines: Learning to Execute Subroutines (2020) [yan_neural_2020]
+    - Deep sets (2017) [zaheer_deep_2017]
+    - Maximum-entropy adversarial data augmentation for improved generalization and robustness (2020) [zhao_maximum-entropy_2020]
+
+[16] international conference on machine learning
+    - Disentangling and Integrating Relational and Sensory Information in Transformer Architectures (2025) [altabaa_disentangling_2024]
+    - A closer look at memorization in deep networks (2017) [arpit_closer_2017]
+    - ACD-G: Enhancing autonomous cyber defense agent generalization through graph embedded network representation (2022) [collyer_acd-g_2022]
+    - TarMAC: Targeted Multi-Agent Communication (2019) [das_tarmac_2020]
+    - Language modeling with gated convolutional networks (2017) [dauphin_language_2017]
+    - Model-agnostic meta-learning for fast adaptation of deep networks (2017) [finn_model-agnostic_2017]
+    - Inducing causal structure for interpretable neural networks (2022) [geiger_inducing_2022]
+    - Neural message passing for quantum chemistry (2017) [gilmer_neural_2017]
+    - Automated Curriculum Learning for Neural Networks (2017) [graves_automated_2017]
+    - Transformers are rnns: Fast autoregressive transformers with linear attention (2020) [katharopoulos_transformers_2020]
+    - Genetic Algorithm- A Literature Review (2019) [lambora_genetic_2019]
+    - Slot Abstractors: Toward Scalable Abstract Visual Reasoning (2024) [mondal_slot_2024]
+    - Neural Episodic Control (2017) [pritzel_neural_2017]
+    - Discrete Neural Algorithmic Reasoning (2025) [rodionov_discrete_2024]
+    - An explicitly relational neural network architecture (2020) [shanahan_explicitly_2020]
+    - Discrete Key-Value Bottleneck (2023) [trauble_discrete_2023]
+
+[14] international conference on learning representations
+    - Abstractors and relational cross-attention: An inductive bias for explicit relational reasoning in Transformers (2024) [altabaa_abstractors_2024]
+    - How Attentive are Graph Attention Networks? (2022) [brody_how_2022]
+    - A rotation-equivariant convolutional neural network model of primary visual cortex (2019) [ecker_rotation-equivariant_2018]
+    - Memory Augmented Control Networks (2018) [khan_memory_2018]
+    - Stable Hadamard Memory: Revitalizing Memory-Augmented Agents for Reinforcement Learning (2025) [le_stable_2024]
+    - GFlowNets and variational inference (2023) [malkin_gflownets_2023]
+    - Neural Programmer-Interpreters (2016) [reed_neural_2016]
+    - FitNets: Hints for Thin Deep Nets (2015) [romero_fitnets_2015]
+    - Meta-Learning with Latent Embedding Optimization (2019) [rusu_meta-learning_2019]
+    - Relational Neural Expectation Maximization: Unsupervised Discovery of Objects and their Interactions (2018) [steenkiste_relational_2018]
+    - Graph Attention Networks (2018) [velickovic_graph_2018]
+    - Neural Execution of Graph Algorithms (2020) [velickovic_neural_2020]
+    - Emergent Symbols through Binding in External Memory (2021) [webb_emergent_2021]
+    - What Can Neural Networks Reason About? (2020) [xu_what_2020]
+
+[3] transactions on machine learning research
+    - Learning Hierarchical Relational Representations through Relational Convolutions (2024) [altabaa_learning_2024]
+    - Towards Better Out-of-Distribution Generalization of Neural Algorithmic Reasoning Tasks (2023) [mahdavi_towards_2023]
+    - Augmented Language Models: a Survey (2023) [mialon_augmented_2023]
+
+[1] ccn
+    - Improving Maliciousness Estimation of Indicator of Compromise Using Graph Convolutional Networks (2020) [kazato_improving_2020]
+
+[1] computer and communications security
+    - Learning from Limited Heterogeneous Training Data: Meta-Learning for Unsupervised Zero-Day Web Attack Detection across Web Domains (2023) [li_learning_2023]
+
+[1] journal of machine learning research
+    - Gflownet foundations (2023) [bengio_gflownet_2023]
+
+[1] neurips
+    - Meta-learning via hypernetworks (2020) [zhao_meta-learning_2020]
+
+------------------------------------------------------------------------------
+-- OUT-OF-SCOPE CITATIONS (199) -- these are the bulk of the
+bibliography: dataset papers, IDS-specific technical work, background
+material, and papers at journals excluded by protocol (Elsevier/MDPI/
+Springer/IEEE Transactions), none of which this scoping review's venue-
+restricted evidence base claims to cover. Listed here only for audit
+completeness, grouped by raw venue field text.
+
+[31] (no journal/booktitle/publisher field)
+    - AI4Cyber: AI-Driven Cybersecurity Research and Innovation (2025) [AI4Cyber2025]
+    - Innovative security platform against adversarial AI attacks (2025) [AIAS2025]
+    - Cyber-Attack Resilient Distributed and Explainable AI with Zero Trust Architecture (2024) [AttackResilientAI2024]
+    - CyberAI Project (2025) [CyberAIProject]
+    - Horizon Europe (2021) [EuropeanCommission2021]
+    - Horizon Europe -- Work Programme 2023-2025: 6. Civil Security for Society (European Commission Decision C(2024) 2371 of 17 April 2024) (2024) [EuropeanCommission2024]
+    - AI-Powered Cyber Defense: Leveraging Transformer Models and eXplainable Reinforcement Learning Methods for Advanced Intrusion Detection and Response System (2024) [GhasemiGol2024]
+    - Secure and Privacy-Conscious Threat Detection via Federated Learning and Graph Neural Networks (2024) [Hassan2024]
+    - KINAiTICS (2023) [KINAiTICS2023]
+    - About MSCA (2025) [MSCA2025]
+    - Active Cyber Defence: The Sixth Year (2023) [NCSC2023]
+    - NSF funds institute to research AI-powered cybersecurity (2023) [NSFAIcybersecurity2023]
+    - Adaptive Intrusion Detection in IoT Networks Using LLM-Driven Behavioral Analysis and Deep Reinforcement Learning (2024) [Poursardar2024]
+    - SYNAPSE: Integrated Cyber Security Risk \& Resilience Management Platform (2025) [SYNAPSE2025]
+    - Artificial intelligence meets cybersecurity (2025) [Sec4AI4Sec2025]
+    - Neural Module Networks (2016) [andreas_neural_2016]
+    - Curriculum learning (2009) [bengio_curriculum_2009]
+    - Equivariant convolutional networks (2021) [cohen_equivariant_2021]
+    - DECAAS: Cyber Deception as a Service (2024) [decaas_cyber_deception]
+    - Research Project Harnesses AI to Strengthen Cyber Defence (2025) [dewc2025]
+    - Scene Memory Transformer for Embodied Agents in Long-Horizon Tasks (2019) [fang_scene_2019]
+    - No coincidence, George: Capacity-limits as the Curse of Compositionality (2021) [frankland_no_2021]
+    - From pixels to planning: scale-free active inference (2024) [friston_pixels_2024]
+    - Multi-Task Self-Training for Learning General Representations (2021) [ghiasi_multi-task_2021]
+    - Distributed representations (1984) [hinton_distributed_1984]
+    - Incorporating inductive biases into machine learning algorithms (2024) [miao_incorporating_2024]
+    - The need for biases in learning generalizations (1980) [mitchell_need_1980]
+    - Novel Role Filler Generalization for Recurrent Neural Networks Using Working Memory-Based Indirection (2020) [mullinax_novel_2020]
+    - Thinking, fast and slow by Daniel Kahneman. (2012) [obrien_thinking_2012]
+    - Deep Learning for Cyber Security Applications: A Comprehensive Survey (None) [r_deep_nodate]
+    - Maximum Entropy, Symmetry, and the Relational Bottleneck: Unraveling the Impact of Inductive Biases on Systematic Reasoning (2024) [segert_maximum_2024]
+
+[31] arXiv
+    - Approximation of relation functions and attention mechanisms (2024) [altabaa_approximation_2024]
+    - Longformer: The Long-Document Transformer (2020) [beltagy_longformer_2020]
+    - The Elements of Differentiable Programming (2024) [blondel_elements_2024]
+    - Transformers meet Neural Algorithmic Reasoners (2024) [bounsi_transformers_2024]
+    - Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges (2021) [bronstein_geometric_2021]
+    - Relational Graph Attention Networks (2019) [busbridge_relational_2019]
+    - Naturalistic Computational Cognitive Science: Towards generalizable models and theories that capture the full range of natural behavior (2025) [carvalho_naturalistic_2025]
+    - From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence (2026) [finzi_entropy_2026]
+    - Pooling Methods in Deep Neural Networks, a Review (2020) [gholamalinezhad_pooling_2020]
+    - ActPC-Geom: Towards Scalable Online Neural-Symbolic Learning via Accelerating Active Predictive Coding with Information Geometry \& Diverse Cognitive Mechanisms (2025) [goertzel_actpc-geom_2025]
+    - Adaptive Prototypical Networks (2022) [gogoi_adaptive_2022]
+    - Neural Turing Machines (2014) [graves_neural_2014]
+    - Distributed Representations for Compositional Semantics (2014) [hermann_distributed_2014]
+    - On Neural Architecture Inductive Biases for Relational Tasks (2022) [kerg_neural_2022]
+    - Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications (2023) [khosla_survey_2023]
+    - Meta-SGD: Learning to Learn Quickly for Few-Shot Learning (2017) [li_meta-sgd_2017]
+    - Towards Out-Of-Distribution Generalization: A Survey (2023) [liu_towards_2023]
+    - Neural Attention Memory (2023) [nam_neural_2023]
+    - A Review of Neuroscience-Inspired Machine Learning (2024) [ororbia_review_2024]
+    - Deep Reinforcement Learning for Autonomous Cyber Defence: A Survey (2024) [palmer_deep_2024]
+    - IoT Network Behavioral Fingerprint Inference with Limited Network Trace for Cyber Investigation: A Meta Learning Approach (2020) [pan_iot_2020]
+    - From Frege to chatGPT: Compositionality in language, cognition, and deep neural networks (2024) [russin_frege_2024]
+    - Developing a Foundation of Vector Symbolic Architectures Using Category Theory (2025) [shaw_developing_2025]
+    - Basic Reasoning with Tensor Product Representations (2016) [smolensky_basic_2016]
+    - Machine Theory of Mind for Autonomous Cyber-Defence (2024) [swaby_machine_2024]
+    - Message passing all the way up (2022) [velickovic_message_2022]
+    - Automated Cyber Defence: A Review (2023) [vyas_automated_2023]
+    - Linformer: Self-Attention with Linear Complexity (2020) [wang_linformer_2020]
+    - Negative Sampling for Contrastive Representation Learning: A Review (2022) [xu_negative_2022]
+    - Unleashing the Power of Multi-Task Learning: A Comprehensive Survey Spanning Traditional, Deep, and Pretrained Foundation Model Eras (2024) [yu_unleashing_2024]
+    - Understanding Deep Learning Generalization by Maximum Entropy (2017) [zheng_understanding_2017]
+
+[4] IEEE transactions on pattern analysis and machine intelligence
+    - Advances and challenges in meta-learning: A technical review (2024) [vettoruzzo_advances_2024]
+    - A comprehensive survey of continual learning: Theory, method and application (2024) [wang2024comprehensive]
+    - A survey on curriculum learning (2021) [wang_survey_2021]
+    - Advances in variational inference (2018) [zhang_advances_2018]
+
+[4] Computer Networks
+    - ASAP: Automatic Synthesis of Attack Prototypes, an online-learning, end-to-end approach (2024) [cevallos_m_asap_2024]
+    - Deep Reinforcement Learning for intrusion detection in Internet of Things: Best practices, lessons learnt, and open challenges (2023) [cevallos_m_deep_2023]
+    - HERO: From High-dimensional network traffic to zERO-Day attack detection (2025) [cevallos_m_hero_2025]
+    - INCS: Intent-driven network-wide configuration synthesis based on deep reinforcement learning (2024) [dai_incs_2024]
+
+[3] MIT press
+    - Introduction to algorithms (2022) [cormen_introduction_2022]
+    - Theoretical neuroscience: computational and mathematical modeling of neural systems (2005) [dayan_theoretical_2005]
+    - Types and programming languages (2002) [pierce_types_2002]
+
+[3] Proceedings of the AAAI Conference on Artificial Intelligence
+    - Heterogeneity-Aware Twitter Bot Detection with Relational Graph Transformers (2022) [feng_heterogeneity-aware_2022]
+    - Revisiting bilinear pooling: A coding perspective (2020) [gao_revisiting_2020]
+    - Self-Paced Curriculum Learning (2015) [jiang_self-paced_2015]
+
+[3] Neurocomputing
+    - A comprehensive survey on contrastive learning (2024) [hu_comprehensive_2024]
+    - Deep learning applications on cybersecurity: A practical approach (2024) [miranda-garcia_deep_2024]
+    - An overview on restricted Boltzmann machines (2018) [zhang_overview_2018]
+
+[2] PLoS computational biology
+    - Maximum entropy methods for extracting the learned features of deep neural networks (2017) [finnegan_maximum_2017]
+    - Predictive coding networks for temporal prediction (2024) [millidge_predictive_2024]
+
+[2] IEEE Transactions on Knowledge and Data Engineering
+    - HinCTI: A Cyber Threat Intelligence Modeling and Identification System Based on Heterogeneous Information Network (2022) [gao_hincti_2022]
+    - Sparse graph attention networks (2021) [ye_sparse_2021]
+
+[2] Neural computation
+    - Training products of experts by minimizing contrastive divergence (2002) [hinton_training_2002]
+    - Long short-term memory (1997) [hochreiter_long_1997]
+
+[2] IEEE Transactions on Information Forensics and Security
+    - MetaCluster: A Universal Interpretable Classification Framework for Cybersecurity (2024) [ge_metacluster_2024]
+    - Intrusion Detection for Internet of Things: An Anchor Graph Clustering Approach (2025) [wu_intrusion_2025]
+
+[2] Science
+    - Efficient coding explains the universal law of generalization in human perception (2018) [sims_efficient_2018]
+    - How to Grow a Mind: Statistics, Structure, and Abstraction (2011) [tenenbaum_how_2011]
+
+[2] Proceedings of the Annual Meeting of the Cognitive Science Society
+    - Learning distributed representations of concepts (1986) [hinton_learning_1986]
+    - Implementing Self Models Through Joint-Embedding Predictive Architecture (2024) [jiang_implementing_2024]
+
+[2] Patterns
+    - Neural algorithmic reasoning (2021) [velickovic_neural_2021]
+    - Attention Heads of Large Language Models: A Survey (2024) [zheng_attention_2024]
+
+[2] Electronics
+    - A review of federated meta-learning and its application in cyberspace security (2023) [liu_review_2023]
+    - FL-MAAE: An Intrusion Detection Method for the Internet of Vehicles Based on Federated Learning and Memory-Augmented Autoencoder (2023) [xing_fl-maae_2023]
+
+[2] Nature Machine Intelligence
+    - A Neuro-vector-symbolic Architecture for Solving Raven's Progressive Matrices (2023) [hersche_neuro-vector-symbolic_2023]
+    - Contextual Feature Extraction Hierarchies Converge in Large Language Models and the Brain (2024) [mischler_contextual_2024]
+
+[1] 2017 IEEE 60th international midwest symposium on circuits and systems (MWSCAS)
+    - Gate-variants of gated recurrent unit (GRU) neural networks (2017) [dey_gate-variants_2017]
+
+[1] Journal of Neuroscience
+    - Robust conjunctive item–place coding by hippocampal neurons parallels learning what happens where (2009) [komorowski_robust_2009]
+
+[1] Nature reviews neuroscience
+    - The free-energy principle: a unified brain theory? (2010) [friston_free-energy_2010]
+
+[1] Bulletin of the American Mathematical Society
+    - The theory of dynamic programming (1954) [bellman_theory_1954]
+
+[1] International Conference on Smart Communications and Networking
+    - Few-shot Multi-domain Knowledge Rearming for Context-aware Defence against Advanced Persistent Threats (2023) [li_few-shot_2023]
+
+[1] Conference on Empirical Methods in Natural Language Processing
+    - Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation (2014) [cho_learning_2014]
+
+[1] IEEE/ACM Transactions on Networking
+    - Fast and Scalable ACL Policy Solving Under Complex Constraints With Graph Neural Networks (2024) [sun_fast_2024]
+
+[1] Internet of Things
+    - Advancing UAV security with artificial intelligence: A comprehensive survey of techniques and future directions (2024) [tlili_advancing_2024]
+
+[1] Cognitive Science
+    - Complementary Learning Systems (2014) [oreilly_complementary_2014]
+
+[1] Approaches and Applications of Inductive Programming
+    - Inductive Programming: A Survey of Program Synthesis Techniques (2010) [hutchison_inductive_2010]
+
+[1] Computational Science – ICCS 2024
+    - BotRGA: Neighborhood-Aware Twitter Bot Detection with Relational Graph Aggregation (2024) [franco_botrga_2024]
+
+[1] International Conference on Agents and Artificial Intelligence
+    - CuRLA: Curriculum Learning Based Deep Reinforcement Learning for Autonomous Driving (2025) [uppuluri_curla_2025]
+
+[1] Proceedings of the IEEE/CVF international conference on computer vision
+    - The many faces of robustness: A critical analysis of out-of-distribution generalization (2021) [hendrycks_many_2021]
+
+[1] Proceedings of the IEEE international conference on computer vision
+    - Bilinear CNN models for fine-grained visual recognition (2015) [lin_bilinear_2015]
+
+[1] Computers, Materials \& Continua
+    - Attack Behavior Extraction Based on Heterogeneous Cyberthreat Intelligence and Graph Convolutional Networks. (2023) [tang_attack_2023]
+
+[1] Digital Discovery
+    - Gflownets for ai-driven scientific discovery (2023) [jain_gflownets_2023]
+
+[1] 2018 5th Asian Conference on Defense Technology (ACDT)
+    - One-shot Learning Approach for Unknown Malware Classification (2018) [tran_one-shot_2018]
+
+[1] arXiv preprint arXiv:2402.15332
+    - Categorical deep learning: An algebraic theory of architectures (2024) [gavranovic_categorical_2024]
+
+[1] SN Computer Science
+    - A Review on Neural Turing Machine (NTM) (2020) [malekmohamadi_faradonbe_review_2020]
+
+[1] bioRxiv
+    - Learning Conjunctive Representations (2024) [pettersen_learning_2024]
+
+[1] Computers \& Security
+    - NERO: NEural algorithmic reasoning for zeRO-day attack detection in the IoT: A hybrid approach (2024) [cevallos_m_nero_2024]
+
+[1] 2022 IEEE 19th International Conference on Mobile Ad Hoc and Smart Systems (MASS)
+    - Anomaly Detection for CPS via Memory-Augmented Reconstruction and Time Series Prediction (2022) [sun_anomaly_2022]
+
+[1] Proceedings of the 2021 IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining
+    - BotRGCN: Twitter bot detection with relational graph convolutional networks (2022) [feng_botrgcn_2022]
+
+[1] Behavioral and brain sciences
+    - Building machines that learn and think like people (2017) [lake_building_2017]
+
+[1] arXiv preprint arXiv:1803.02999
+    - Reptile: a scalable metalearning algorithm (2018) [nichol_reptile_2018]
+
+[1] Blockchain and Other Emerging Technologies for Digital Business Strategies
+    - Challenges and Opportunities of Autonomous Cyber Defence (ACyD) Against Cyber Attacks (2022) [oreyomi_challenges_2022]
+
+[1] Artificial Neural Networks — ICANN 2001
+    - Learning to Learn Using Gradient Descent (2001) [hochreiter_learning_2001]
+
+[1] Proceedings of the 20th ACM Conference on Embedded Networked Sensor Systems
+    - Cross-Domain Adaptation for RF Fingerprinting Using Prototypical Networks (2023) [mackey_cross-domain_2023]
+
+[1] ACM Computing Surveys
+    - Efficient Deep Learning: A Survey on Making Deep Learning Models Smaller, Faster, and Better (2023) [menghani_efficient_2023]
+
+[1] 2022 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+    - Memory-augmented reinforcement learning for image-goal navigation (2022) [mezghan_memory-augmented_2022]
+
+[1] Frontiers in computational neuroscience
+    - Attention in psychology, neuroscience, and machine learning (2020) [lindsay_attention_2020]
+
+[1] IEEE INFOCOM 2020 - IEEE Conference on Computer Communications
+    - ZeroWall: Detecting Zero-Day Web Attacks through Encoder-Decoder Recurrent Neural Networks (2020) [tang_zerowall_2020]
+
+[1] Computational Social Networks
+    - Graph convolutional networks: a comprehensive review (2019) [zhang_graph_2019]
+
+[1] Authorea Preprints
+    - ACID: beta-testing ACtive Inference for active cyber-Defence (2025) [cevallos2025acid]
+
+[1] Allen Lane and Penguin Books, New York
+    - Fast and slow thinking (2011) [kahneman_fast_2011]
+
+[1] Annual Meeting of the Cognitive Science Society
+    - Relational inductive bias for physical construction in humans and machines (2018) [hamrick_relational_2018]
+
+[1] Digital Communications and Networks
+    - Application of meta-learning in cyberspace security: a survey (2023) [yang_application_2023]
+
+[1] Annals of the New York Academy of Sciences
+    - Abstraction and analogy-making in artificial intelligence (2021) [mitchell_abstraction_2021]
+
+[1] Proceedings of the VLDB Endowment
+    - Heterogeneous information networks: the past, the present, and the future (2022) [sun_heterogeneous_2022]
+
+[1] Learning on Graphs Conference
+    - Recursive Algorithmic Reasoning (2023) [jurs_recursive_2023]
+
+[1] J. Mach. Learn. Res.
+    - Curriculum learning for reinforcement learning domains: a framework and survey (2020) [narvekar2020clviarl]
+
+[1] Cognitive Neurodynamics
+    - Modelling neural probabilistic computationusing vector symbolic architectures (2024) [furlong_modelling_2024]
+
+[1] IEEE Internet of Things Journal
+    - Hyperdetect: A real-time hyperdimensional solution for intrusion detection in iot networks (2023) [wang_hyperdetect_2023]
+
+[1] BioMed Research International
+    - Pooling \textitOperations in Deep Learning: From “Invariable” to “Variable” (2022) [tao_pooling_2022]
+
+[1] Foundations and Trends in Machine Learning
+    - A tutorial on meta-reinforcement learning (2025) [beck2025tutorial]
+
+[1] Proceedings of the IEEE International Conference on Computer Vision
+    - Memorizing Normality to Detect Anomaly: Memory-augmented Deep Autoencoder for Unsupervised Anomaly Detection (2019) [gong_memorizing_2019]
+
+[1] Topics in Cognitive Science
+    - Theory of Mind From Observation in Cognitive Models and Humans (2022) [nguyen_theory_2022]
+
+[1] 23rd international symposium on research in attacks, intrusions and defenses (RAID 2020)
+    - Cyber threat intelligence modeling based on heterogeneous graph convolutional network (2020) [zhao_cyber_2020]
+
+[1] IEEE Computer Society
+    - DrSec: Flexible Distributed Representations for Efficient Endpoint Security (2024) [sharif_drsec_2024]
+
+[1] Psychological review
+    - The magical number seven, plus or minus two: Some limits on our capacity for processing information. (1956) [miller_magical_1956]
+
+[1] Proceedings of the Workshop on Autonomous Cybersecurity
+    - Entity-based Reinforcement Learning for Autonomous Cyber Defence (2024) [symes_thompson_entity-based_2024]
+
+[1] Procedia Computer Science
+    - Evolution of Abstraction Across Layers in Deep Learning Neural Networks (2018) [kozma_evolution_2018]
+
+[1] Deep Neural Networks in a Mathematical Framework
+    - Recurrent Neural Networks (2018) [caterini_recurrent_2018]
+
+[1] The Semantic Web
+    - Modeling Relational Data with Graph Convolutional Networks (2018) [gangemi_modeling_2018]
+
+[1] Journal of Artificial Intelligence Research
+    - A Survey of Zero-shot Generalisation in Deep Reinforcement Learning (2023) [kirk_survey_2023]
+
+[1] Proceedings of the National Academy of Sciences
+    - Indirection and symbol-like processing in the prefrontal cortex and basal ganglia (2013) [kriete_indirection_2013]
+
+[1] Defence Science Journal
+    - A survey of adversarial machine learning in cyber warfare (2018) [duddu_survey_2018]
+
+[1] arXiv preprint arXiv:2308.07870
+    - Brain-inspired computational intelligence via predictive coding (2023) [salvatori_brain-inspired_2023]
+
+[1] Proceedings of the IEEE
+    - Vector symbolic architectures as a computing framework for emerging hardware (2022) [kleyko_vector_2022]
+
+[1] Int J Multidiscip Res Growth Eval
+    - Cloud security challenges and solutions: A review of current best practices (2025) [akinade_cloud_2025]
+
+[1] Proceedings of the 18th International Conference on Availability, Reliability and Security
+    - The Age of fighting machines: the use of cyber deception for Adversarial Artificial Intelligence in Cyber Defence (2023) [lopes_antunes_age_2023]
+
+[1] Machine Learning Meets Quantum Physics
+    - Message Passing Neural Networks (2020) [schutt_message_2020]
+
+[1] Innovations in Computer Science and Engineering
+    - Malicious Domain Detection Using Memory Augmented Deep Autoencoder (2023) [rachabathuni_malicious_2023]
+
+[1] Proceedings of Cyber-Physical Systems and Internet of Things Week 2023
+    - Adversarial-HD: Hyperdimensional Computing Adversarial Attack Design for Secure Industrial Internet of Things (2023) [gungor_adversarial-hd_2023]
+
+[1] Entropy
+    - Maximum entropy learning with deep belief networks (2016) [lin_maximum_2016]
+
+[1] Information Systems Security
+    - An Overview of Cyber Threat Intelligence Platform and Role of Artificial Intelligence and Machine Learning (2020) [kanhere_overview_2020]
+
+[1] Automated Machine Learning
+    - Meta-Learning: A Survey (2018) [vanschoren_meta-learning_2018]
+
+[1] 2024 IEEE/ACIS 27th International Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing (SNPD)
+    - DGBot: A DeGlobalizing Graph Transformer Model for Bot Detection (2024) [xu_dgbot_2024]
+
+[1] International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems
+    - Relational Reasoning Using Neural Networks: A Survey (2021) [pise_relational_2021]
+
+[1] Proceedings of the IEEE conference on computer vision and pattern recognition
+    - Pointnet: Deep learning on point sets for 3d classification and segmentation (2017) [qi_pointnet_2017]
+
+[1] BlackboxNLP Workshop on Analyzing and Interpreting Neural Networks for NLP
+    - Recurrent Neural Networks Learn to Store and Generate Sequences using Non-Linear Representations (2024) [csordas_recurrent_2024]
+
+[1] 2024 International Joint Conference on Neural Networks (IJCNN)
+    - Remember the past for better future: Memory-augmented offline rl (2024) [zhang_remember_2024]
+
+[1] IEEE transactions on neural networks and learning systems
+    - A survey of convolutional neural networks: analysis, applications, and prospects (2021) [li_survey_2021]
+
+[1] World Journal of Advanced Research and Reviews
+    - The role of deep learning in ensuring privacy integrity and security: Applications in AI-driven cybersecurity solutions (2024) [chukwunweike_role_2024]
+
+[1] Open Review
+    - A path towards autonomous machine intelligence version 0.9. 2, 2022-06-27 (2022) [lecun_path_2022]
+
+[1] Cognitive computation
+    - Hyperdimensional computing: An introduction to computing in distributed representation with high-dimensional random vectors (2009) [kanerva_hyperdimensional_2009]
+
+[1] NOMS 2024-2024 IEEE Network Operations and Management Symposium
+    - Multi-agent Reinforcement Learning-based Network Intrusion Detection System (2024) [tellache_multi-agent_2024]
+
+[1] Scientific American
+    - Of 2 minds: How fast and slow thinking shape perception and choice [Excerpt] (2012) [kahneman_2_2012]
+
+[1] Information
+    - MANNWARE: A Malware Classification Approach with a Few Samples Using a Memory Augmented Neural Network (2020) [tran_mannware_2020]
+
+[1] Artificial intelligence
+    - Tensor product variable binding and the representation of symbolic structures in connectionist systems (1990) [smolensky_tensor_1990]
+
+[1] Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences
+    - Inductive biases for deep learning of higher-level cognition (2022) [goyal_inductive_2022]
+
+[1] IEEE Access
+    - Network Anomaly Detection Using Memory-Augmented Deep Autoencoder (2021) [min_network_2021]
+
+[1] Springer International Publishing
+    - Deep Learning Applications for Cyber Security (2019) [alazab_deep_2019]
+
+[1] Nature Reviews Methods Primers
+    - Graph neural networks (2024) [corso_graph_2024]
+
+[1] Artificial Intelligence Review
+    - Graph pooling for graph-level representation learning: a survey (2024) [li_graph_2024]
+
+[1] Elsevier
+    - Computer architecture: a quantitative approach (2011) [hennessy_computer_2011]
+
+[1] Magna Scientia Advanced Research and Reviews
+    - Review of AI and machine learning applications to predict and Thwart cyber-attacks in real-time (2024) [ajala_review_2024]
+
+[1] IEEE Communications Surveys \& Tutorials
+    - Explainable intrusion detection for cyber defences in the internet of things: Opportunities and solutions (2023) [moustafa_explainable_2023]
+
+[1] ACM Trans. Cyber-Phys. Syst.
+    - Meta-Learning to Improve Unsupervised Intrusion Detection in Cyber-Physical Systems (2021) [zoppi_meta-learning_2021]
+
+[1] Cerebral Cortex
+    - Conjunctive coding of complex object features (2016) [erez_conjunctive_2016]
+
+[1] MIT Press
+    - Active inference: the free energy principle in mind, brain, and behavior (2022) [parr_active_2022]
+
+[1] Trends in Cognitive Sciences
+    - The relational bottleneck as an inductive bias for efficient abstraction (2024) [webb_relational_2024]
+
+[1] Design Automation Conference
+    - Late Breaking Results: Scalable and Efficient Hyperdimensional Computing for Network Intrusion Detection (2023) [wang_late_2023]
+
+[1] Proceedings of the Eleventh ACM International Conference on Web Search and Data Mining
+    - Curriculum Learning for Heterogeneous Star Network Embedding via Deep Reinforcement Learning (2018) [qu_curriculum_2018]
+
+[1] Reliability Engineering \& System Safety
+    - Algorithm-Informed Graph Neural Networks for Leakage Detection and Localization in Water Distribution Networks (2026) [zhang_algorithm-informed_2024]
+
+[1] arXiv preprint arXiv:2312.10997
+    - Retrieval-augmented generation for large language models: A survey (2023) [gao_retrieval-augmented_2023]
+
+[1] Computers \& Electrical Engineering
+    - A systematic literature review and meta-analysis on artificial intelligence in penetration testing and vulnerability assessment (2019) [mckinnel_systematic_2019]
+
+[1] IEICE TRANSACTIONS on Information and Systems
+    - Few-shot learning-based malicious IoT traffic detection with prototypical graph neural networks (2023) [thein_few-shot_2023]
+
+[1] Open Mind
+    - Toward the Emergence of Intelligent Control: Episodic Generalization and Optimization (2024) [giallanza_toward_2024]
+
+[1] AACL-IJCNLP
+    - Memformer: A Memory-Augmented Transformer for Sequence Modeling (2022) [wu_memformer_2022]
+
+[1] Springer Science \& Business Media
+    - Machine learning of inductive bias (2012) [utgoff_machine_2012]
+
+[1] Artificial Intelligence and Cybersecurity
+    - Defensive Machine Learning Methods and the Cyber Defence Chain (2023) [sipola_defensive_2023]
+
+==============================================================================
+CROSS-CHECK AGAINST THE ROUND-2 SEARCH (scoping_review/raw/12_already_cited.json)
+==============================================================================
+.bib-recorded in-scope:                                    67
++ search-confirmed in-scope, but .bib field is stale/wrong: 0
+= corrected total:  67/266 (25.2%)
+
+These are .bib metadata gaps, not scope gaps -- each paper below WAS
+accepted at the top-tier venue shown, but the .bib entry's journal/
+booktitle/publisher field still says something else (usually 'arXiv',
+meaning the entry was likely added from the preprint before/without
+updating to the accepted-version metadata). Worth fixing directly in
+manual.bib/sn-bibliography.bib for citation accuracy, independent of
+any scoping-review question:
+

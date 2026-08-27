@@ -1,0 +1,363 @@
+{
+  "NAR position paper": {
+    "query": "ti:\"Neural Algorithmic Reasoning\"",
+    "hits": [
+      {
+        "arxiv_id": "2105.02761v1",
+        "url": "http://arxiv.org/abs/2105.02761v1",
+        "title": "Neural Algorithmic Reasoning",
+        "published": "2021-05-06T15:33:57Z",
+        "updated": "2021-05-06T15:33:57Z",
+        "summary": "Algorithms have been fundamental to recent global technological advances and, in particular, they have been the cornerstone of technical advances in one field rapidly being applied to another. We argue that algorithms possess fundamentally different qualities to deep learning methods, and this strongly suggests that, were deep learning methods better able to mimic algorithms, generalisation of the sort seen with algorithms would become possible with deep learning -- something far out of the reach of current machine learning methods. Furthermore, by representing elements in a continuous space of learnt algorithms, neural networks are able to adapt known algorithms more closely to real-world problems, potentially finding more efficient and pragmatic solutions than those proposed by human computer scientists. Here we present neural algorithmic reasoning -- the art of building neural networks that are able to execute algorithmic computation -- and provide our opinion on its transformative potential for running classical algorithms on inputs previously considered inaccessible to them.",
+        "authors": [
+          "Petar Veli\u010dkovi\u0107",
+          "Charles Blundell"
+        ],
+        "comment": "Accepted as an Opinion paper in Patterns. 7 pages, 1 figure",
+        "journal_ref": null,
+        "primary_category": "cs.LG",
+        "_detected_venue": null
+      },
+      {
+        "arxiv_id": "2402.11628v3",
+        "url": "http://arxiv.org/abs/2402.11628v3",
+        "title": "Discrete Neural Algorithmic Reasoning",
+        "published": "2024-02-18T16:03:04Z",
+        "updated": "2025-08-13T12:40:31Z",
+        "summary": "Neural algorithmic reasoning aims to capture computations with neural networks by training models to imitate the execution of classical algorithms. While common architectures are expressive enough to contain the correct model in the weight space, current neural reasoners struggle to generalize well on out-of-distribution data. On the other hand, classical computations are not affected by distributional shifts as they can be described as transitions between discrete computational states. In this work, we propose to force neural reasoners to maintain the execution trajectory as a combination of finite predefined states. To achieve this, we separate discrete and continuous data flows and describe the interaction between them. Trained with supervision on the algorithm's state transitions, such models are able to perfectly align with the original algorithm. To show this, we evaluate our approach on multiple algorithmic problems and achieve perfect test scores both in single-task and multitask setups. Moreover, the proposed architectural choice allows us to prove the correctness of the learned algorithms for any test data.",
+        "authors": [
+          "Gleb Rodionov",
+          "Liudmila Prokhorenkova"
+        ],
+        "comment": "Forty-Second International Conference on Machine Learning (ICML 2025)",
+        "journal_ref": null,
+        "primary_category": "cs.LG",
+        "_detected_venue": "ICML"
+      },
+      {
+        "arxiv_id": "2501.00072v1",
+        "url": "http://arxiv.org/abs/2501.00072v1",
+        "title": "Open-Book Neural Algorithmic Reasoning",
+        "published": "2024-12-30T02:14:58Z",
+        "updated": "2024-12-30T02:14:58Z",
+        "summary": "Neural algorithmic reasoning is an emerging area of machine learning that focuses on building neural networks capable of solving complex algorithmic tasks. Recent advancements predominantly follow the standard supervised learning paradigm -- feeding an individual problem instance into the network each time and training it to approximate the execution steps of a classical algorithm. We challenge this mode and propose a novel open-book learning framework. In this framework, whether during training or testing, the network can access and utilize all instances in the training dataset when reasoning for a given instance. Empirical evaluation is conducted on the challenging CLRS Algorithmic Reasoning Benchmark, which consists of 30 diverse algorithmic tasks. Our open-book learning framework exhibits a significant enhancement in neural reasoning capabilities. Further, we notice that there is recent literature suggesting that multi-task training on CLRS can improve the reasoning accuracy of certain tasks, implying intrinsic connections between different algorithmic tasks. We delve into this direction via the open-book framework. When the network reasons for a specific task, we enable it to aggregate information from training instances of other tasks in an attention-based manner. We show that this open-book attention mechanism offers insights into the inherent relationships among various tasks in the benchmark and provides a robust tool for interpretable multi-task training.",
+        "authors": [
+          "Hefei Li",
+          "Chao Peng",
+          "Chenyang Xu",
+          "Zhengfeng Yang"
+        ],
+        "comment": "Appeared at NeurIPS 2024",
+        "journal_ref": null,
+        "primary_category": "cs.LG",
+        "_detected_venue": "NeurIPS"
+      },
+      {
+        "arxiv_id": "2505.24067v1",
+        "url": "http://arxiv.org/abs/2505.24067v1",
+        "title": "Primal-Dual Neural Algorithmic Reasoning",
+        "published": "2025-05-29T23:20:07Z",
+        "updated": "2025-05-29T23:20:07Z",
+        "summary": "Neural Algorithmic Reasoning (NAR) trains neural networks to simulate classical algorithms, enabling structured and interpretable reasoning over complex data. While prior research has predominantly focused on learning exact algorithms for polynomial-time-solvable problems, extending NAR to harder problems remains an open challenge. In this work, we introduce a general NAR framework grounded in the primal-dual paradigm, a classical method for designing efficient approximation algorithms. By leveraging a bipartite representation between primal and dual variables, we establish an alignment between primal-dual algorithms and Graph Neural Networks. Furthermore, we incorporate optimal solutions from small instances to greatly enhance the model's reasoning capabilities. Our empirical results demonstrate that our model not only simulates but also outperforms approximation algorithms for multiple tasks, exhibiting robust generalization to larger and out-of-distribution graphs. Moreover, we highlight the framework's practical utility by integrating it with commercial solvers and applying it to real-world datasets.",
+        "authors": [
+          "Yu He",
+          "Ellen Vitercik"
+        ],
+        "comment": "The 42nd International Conference on Machine Learning, 2025",
+        "journal_ref": null,
+        "primary_category": "cs.LG",
+        "_detected_venue": "ICML"
+      },
+      {
+        "arxiv_id": "2306.13411v2",
+        "url": "http://arxiv.org/abs/2306.13411v2",
+        "title": "Neural Algorithmic Reasoning Without Intermediate Supervision",
+        "published": "2023-06-23T09:57:44Z",
+        "updated": "2023-11-01T14:28:11Z",
+        "summary": "Neural algorithmic reasoning is an emerging area of machine learning focusing on building models that can imitate the execution of classic algorithms, such as sorting, shortest paths, etc. One of the main challenges is to learn algorithms that are able to generalize to out-of-distribution data, in particular with significantly larger input sizes. Recent work on this problem has demonstrated the advantages of learning algorithms step-by-step, giving models access to all intermediate steps of the original algorithm. In this work, we instead focus on learning neural algorithmic reasoning only from the input-output pairs without appealing to the intermediate supervision. We propose simple but effective architectural improvements and also build a self-supervised objective that can regularise intermediate computations of the model without access to the algorithm trajectory. We demonstrate that our approach is competitive to its trajectory-supervised counterpart on tasks from the CLRS Algorithmic Reasoning Benchmark and achieves new state-of-the-art results for several problems, including sorting, where we obtain significant improvements. Thus, learning without intermediate supervision is a promising direction for further research on neural reasoners.",
+        "authors": [
+          "Gleb Rodionov",
+          "Liudmila Prokhorenkova"
+        ],
+        "comment": "37th Conference on Neural Information Processing Systems (NeurIPS 2023)",
+        "journal_ref": null,
+        "primary_category": "cs.LG",
+        "_detected_venue": "NeurIPS"
+      }
+    ]
+  },
+  "CLRS benchmark": {
+    "query": "ti:\"CLRS\" AND ti:\"Algorithmic Reasoning Benchmark\"",
+    "hits": [
+      {
+        "arxiv_id": "2205.15659v2",
+        "url": "http://arxiv.org/abs/2205.15659v2",
+        "title": "The CLRS Algorithmic Reasoning Benchmark",
+        "published": "2022-05-31T09:56:44Z",
+        "updated": "2022-06-04T14:42:42Z",
+        "summary": "Learning representations of algorithms is an emerging area of machine learning, seeking to bridge concepts from neural networks with classical algorithms. Several important works have investigated whether neural networks can effectively reason like algorithms, typically by learning to execute them. The common trend in the area, however, is to generate targeted kinds of algorithmic data to evaluate specific hypotheses, making results hard to transfer across publications, and increasing the barrier of entry. To consolidate progress and work towards unified evaluation, we propose the CLRS Algorithmic Reasoning Benchmark, covering classical algorithms from the Introduction to Algorithms textbook. Our benchmark spans a variety of algorithmic reasoning procedures, including sorting, searching, dynamic programming, graph algorithms, string algorithms and geometric algorithms. We perform extensive experiments to demonstrate how several popular algorithmic reasoning baselines perform on these tasks, and consequently, highlight links to several open challenges. Our library is readily available at https://github.com/deepmind/clrs.",
+        "authors": [
+          "Petar Veli\u010dkovi\u0107",
+          "Adri\u00e0 Puigdom\u00e8nech Badia",
+          "David Budden",
+          "Razvan Pascanu",
+          "Andrea Banino",
+          "Misha Dashevskiy",
+          "Raia Hadsell",
+          "Charles Blundell"
+        ],
+        "comment": "To appear in ICML 2022. 19 pages, 4 figures",
+        "journal_ref": null,
+        "primary_category": "cs.LG",
+        "_detected_venue": "ICML"
+      }
+    ]
+  },
+  "Geometric Deep Learning": {
+    "query": "ti:\"Geometric Deep Learning\" AND ti:\"Grids\"",
+    "hits": [
+      {
+        "arxiv_id": "2104.13478v2",
+        "url": "http://arxiv.org/abs/2104.13478v2",
+        "title": "Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges",
+        "published": "2021-04-27T21:09:51Z",
+        "updated": "2021-05-02T16:16:03Z",
+        "summary": "The last decade has witnessed an experimental revolution in data science and machine learning, epitomised by deep learning methods. Indeed, many high-dimensional learning tasks previously thought to be beyond reach -- such as computer vision, playing Go, or protein folding -- are in fact feasible with appropriate computational scale. Remarkably, the essence of deep learning is built from two simple algorithmic principles: first, the notion of representation or feature learning, whereby adapted, often hierarchical, features capture the appropriate notion of regularity for each task, and second, learning by local gradient-descent type methods, typically implemented as backpropagation. While learning generic functions in high dimensions is a cursed estimation problem, most tasks of interest are not generic, and come with essential pre-defined regularities arising from the underlying low-dimensionality and structure of the physical world. This text is concerned with exposing these regularities through unified geometric principles that can be applied throughout a wide spectrum of applications. Such a 'geometric unification' endeavour, in the spirit of Felix Klein's Erlangen Program, serves a dual purpose: on one hand, it provides a common mathematical framework to study the most successful neural network architectures, such as CNNs, RNNs, GNNs, and Transformers. On the other hand, it gives a constructive procedure to incorporate prior physical knowledge into neural architectures and provide principled way to build future architectures yet to be invented.",
+        "authors": [
+          "Michael M. Bronstein",
+          "Joan Bruna",
+          "Taco Cohen",
+          "Petar Veli\u010dkovi\u0107"
+        ],
+        "comment": "156 pages. Work in progress -- comments welcome!",
+        "journal_ref": null,
+        "primary_category": "cs.LG",
+        "_detected_venue": null
+      }
+    ]
+  },
+  "Group Equivariant CNNs": {
+    "query": "ti:\"Group Equivariant Convolutional Networks\"",
+    "hits": [
+      {
+        "arxiv_id": "1602.07576v3",
+        "url": "http://arxiv.org/abs/1602.07576v3",
+        "title": "Group Equivariant Convolutional Networks",
+        "published": "2016-02-24T16:17:15Z",
+        "updated": "2016-06-03T10:54:16Z",
+        "summary": "We introduce Group equivariant Convolutional Neural Networks (G-CNNs), a natural generalization of convolutional neural networks that reduces sample complexity by exploiting symmetries. G-CNNs use G-convolutions, a new type of layer that enjoys a substantially higher degree of weight sharing than regular convolution layers. G-convolutions increase the expressive capacity of the network without increasing the number of parameters. Group convolution layers are easy to use and can be implemented with negligible computational overhead for discrete groups generated by translations, reflections and rotations. G-CNNs achieve state of the art results on CIFAR10 and rotated MNIST.",
+        "authors": [
+          "Taco S. Cohen",
+          "Max Welling"
+        ],
+        "comment": null,
+        "journal_ref": "Proceedings of the International Conference on Machine Learning (ICML), 2016",
+        "primary_category": "cs.LG",
+        "_detected_venue": "ICML"
+      },
+      {
+        "arxiv_id": "2002.03830v3",
+        "url": "http://arxiv.org/abs/2002.03830v3",
+        "title": "Attentive Group Equivariant Convolutional Networks",
+        "published": "2020-02-07T14:06:24Z",
+        "updated": "2020-06-30T07:41:35Z",
+        "summary": "Although group convolutional networks are able to learn powerful representations based on symmetry patterns, they lack explicit means to learn meaningful relationships among them (e.g., relative positions and poses). In this paper, we present attentive group equivariant convolutions, a generalization of the group convolution, in which attention is applied during the course of convolution to accentuate meaningful symmetry combinations and suppress non-plausible, misleading ones. We indicate that prior work on visual attention can be described as special cases of our proposed framework and show empirically that our attentive group equivariant convolutional networks consistently outperform conventional group convolutional networks on benchmark image datasets. Simultaneously, we provide interpretability to the learned concepts through the visualization of equivariant attention maps.",
+        "authors": [
+          "David W. Romero",
+          "Erik J. Bekkers",
+          "Jakub M. Tomczak",
+          "Mark Hoogendoorn"
+        ],
+        "comment": "Proceedings of the 37th International Conference on Machine Learning (ICML), 2020",
+        "journal_ref": null,
+        "primary_category": "cs.CV",
+        "_detected_venue": "ICML"
+      },
+      {
+        "arxiv_id": "2511.17841v1",
+        "url": "http://arxiv.org/abs/2511.17841v1",
+        "title": "Group Equivariant Convolutional Networks for Pathloss Estimation",
+        "published": "2025-11-21T23:31:47Z",
+        "updated": "2025-11-21T23:31:47Z",
+        "summary": "This paper presents RadioGUNet, a UNet-based deep learning framework for pathloss estimation in wireless communication. Unlike other frameworks, it leverages group equivariant convolutional networks, which are known to increase the expressive capacity of a neural network by allowing the model to generalize to further classes of symmetries, such as rotations and reflections, without the need for data augmentation or data pre-processing. The results of this work are twofold. First, we show that typical UNet-based convolutional models can be easily extended to support group equivariant convolution (g-conv). Secondly, we show that the task of pathloss estimation benefits from such an extension, as the proposed extended model outperforms typical UNet-based models by up to 0.41 dB for a similar number of parameters in the RadioMapSeer dataset. The code is publicly available on the GitHub page: https://github.com/EricssonResearch/radiogunet",
+        "authors": [
+          "Ziyue Yang",
+          "Feng Liu",
+          "Yifei Jin",
+          "Konstantinos Vandikas"
+        ],
+        "comment": "Accepted in IEEE 6GNet 2025",
+        "journal_ref": null,
+        "primary_category": "cs.NI",
+        "_detected_venue": null
+      }
+    ]
+  },
+  "ESBN": {
+    "query": "ti:\"Emergent Symbols through Binding\"",
+    "hits": [
+      {
+        "arxiv_id": "2012.14601v2",
+        "url": "http://arxiv.org/abs/2012.14601v2",
+        "title": "Emergent Symbols through Binding in External Memory",
+        "published": "2020-12-29T04:28:32Z",
+        "updated": "2021-03-10T01:13:38Z",
+        "summary": "A key aspect of human intelligence is the ability to infer abstract rules directly from high-dimensional sensory data, and to do so given only a limited amount of training experience. Deep neural network algorithms have proven to be a powerful tool for learning directly from high-dimensional data, but currently lack this capacity for data-efficient induction of abstract rules, leading some to argue that symbol-processing mechanisms will be necessary to account for this capacity. In this work, we take a step toward bridging this gap by introducing the Emergent Symbol Binding Network (ESBN), a recurrent network augmented with an external memory that enables a form of variable-binding and indirection. This binding mechanism allows symbol-like representations to emerge through the learning process without the need to explicitly incorporate symbol-processing machinery, enabling the ESBN to learn rules in a manner that is abstracted away from the particular entities to which those rules apply. Across a series of tasks, we show that this architecture displays nearly perfect generalization of learned rules to novel entities given only a limited number of training examples, and outperforms a number of other competitive neural network architectures.",
+        "authors": [
+          "Taylor W. Webb",
+          "Ishan Sinha",
+          "Jonathan D. Cohen"
+        ],
+        "comment": null,
+        "journal_ref": null,
+        "primary_category": "cs.AI",
+        "_detected_venue": null
+      }
+    ]
+  },
+  "Relational Bottleneck": {
+    "query": "ti:\"relational bottleneck\"",
+    "hits": [
+      {
+        "arxiv_id": "2309.06629v5",
+        "url": "http://arxiv.org/abs/2309.06629v5",
+        "title": "The Relational Bottleneck as an Inductive Bias for Efficient Abstraction",
+        "published": "2023-09-12T22:44:14Z",
+        "updated": "2024-05-01T05:36:30Z",
+        "summary": "A central challenge for cognitive science is to explain how abstract concepts are acquired from limited experience. This has often been framed in terms of a dichotomy between connectionist and symbolic cognitive models. Here, we highlight a recently emerging line of work that suggests a novel reconciliation of these approaches, by exploiting an inductive bias that we term the relational bottleneck. In that approach, neural networks are constrained via their architecture to focus on relations between perceptual inputs, rather than the attributes of individual inputs. We review a family of models that employ this approach to induce abstractions in a data-efficient manner, emphasizing their potential as candidate models for the acquisition of abstract concepts in the human mind and brain.",
+        "authors": [
+          "Taylor W. Webb",
+          "Steven M. Frankland",
+          "Awni Altabaa",
+          "Simon Segert",
+          "Kamesh Krishnamurthy",
+          "Declan Campbell",
+          "Jacob Russin",
+          "Tyler Giallanza",
+          "Zack Dulberg",
+          "Randall O'Reilly",
+          "John Lafferty",
+          "Jonathan D. Cohen"
+        ],
+        "comment": null,
+        "journal_ref": null,
+        "primary_category": "cs.AI",
+        "_detected_venue": null
+      }
+    ]
+  },
+  "Abstractors": {
+    "query": "ti:\"Abstractors\" AND abs:\"relational reasoning\"",
+    "hits": [
+      {
+        "arxiv_id": "2304.00195v4",
+        "url": "http://arxiv.org/abs/2304.00195v4",
+        "title": "Abstractors and relational cross-attention: An inductive bias for explicit relational reasoning in Transformers",
+        "published": "2023-04-01T01:49:08Z",
+        "updated": "2024-04-12T22:49:28Z",
+        "summary": "An extension of Transformers is proposed that enables explicit relational reasoning through a novel module called the Abstractor. At the core of the Abstractor is a variant of attention called relational cross-attention. The approach is motivated by an architectural inductive bias for relational learning that disentangles relational information from object-level features. This enables explicit relational reasoning, supporting abstraction and generalization from limited data. The Abstractor is first evaluated on simple discriminative relational tasks and compared to existing relational architectures. Next, the Abstractor is evaluated on purely relational sequence-to-sequence tasks, where dramatic improvements are seen in sample efficiency compared to standard Transformers. Finally, Abstractors are evaluated on a collection of tasks based on mathematical problem solving, where consistent improvements in performance and sample efficiency are observed.",
+        "authors": [
+          "Awni Altabaa",
+          "Taylor Webb",
+          "Jonathan Cohen",
+          "John Lafferty"
+        ],
+        "comment": "Published at ICLR 2024",
+        "journal_ref": null,
+        "primary_category": "stat.ML",
+        "_detected_venue": "ICLR"
+      }
+    ]
+  },
+  "Lake & Baroni meta-seq2seq": {
+    "query": "ti:\"systematic generalization\" AND ti:\"meta-learning\"",
+    "hits": []
+  },
+  "Gilmer MPNN": {
+    "query": "ti:\"Neural Message Passing for Quantum Chemistry\"",
+    "hits": [
+      {
+        "arxiv_id": "1704.01212v2",
+        "url": "http://arxiv.org/abs/1704.01212v2",
+        "title": "Neural Message Passing for Quantum Chemistry",
+        "published": "2017-04-04T23:00:44Z",
+        "updated": "2017-06-12T20:52:56Z",
+        "summary": "Supervised learning on molecules has incredible potential to be useful in chemistry, drug discovery, and materials science. Luckily, several promising and closely related neural network models invariant to molecular symmetries have already been described in the literature. These models learn a message passing algorithm and aggregation procedure to compute a function of their entire input graph. At this point, the next step is to find a particularly effective variant of this general approach and apply it to chemical prediction benchmarks until we either solve them or reach the limits of the approach. In this paper, we reformulate existing models into a single common framework we call Message Passing Neural Networks (MPNNs) and explore additional novel variations within this framework. Using MPNNs we demonstrate state of the art results on an important molecular property prediction benchmark; these results are strong enough that we believe future work should focus on datasets with larger molecules or more accurate ground truth labels.",
+        "authors": [
+          "Justin Gilmer",
+          "Samuel S. Schoenholz",
+          "Patrick F. Riley",
+          "Oriol Vinyals",
+          "George E. Dahl"
+        ],
+        "comment": "14 pages",
+        "journal_ref": null,
+        "primary_category": "cs.LG",
+        "_detected_venue": null
+      }
+    ]
+  },
+  "Battaglia relational inductive biases": {
+    "query": "ti:\"Relational inductive biases\" AND ti:\"graph networks\"",
+    "hits": [
+      {
+        "arxiv_id": "1806.01261v3",
+        "url": "http://arxiv.org/abs/1806.01261v3",
+        "title": "Relational inductive biases, deep learning, and graph networks",
+        "published": "2018-06-04T17:58:18Z",
+        "updated": "2018-10-17T17:51:36Z",
+        "summary": "Artificial intelligence (AI) has undergone a renaissance recently, making major progress in key domains such as vision, language, control, and decision-making. This has been due, in part, to cheap data and cheap compute resources, which have fit the natural strengths of deep learning. However, many defining characteristics of human intelligence, which developed under much different pressures, remain out of reach for current approaches. In particular, generalizing beyond one's experiences--a hallmark of human intelligence from infancy--remains a formidable challenge for modern AI. The following is part position paper, part review, and part unification. We argue that combinatorial generalization must be a top priority for AI to achieve human-like abilities, and that structured representations and computations are key to realizing this objective. Just as biology uses nature and nurture cooperatively, we reject the false choice between \"hand-engineering\" and \"end-to-end\" learning, and instead advocate for an approach which benefits from their complementary strengths. We explore how using relational inductive biases within deep learning architectures can facilitate learning about entities, relations, and rules for composing them. We present a new building block for the AI toolkit with a strong relational inductive bias--the graph network--which generalizes and extends various approaches for neural networks that operate on graphs, and provides a straightforward interface for manipulating structured knowledge and producing structured behaviors. We discuss how graph networks can support relational reasoning and combinatorial generalization, laying the foundation for more sophisticated, interpretable, and flexible patterns of reasoning. As a companion to this paper, we have released an open-source software library for building graph networks, with demonstrations of how to use them in practice.",
+        "authors": [
+          "Peter W. Battaglia",
+          "Jessica B. Hamrick",
+          "Victor Bapst",
+          "Alvaro Sanchez-Gonzalez",
+          "Vinicius Zambaldi",
+          "Mateusz Malinowski",
+          "Andrea Tacchetti",
+          "David Raposo",
+          "Adam Santoro",
+          "Ryan Faulkner",
+          "Caglar Gulcehre",
+          "Francis Song",
+          "Andrew Ballard",
+          "Justin Gilmer",
+          "George Dahl",
+          "Ashish Vaswani",
+          "Kelsey Allen",
+          "Charles Nash",
+          "Victoria Langston",
+          "Chris Dyer",
+          "Nicolas Heess",
+          "Daan Wierstra",
+          "Pushmeet Kohli",
+          "Matt Botvinick",
+          "Oriol Vinyals",
+          "Yujia Li",
+          "Razvan Pascanu"
+        ],
+        "comment": null,
+        "journal_ref": null,
+        "primary_category": "cs.LG",
+        "_detected_venue": null
+      },
+      {
+        "arxiv_id": "2203.03965v2",
+        "url": "http://arxiv.org/abs/2203.03965v2",
+        "title": "Few-Sample Traffic Prediction with Graph Networks using Locale as Relational Inductive Biases",
+        "published": "2022-03-08T09:46:50Z",
+        "updated": "2022-11-10T13:49:53Z",
+        "summary": "Accurate short-term traffic prediction plays a pivotal role in various smart mobility operation and management systems. Currently, most of the state-of-the-art prediction models are based on graph neural networks (GNNs), and the required training samples are proportional to the size of the traffic network. In many cities, the available amount of traffic data is substantially below the minimum requirement due to the data collection expense. It is still an open question to develop traffic prediction models with a small size of training data on large-scale networks. We notice that the traffic states of a node for the near future only depend on the traffic states of its localized neighborhoods, which can be represented using the graph relational inductive biases. In view of this, this paper develops a graph network (GN)-based deep learning model LocaleGN that depicts the traffic dynamics using localized data aggregating and updating functions, as well as the node-wise recurrent neural networks. LocaleGN is a light-weighted model designed for training on few samples without over-fitting, and hence it can solve the problem of few-sample traffic prediction. The proposed model is examined on predicting both traffic speed and flow with six datasets, and the experimental results demonstrate that LocaleGN outperforms existing state-of-the-art baseline models. It is also demonstrated that the learned knowledge from LocaleGN can be transferred across cities. The research outcomes can help to develop light-weighted traffic prediction systems, especially for cities lacking historically archived traffic data.",
+        "authors": [
+          "Mingxi Li",
+          "Yihong Tang",
+          "Wei Ma"
+        ],
+        "comment": null,
+        "journal_ref": null,
+        "primary_category": "cs.LG",
+        "_detected_venue": null
+      }
+    ]
+  }
+}

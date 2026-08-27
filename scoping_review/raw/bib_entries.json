@@ -1,0 +1,1886 @@
+[
+  {
+    "key": "PIRCenter2025",
+    "type": "misc",
+    "title": "Emerging Technologies and Russia\u2019s National Interests",
+    "year": "2025"
+  },
+  {
+    "key": "AI4Cyber2025",
+    "type": "misc",
+    "title": "AI4Cyber: AI-Driven Cybersecurity Research and Innovation",
+    "year": "2025"
+  },
+  {
+    "key": "KINAiTICS2023",
+    "type": "misc",
+    "title": "KINAiTICS",
+    "year": "2023"
+  },
+  {
+    "key": "cevallos2025acid",
+    "type": "article",
+    "title": "ACID: beta-testing ACtive Inference for active cyber-Defence",
+    "year": "2025"
+  },
+  {
+    "key": "wang2024comprehensive",
+    "type": "article",
+    "title": "A comprehensive survey of continual learning: Theory, method and application",
+    "year": "2024"
+  },
+  {
+    "key": "GhasemiGol2024",
+    "type": "misc",
+    "title": "AI-Powered Cyber Defense: Leveraging Transformer Models and eXplainable Reinforcement Learning Methods for Advanced Intrusion Detection and Response System",
+    "year": "2024"
+  },
+  {
+    "key": "narvekar2020clviarl",
+    "type": "article",
+    "title": "Curriculum learning for reinforcement learning domains: a framework and survey",
+    "year": "2020"
+  },
+  {
+    "key": "Hassan2024",
+    "type": "misc",
+    "title": "Secure and Privacy-Conscious Threat Detection via Federated Learning and Graph Neural Networks",
+    "year": "2024"
+  },
+  {
+    "key": "AttackResilientAI2024",
+    "type": "misc",
+    "title": "Cyber-Attack Resilient Distributed and Explainable AI with Zero Trust Architecture",
+    "year": "2024"
+  },
+  {
+    "key": "Poursardar2024",
+    "type": "misc",
+    "title": "Adaptive Intrusion Detection in IoT Networks Using LLM-Driven Behavioral Analysis and Deep Reinforcement Learning",
+    "year": "2024"
+  },
+  {
+    "key": "CyberAIProject",
+    "type": "misc",
+    "title": "CyberAI Project",
+    "year": "2025"
+  },
+  {
+    "key": "NSFAIcybersecurity2023",
+    "type": "misc",
+    "title": "NSF funds institute to research AI-powered cybersecurity",
+    "year": "2023"
+  },
+  {
+    "key": "decaas_cyber_deception",
+    "type": "misc",
+    "title": "DECAAS: Cyber Deception as a Service",
+    "year": "2024"
+  },
+  {
+    "key": "dewc2025",
+    "type": "misc",
+    "title": "Research Project Harnesses AI to Strengthen Cyber Defence",
+    "year": "2025"
+  },
+  {
+    "key": "Sec4AI4Sec2025",
+    "type": "misc",
+    "title": "Artificial intelligence meets cybersecurity",
+    "year": "2025"
+  },
+  {
+    "key": "SYNAPSE2025",
+    "type": "misc",
+    "title": "SYNAPSE: Integrated Cyber Security Risk \\& Resilience Management Platform",
+    "year": "2025"
+  },
+  {
+    "key": "MSCA2025",
+    "type": "misc",
+    "title": "About MSCA",
+    "year": "2025"
+  },
+  {
+    "key": "AIAS2025",
+    "type": "misc",
+    "title": "Innovative security platform against adversarial AI attacks",
+    "year": "2025"
+  },
+  {
+    "key": "krizhevsky2012imagenet",
+    "type": "article",
+    "title": "Imagenet classification with deep convolutional neural networks",
+    "year": "2012"
+  },
+  {
+    "key": "beck2025tutorial",
+    "type": "article",
+    "title": "A tutorial on meta-reinforcement learning",
+    "year": "2025"
+  },
+  {
+    "key": "NCSC2023",
+    "type": "techreport",
+    "title": "Active Cyber Defence: The Sixth Year",
+    "year": "2023"
+  },
+  {
+    "key": "EuropeanCommission2024",
+    "type": "techreport",
+    "title": "Horizon Europe -- Work Programme 2023-2025: 6. Civil Security for Society (European Commission Decision C(2024) 2371 of 17 April 2024)",
+    "year": "2024"
+  },
+  {
+    "key": "EuropeanCommission2021",
+    "type": "misc",
+    "title": "Horizon Europe",
+    "year": "2021"
+  },
+  {
+    "key": "rodionov_discrete_2024",
+    "type": "misc",
+    "title": "Discrete {Neural} {Algorithmic} {Reasoning",
+    "year": "2024"
+  },
+  {
+    "key": "battaglia_relational_2018",
+    "type": "misc",
+    "title": "Relational inductive biases, deep learning, and graph networks",
+    "year": "2018"
+  },
+  {
+    "key": "utgoff_machine_2012",
+    "type": "book",
+    "title": "Machine learning of inductive bias",
+    "year": "2012"
+  },
+  {
+    "key": "liu_towards_2023",
+    "type": "misc",
+    "title": "Towards {Out}-{Of}-{Distribution} {Generalization}: {A} {Survey",
+    "year": "2023"
+  },
+  {
+    "key": "hendrycks_many_2021",
+    "type": "inproceedings",
+    "title": "The many faces of robustness: {A} critical analysis of out-of-distribution generalization",
+    "year": "2021"
+  },
+  {
+    "key": "arpit_closer_2017",
+    "type": "inproceedings",
+    "title": "A closer look at memorization in deep networks",
+    "year": "2017"
+  },
+  {
+    "key": "bhatia_inductive_2023",
+    "type": "article",
+    "title": "Inductive reasoning in minds and machines.",
+    "year": "2023"
+  },
+  {
+    "key": "barrett_measuring_2018",
+    "type": "inproceedings",
+    "title": "Measuring abstract reasoning in neural networks",
+    "year": "2018"
+  },
+  {
+    "key": "ong_probing_2023",
+    "type": "techreport",
+    "title": "Probing the foundations of neural algorithmic reasoning",
+    "year": "2023"
+  },
+  {
+    "key": "bahdanau_systematic_2019",
+    "type": "misc",
+    "title": "Systematic {Generalization}: {What} {Is} {Required} and {Can} {It} {Be} {Learned}?",
+    "year": "2019"
+  },
+  {
+    "key": "camposampiero_towards_2024",
+    "type": "misc",
+    "title": "Towards {Learning} {Abductive} {Reasoning} using {VSA} {Distributed} {Representations",
+    "year": "2024"
+  },
+  {
+    "key": "frankland_no_2021",
+    "type": "article",
+    "title": "No coincidence, {George}: {Capacity}-limits as the {Curse} of {Compositionality",
+    "year": "2021"
+  },
+  {
+    "key": "shepard_toward_1987",
+    "type": "article",
+    "title": "Toward a {Universal} {Law} of {Generalization} for {Psychological} {Science",
+    "year": "1987"
+  },
+  {
+    "key": "hutchison_inductive_2010",
+    "type": "incollection",
+    "title": "Inductive {Programming}: {A} {Survey} of {Program} {Synthesis} {Techniques",
+    "year": "2010"
+  },
+  {
+    "key": "velickovic_neural_2021",
+    "type": "article",
+    "title": "Neural algorithmic reasoning",
+    "year": "2021"
+  },
+  {
+    "key": "beyer_evolution_2002",
+    "type": "article",
+    "title": "Evolution strategies \u2013 {A} comprehensive introduction",
+    "year": "2002"
+  },
+  {
+    "key": "neal_bayesian_2012",
+    "type": "book",
+    "title": "Bayesian learning for neural networks",
+    "year": "2012"
+  },
+  {
+    "key": "xu_what_2020",
+    "type": "misc",
+    "title": "What {Can} {Neural} {Networks} {Reason} {About}?",
+    "year": "2020"
+  },
+  {
+    "key": "mitchell_need_1980",
+    "type": "article",
+    "title": "The need for biases in learning generalizations",
+    "year": "1980"
+  },
+  {
+    "key": "kerg_neural_2022",
+    "type": "misc",
+    "title": "On {Neural} {Architecture} {Inductive} {Biases} for {Relational} {Tasks",
+    "year": "2022"
+  },
+  {
+    "key": "chen_closer_2020",
+    "type": "article",
+    "title": "A closer look at the training strategy for modern meta-learning",
+    "year": "2020"
+  },
+  {
+    "key": "miao_incorporating_2024",
+    "type": "phdthesis",
+    "title": "Incorporating inductive biases into machine learning algorithms",
+    "year": "2024"
+  },
+  {
+    "key": "lambora_genetic_2019",
+    "type": "inproceedings",
+    "title": "Genetic {Algorithm}- {A} {Literature} {Review",
+    "year": "2019"
+  },
+  {
+    "key": "blondel_elements_2024",
+    "type": "misc",
+    "title": "The {Elements} of {Differentiable} {Programming",
+    "year": "2024"
+  },
+  {
+    "key": "friedman_learning_2023",
+    "type": "misc",
+    "title": "Learning {Transformer} {Programs",
+    "year": "2023"
+  },
+  {
+    "key": "trask_neural_2018",
+    "type": "misc",
+    "title": "Neural {Arithmetic} {Logic} {Units",
+    "year": "2018"
+  },
+  {
+    "key": "turing_computable_1937",
+    "type": "article",
+    "title": "On {Computable} {Numbers}, with an {Application} to the {Entscheidungsproblem",
+    "year": "1937"
+  },
+  {
+    "key": "cormen_introduction_2022",
+    "type": "book",
+    "title": "Introduction to algorithms",
+    "year": "2022"
+  },
+  {
+    "key": "pierce_types_2002",
+    "type": "book",
+    "title": "Types and programming languages",
+    "year": "2002"
+  },
+  {
+    "key": "bronstein_geometric_2021",
+    "type": "misc",
+    "title": "Geometric {Deep} {Learning}: {Grids}, {Groups}, {Graphs}, {Geodesics}, and {Gauges",
+    "year": "2021"
+  },
+  {
+    "key": "gavranovic_categorical_2024",
+    "type": "article",
+    "title": "Categorical deep learning: {An} algebraic theory of architectures",
+    "year": "2024"
+  },
+  {
+    "key": "gholamalinezhad_pooling_2020",
+    "type": "misc",
+    "title": "Pooling {Methods} in {Deep} {Neural} {Networks}, a {Review",
+    "year": "2020"
+  },
+  {
+    "key": "tao_pooling_2022",
+    "type": "article",
+    "title": "Pooling \\textit{{Operations} in {Deep}} {Learning}: {From} \u201c{Invariable}\u201d to \u201c{Variable}\u201d",
+    "year": "2022"
+  },
+  {
+    "key": "ecker_rotation-equivariant_2018",
+    "type": "misc",
+    "title": "A rotation-equivariant convolutional neural network model of primary visual cortex",
+    "year": "2018"
+  },
+  {
+    "key": "cohen_equivariant_2021",
+    "type": "phdthesis",
+    "title": "Equivariant convolutional networks",
+    "year": "2021"
+  },
+  {
+    "key": "finn_model-agnostic_2017",
+    "type": "inproceedings",
+    "title": "Model-agnostic meta-learning for fast adaptation of deep networks",
+    "year": "2017"
+  },
+  {
+    "key": "bieber_learning_2020",
+    "type": "article",
+    "title": "Learning to execute programs with instruction pointer attention graph neural networks",
+    "year": "2020"
+  },
+  {
+    "key": "klys_learning_2018",
+    "type": "article",
+    "title": "Learning latent subspaces in variational autoencoders",
+    "year": "2018"
+  },
+  {
+    "key": "andreas_neural_2016",
+    "type": "inproceedings",
+    "title": "Neural {Module} {Networks",
+    "year": "2016"
+  },
+  {
+    "key": "velickovic_neural_2020",
+    "type": "misc",
+    "title": "Neural {Execution} of {Graph} {Algorithms",
+    "year": "2020"
+  },
+  {
+    "key": "lake_compositional_2019",
+    "type": "article",
+    "title": "Compositional generalization through meta sequence-to-sequence learning",
+    "year": "2019"
+  },
+  {
+    "key": "vettoruzzo_advances_2024",
+    "type": "article",
+    "title": "Advances and challenges in meta-learning: {A} technical review",
+    "year": "2024"
+  },
+  {
+    "key": "vanschoren_meta-learning_2018",
+    "type": "misc",
+    "title": "Meta-{Learning}: {A} {Survey",
+    "year": "2018"
+  },
+  {
+    "key": "gilmer_neural_2017",
+    "type": "inproceedings",
+    "title": "Neural message passing for quantum chemistry",
+    "year": "2017"
+  },
+  {
+    "key": "schutt_message_2020",
+    "type": "incollection",
+    "title": "Message {Passing} {Neural} {Networks",
+    "year": "2020"
+  },
+  {
+    "key": "bellman_theory_1954",
+    "type": "article",
+    "title": "The theory of dynamic programming",
+    "year": "1954"
+  },
+  {
+    "key": "ye_sparse_2021",
+    "type": "article",
+    "title": "Sparse graph attention networks",
+    "year": "2021"
+  },
+  {
+    "key": "velickovic_graph_2018",
+    "type": "misc",
+    "title": "Graph {Attention} {Networks",
+    "year": "2018"
+  },
+  {
+    "key": "busbridge_relational_2019",
+    "type": "misc",
+    "title": "Relational {Graph} {Attention} {Networks",
+    "year": "2019"
+  },
+  {
+    "key": "dudzik_graph_2022",
+    "type": "misc",
+    "title": "Graph {Neural} {Networks} are {Dynamic} {Programmers",
+    "year": "2022"
+  },
+  {
+    "key": "corso_graph_2024",
+    "type": "article",
+    "title": "Graph neural networks",
+    "year": "2024"
+  },
+  {
+    "key": "campbell_relational_2024",
+    "type": "misc",
+    "title": "A {Relational} {Inductive} {Bias} for {Dimensional} {Abstraction} in {Neural} {Networks",
+    "year": "2024"
+  },
+  {
+    "key": "hamrick_relational_2018",
+    "type": "misc",
+    "title": "Relational inductive bias for physical construction in humans and machines",
+    "year": "2018"
+  },
+  {
+    "key": "cevallos_m_nero_2024",
+    "type": "article",
+    "title": "NERO}: {NEural} algorithmic reasoning for {zeRO}-day attack detection in the {IoT}: {A} hybrid approach",
+    "year": "2024"
+  },
+  {
+    "key": "mahdavi_towards_2023",
+    "type": "misc",
+    "title": "Towards {Better} {Out}-of-{Distribution} {Generalization} of {Neural} {Algorithmic} {Reasoning} {Tasks",
+    "year": "2023"
+  },
+  {
+    "key": "rodionov_neural_2023",
+    "type": "article",
+    "title": "Neural algorithmic reasoning without intermediate supervision",
+    "year": "2023"
+  },
+  {
+    "key": "hennessy_computer_2011",
+    "type": "book",
+    "title": "Computer architecture: a quantitative approach",
+    "year": "2011"
+  },
+  {
+    "key": "dayan_theoretical_2005",
+    "type": "book",
+    "title": "Theoretical neuroscience: computational and mathematical modeling of neural systems",
+    "year": "2005"
+  },
+  {
+    "key": "mccoy_rnns_2019",
+    "type": "misc",
+    "title": "RNNs} {Implicitly} {Implement} {Tensor} {Product} {Representations",
+    "year": "2019"
+  },
+  {
+    "key": "smolensky_tensor_1990",
+    "type": "article",
+    "title": "Tensor product variable binding and the representation of symbolic structures in connectionist systems",
+    "year": "1990"
+  },
+  {
+    "key": "smolensky_basic_2016",
+    "type": "misc",
+    "title": "Basic {Reasoning} with {Tensor} {Product} {Representations",
+    "year": "2016"
+  },
+  {
+    "key": "kleyko_vector_2022",
+    "type": "article",
+    "title": "Vector symbolic architectures as a computing framework for emerging hardware",
+    "year": "2022"
+  },
+  {
+    "key": "gungor_adversarial-hd_2023",
+    "type": "inproceedings",
+    "title": "Adversarial-{HD}: {Hyperdimensional} {Computing} {Adversarial} {Attack} {Design} for {Secure} {Industrial} {Internet} of {Things",
+    "year": "2023"
+  },
+  {
+    "key": "kanerva_hyperdimensional_2009",
+    "type": "article",
+    "title": "Hyperdimensional computing: {An} introduction to computing in distributed representation with high-dimensional random vectors",
+    "year": "2009"
+  },
+  {
+    "key": "Yi2023UnpackingModels",
+    "type": "article",
+    "title": "Unpacking the Ethical Value Alignment in Big Models",
+    "year": "2023"
+  },
+  {
+    "key": "hu_comprehensive_2024",
+    "type": "article",
+    "title": "A comprehensive survey on contrastive learning",
+    "year": "2024"
+  },
+  {
+    "key": "xu_negative_2022",
+    "type": "misc",
+    "title": "Negative {Sampling} for {Contrastive} {Representation} {Learning}: {A} {Review",
+    "year": "2022"
+  },
+  {
+    "key": "zhang_advances_2018",
+    "type": "article",
+    "title": "Advances in variational inference",
+    "year": "2018"
+  },
+  {
+    "key": "du_implicit_2019",
+    "type": "article",
+    "title": "Implicit generation and modeling with energy based models",
+    "year": "2019"
+  },
+  {
+    "key": "tenenbaum_how_2011",
+    "type": "article",
+    "title": "How to {Grow} a {Mind}: {Statistics}, {Structure}, and {Abstraction",
+    "year": "2011"
+  },
+  {
+    "key": "hinton_learning_1986",
+    "type": "inproceedings",
+    "title": "Learning distributed representations of concepts",
+    "year": "1986"
+  },
+  {
+    "key": "finnegan_maximum_2017",
+    "type": "article",
+    "title": "Maximum entropy methods for extracting the learned features of deep neural networks",
+    "year": "2017"
+  },
+  {
+    "key": "zheng_understanding_2017",
+    "type": "misc",
+    "title": "Understanding {Deep} {Learning} {Generalization} by {Maximum} {Entropy",
+    "year": "2017"
+  },
+  {
+    "key": "zhao_maximum-entropy_2020",
+    "type": "article",
+    "title": "Maximum-entropy adversarial data augmentation for improved generalization and robustness",
+    "year": "2020"
+  },
+  {
+    "key": "lin_maximum_2016",
+    "type": "article",
+    "title": "Maximum entropy learning with deep belief networks",
+    "year": "2016"
+  },
+  {
+    "key": "dauphin_language_2017",
+    "type": "inproceedings",
+    "title": "Language modeling with gated convolutional networks",
+    "year": "2017"
+  },
+  {
+    "key": "dai_transformer-xl_2019",
+    "type": "misc",
+    "title": "Transformer-{XL}: {Attentive} {Language} {Models} {Beyond} a {Fixed}-{Length} {Context",
+    "year": "2019"
+  },
+  {
+    "key": "rjoub_enhancing_2024",
+    "type": "inproceedings",
+    "title": "Enhancing {IoT} {Intelligence}: {A} {Transformer}-based {Reinforcement} {Learning} {Methodology",
+    "year": "2024"
+  },
+  {
+    "key": "lin_bilinear_2015",
+    "type": "inproceedings",
+    "title": "Bilinear {CNN} models for fine-grained visual recognition",
+    "year": "2015"
+  },
+  {
+    "key": "gao_revisiting_2020",
+    "type": "inproceedings",
+    "title": "Revisiting bilinear pooling: {A} coding perspective",
+    "year": "2020"
+  },
+  {
+    "key": "zhang_overview_2018",
+    "type": "article",
+    "title": "An overview on restricted {Boltzmann} machines",
+    "year": "2018"
+  },
+  {
+    "key": "hinton_training_2002",
+    "type": "article",
+    "title": "Training products of experts by minimizing contrastive divergence",
+    "year": "2002"
+  },
+  {
+    "key": "sims_efficient_2018",
+    "type": "article",
+    "title": "Efficient coding explains the universal law of generalization in human perception",
+    "year": "2018"
+  },
+  {
+    "key": "erez_conjunctive_2016",
+    "type": "article",
+    "title": "Conjunctive coding of complex object features",
+    "year": "2016"
+  },
+  {
+    "key": "komorowski_robust_2009",
+    "type": "article",
+    "title": "Robust conjunctive item\u2013place coding by hippocampal neurons parallels learning what happens where",
+    "year": "2009"
+  },
+  {
+    "key": "lecun_deep_2015",
+    "type": "article",
+    "title": "Deep learning",
+    "year": "2015"
+  },
+  {
+    "key": "pettersen_learning_2024",
+    "type": "article",
+    "title": "Learning {Conjunctive} {Representations",
+    "year": "2024"
+  },
+  {
+    "key": "oreilly_complementary_2014",
+    "type": "article",
+    "title": "Complementary {Learning} {Systems",
+    "year": "2014"
+  },
+  {
+    "key": "miller_magical_1956",
+    "type": "article",
+    "title": "The magical number seven, plus or minus two: {Some} limits on our capacity for processing information.",
+    "year": "1956"
+  },
+  {
+    "key": "caterini_recurrent_2018",
+    "type": "incollection",
+    "title": "Recurrent {Neural} {Networks",
+    "year": "2018"
+  },
+  {
+    "key": "csordas_recurrent_2024",
+    "type": "misc",
+    "title": "Recurrent {Neural} {Networks} {Learn} to {Store} and {Generate} {Sequences} using {Non}-{Linear} {Representations",
+    "year": "2024"
+  },
+  {
+    "key": "kriete_indirection_2013",
+    "type": "article",
+    "title": "Indirection and symbol-like processing in the prefrontal cortex and basal ganglia",
+    "year": "2013"
+  },
+  {
+    "key": "mullinax_novel_2020",
+    "type": "phdthesis",
+    "title": "Novel {Role} {Filler} {Generalization} for {Recurrent} {Neural} {Networks} {Using} {Working} {Memory}-{Based} {Indirection",
+    "year": "2020"
+  },
+  {
+    "key": "beck_xlstm_2024",
+    "type": "misc",
+    "title": "xLSTM}: {Extended} {Long} {Short}-{Term} {Memory",
+    "year": "2024"
+  },
+  {
+    "key": "hochreiter_long_1997",
+    "type": "article",
+    "title": "Long short-term memory",
+    "year": "1997"
+  },
+  {
+    "key": "dey_gate-variants_2017",
+    "type": "inproceedings",
+    "title": "Gate-variants of gated recurrent unit ({GRU}) neural networks",
+    "year": "2017"
+  },
+  {
+    "key": "cho_learning_2014",
+    "type": "misc",
+    "title": "Learning {Phrase} {Representations} using {RNN} {Encoder}-{Decoder} for {Statistical} {Machine} {Translation",
+    "year": "2014"
+  },
+  {
+    "key": "vaswani_attention_2017",
+    "type": "article",
+    "title": "Attention is all you need",
+    "year": "2017"
+  },
+  {
+    "key": "pise_relational_2021",
+    "type": "article",
+    "title": "Relational {Reasoning} {Using} {Neural} {Networks}: {A} {Survey",
+    "year": "2021"
+  },
+  {
+    "key": "segert_maximum_2024",
+    "type": "phdthesis",
+    "title": "Maximum {Entropy}, {Symmetry}, and the {Relational} {Bottleneck}: {Unraveling} the {Impact} of {Inductive} {Biases} on {Systematic} {Reasoning",
+    "year": "2024"
+  },
+  {
+    "key": "goyal_inductive_2022",
+    "type": "article",
+    "title": "Inductive biases for deep learning of higher-level cognition",
+    "year": "2022"
+  },
+  {
+    "key": "mischler_contextual_2024",
+    "type": "article",
+    "title": "Contextual {Feature} {Extraction} {Hierarchies} {Converge} in {Large} {Language} {Models} and the {Brain",
+    "year": "2024"
+  },
+  {
+    "key": "zheng_attention_2024",
+    "type": "misc",
+    "title": "Attention {Heads} of {Large} {Language} {Models}: {A} {Survey",
+    "year": "2024"
+  },
+  {
+    "key": "Chen2023MaybeTuning",
+    "type": "article",
+    "title": "Maybe Only 0.5{\\%} Data is Needed: A Preliminary Exploration of Low Training Data Instruction Tuning",
+    "year": "2023"
+  },
+  {
+    "key": "hochreiter_learning_2001",
+    "type": "inproceedings",
+    "title": "Learning to {Learn} {Using} {Gradient} {Descent",
+    "year": "2001"
+  },
+  {
+    "key": "khosla_survey_2023",
+    "type": "misc",
+    "title": "Survey on {Memory}-{Augmented} {Neural} {Networks}: {Cognitive} {Insights} to {AI} {Applications",
+    "year": "2023"
+  },
+  {
+    "key": "graves_neural_2014",
+    "type": "misc",
+    "title": "Neural {Turing} {Machines",
+    "year": "2014"
+  },
+  {
+    "key": "malekmohamadi_faradonbe_review_2020",
+    "type": "article",
+    "title": "A {Review} on {Neural} {Turing} {Machine} ({NTM})",
+    "year": "2020"
+  },
+  {
+    "key": "jurs_recursive_2024",
+    "type": "inproceedings",
+    "title": "Recursive algorithmic reasoning",
+    "year": "2024"
+  },
+  {
+    "key": "wu_memformer_2022",
+    "type": "misc",
+    "title": "Memformer: {A} {Memory}-{Augmented} {Transformer} for {Sequence} {Modeling",
+    "year": "2022"
+  },
+  {
+    "key": "nam_neural_2023",
+    "type": "misc",
+    "title": "Neural {Attention} {Memory",
+    "year": "2023"
+  },
+  {
+    "key": "gao_retrieval-augmented_2023",
+    "type": "article",
+    "title": "Retrieval-augmented generation for large language models: {A} survey",
+    "year": "2023"
+  },
+  {
+    "key": "mialon_augmented_2023",
+    "type": "misc",
+    "title": "Augmented {Language} {Models}: a {Survey",
+    "year": "2023"
+  },
+  {
+    "key": "fortunato_generalization_2020",
+    "type": "misc",
+    "title": "Generalization of {Reinforcement} {Learners} with {Working} and {Episodic} {Memory",
+    "year": "2020"
+  },
+  {
+    "key": "ke_sparse_2018",
+    "type": "misc",
+    "title": "Sparse {Attentive} {Backtracking}: {Temporal} {CreditAssignment} {Through} {Reminding",
+    "year": "2018"
+  },
+  {
+    "key": "webb_relational_2024",
+    "type": "article",
+    "title": "The relational bottleneck as an inductive bias for efficient abstraction",
+    "year": "2024"
+  },
+  {
+    "key": "altabaa_approximation_2024",
+    "type": "misc",
+    "title": "Approximation of relation functions and attention mechanisms",
+    "year": "2024"
+  },
+  {
+    "key": "altabaa_abstractors_2024",
+    "type": "misc",
+    "title": "Abstractors and relational cross-attention: {An} inductive bias for explicit relational reasoning in {Transformers",
+    "year": "2024"
+  },
+  {
+    "key": "mondal_slot_2024",
+    "type": "misc",
+    "title": "Slot {Abstractors}: {Toward} {Scalable} {Abstract} {Visual} {Reasoning",
+    "year": "2024"
+  },
+  {
+    "key": "webb_systematic_2023",
+    "type": "misc",
+    "title": "Systematic {Visual} {Reasoning} through {Object}-{Centric} {Relational} {Abstraction",
+    "year": "2023"
+  },
+  {
+    "key": "altabaa_disentangling_2024",
+    "type": "misc",
+    "title": "Disentangling and {Integrating} {Relational} and {Sensory} {Information} in {Transformer} {Architectures",
+    "year": "2024"
+  },
+  {
+    "key": "wu_intrusion_2025",
+    "type": "article",
+    "title": "Intrusion {Detection} for {Internet} of {Things}: {An} {Anchor} {Graph} {Clustering} {Approach",
+    "year": "2025"
+  },
+  {
+    "key": "tellache_multi-agent_2024",
+    "type": "inproceedings",
+    "title": "Multi-agent {Reinforcement} {Learning}-based {Network} {Intrusion} {Detection} {System",
+    "year": "2024"
+  },
+  {
+    "key": "sharif_drsec_2024",
+    "type": "inproceedings",
+    "title": "DrSec}: {Flexible} {Distributed} {Representations} for {Efficient} {Endpoint} {Security",
+    "year": "2024"
+  },
+  {
+    "key": "wang_hyperdetect_2023",
+    "type": "article",
+    "title": "Hyperdetect: {A} real-time hyperdimensional solution for intrusion detection in iot networks",
+    "year": "2023"
+  },
+  {
+    "key": "wang_late_2023",
+    "type": "misc",
+    "title": "Late {Breaking} {Results}: {Scalable} and {Efficient} {Hyperdimensional} {Computing} for {Network} {Intrusion} {Detection",
+    "year": "2023"
+  },
+  {
+    "key": "hersche_towards_2024",
+    "type": "misc",
+    "title": "Towards {Learning} to {Reason}: {Comparing} {LLMs} with {Neuro}-{Symbolic} on {Arithmetic} {Relations} in {Abstract} {Reasoning",
+    "year": "2024"
+  },
+  {
+    "key": "altabaa_learning_2024",
+    "type": "misc",
+    "title": "Learning {Hierarchical} {Relational} {Representations} through {Relational} {Convolutions",
+    "year": "2024"
+  },
+  {
+    "key": "geiger_finding_2024",
+    "type": "inproceedings",
+    "title": "Finding alignments between interpretable causal variables and distributed neural representations",
+    "year": "2024"
+  },
+  {
+    "key": "symes_thompson_entity-based_2024",
+    "type": "inproceedings",
+    "title": "Entity-based {Reinforcement} {Learning} for {Autonomous} {Cyber} {Defence",
+    "year": "2024"
+  },
+  {
+    "key": "collyer_acd-g_2022",
+    "type": "inproceedings",
+    "title": "ACD}-{G}: {Enhancing} autonomous cyber defense agent generalization through graph embedded network representation",
+    "year": "2022"
+  },
+  {
+    "key": "swaby_machine_2024",
+    "type": "misc",
+    "title": "Machine {Theory} of {Mind} for {Autonomous} {Cyber}-{Defence",
+    "year": "2024"
+  },
+  {
+    "key": "nguyen_theory_2022",
+    "type": "article",
+    "title": "Theory of {Mind} {From} {Observation} in {Cognitive} {Models} and {Humans",
+    "year": "2022"
+  },
+  {
+    "key": "cheng_think_2019",
+    "type": "inproceedings",
+    "title": "Think {That} {Attackers} {Think}: {Using} {First}-{Order} {Theory} of {Mind} in {Intrusion} {Response} {System",
+    "year": "2019"
+  },
+  {
+    "key": "malloy_learning_2023",
+    "type": "inproceedings",
+    "title": "Learning to {Defend} by {Attacking} (and {Vice}-{Versa}): {Transfer} of {Learning} in {Cybersecurity} {Games",
+    "year": "2023"
+  },
+  {
+    "key": "hammar_intrusion_2022",
+    "type": "article",
+    "title": "Intrusion prevention through optimal stopping",
+    "year": "2022"
+  },
+  {
+    "key": "katsikas_nasimemu_2024",
+    "type": "incollection",
+    "title": "NASimEmu}: {Network} {Attack} {Simulator} \\& {Emulator} for {Training} {Agents} {Generalizing} to {Novel} {Scenarios",
+    "year": "2024"
+  },
+  {
+    "key": "nguyen_pengym_2024",
+    "type": "inproceedings",
+    "title": "PenGym}: {Pentesting} {Training} {Framework} for {Reinforcement} {Learning} {Agents}.",
+    "year": "2024"
+  },
+  {
+    "key": "santoro_relational_2018",
+    "type": "misc",
+    "title": "Relational recurrent neural networks",
+    "year": "2018"
+  },
+  {
+    "key": "webb_emergent_2021",
+    "type": "misc",
+    "title": "Emergent {Symbols} through {Binding} in {External} {Memory",
+    "year": "2021"
+  },
+  {
+    "key": "cevallos_m_asap_2024",
+    "type": "article",
+    "title": "ASAP}: {Automatic} {Synthesis} of {Attack} {Prototypes}, an online-learning, end-to-end approach",
+    "year": "2024"
+  },
+  {
+    "key": "lindsay_attention_2020",
+    "type": "article",
+    "title": "Attention in psychology, neuroscience, and machine learning",
+    "year": "2020"
+  },
+  {
+    "key": "hermann_distributed_2014",
+    "type": "misc",
+    "title": "Distributed {Representations} for {Compositional} {Semantics",
+    "year": "2014"
+  },
+  {
+    "key": "velickovic_message_2022",
+    "type": "misc",
+    "title": "Message passing all the way up",
+    "year": "2022"
+  },
+  {
+    "key": "andrew_developing_2022",
+    "type": "misc",
+    "title": "Developing {Optimal} {Causal} {Cyber}-{Defence} {Agents} via {Cyber} {Security} {Simulation",
+    "year": "2022"
+  },
+  {
+    "key": "vyas_automated_2023",
+    "type": "misc",
+    "title": "Automated {Cyber} {Defence}: {A} {Review",
+    "year": "2023"
+  },
+  {
+    "key": "rigaki_out_2024",
+    "type": "inproceedings",
+    "title": "Out of the {Cage}: {How} {Stochastic} {Parrots} {Win} in {Cyber} {Security} {Environments",
+    "year": "2024"
+  },
+  {
+    "key": "sutton_bitter_2019",
+    "type": "article",
+    "title": "The bitter lesson",
+    "year": "2019"
+  },
+  {
+    "key": "cevallos_m_deep_2023",
+    "type": "article",
+    "title": "Deep {Reinforcement} {Learning} for intrusion detection in {Internet} of {Things}: {Best} practices, lessons learnt, and open challenges",
+    "year": "2023"
+  },
+  {
+    "key": "ukwandu_review_2020",
+    "type": "article",
+    "title": "A {Review} of {Cyber}-{Ranges} and {Test}-{Beds}: {Current} and {Future} {Trends",
+    "year": "2020"
+  },
+  {
+    "key": "de_santana_cybersecurity_2024",
+    "type": "article",
+    "title": "Cybersecurity {Testbeds} for {IoT}: {A} {Systematic} {Literature} {Review} and {Taxonomy",
+    "year": "2024"
+  },
+  {
+    "key": "saez-de-camara_gotham_2023",
+    "type": "article",
+    "title": "Gotham testbed: a reproducible {IoT} testbed for security experiments and dataset generation",
+    "year": "2023"
+  },
+  {
+    "key": "santoro_simple_2017",
+    "type": "article",
+    "title": "A simple neural network module for relational reasoning",
+    "year": "2017"
+  },
+  {
+    "key": "shanahan_explicitly_2020",
+    "type": "inproceedings",
+    "title": "An explicitly relational neural network architecture",
+    "year": "2020"
+  },
+  {
+    "key": "goertzel_actpc-geom_2025",
+    "type": "misc",
+    "title": "ActPC}-{Geom}: {Towards} {Scalable} {Online} {Neural}-{Symbolic} {Learning} via {Accelerating} {Active} {Predictive} {Coding} with {Information} {Geometry} \\& {Diverse} {Cognitive} {Mechanisms",
+    "year": "2025"
+  },
+  {
+    "key": "friston_free-energy_2010",
+    "type": "article",
+    "title": "The free-energy principle: a unified brain theory?",
+    "year": "2010"
+  },
+  {
+    "key": "lake_building_2017",
+    "type": "article",
+    "title": "Building machines that learn and think like people",
+    "year": "2017"
+  },
+  {
+    "key": "salvatori_brain-inspired_2023",
+    "type": "article",
+    "title": "Brain-inspired computational intelligence via predictive coding",
+    "year": "2023"
+  },
+  {
+    "key": "ororbia_review_2024",
+    "type": "misc",
+    "title": "A {Review} of {Neuroscience}-{Inspired} {Machine} {Learning",
+    "year": "2024"
+  },
+  {
+    "key": "millidge_predictive_2024",
+    "type": "article",
+    "title": "Predictive coding networks for temporal prediction",
+    "year": "2024"
+  },
+  {
+    "key": "kozma_evolution_2018",
+    "type": "article",
+    "title": "Evolution of {Abstraction} {Across} {Layers} in {Deep} {Learning} {Neural} {Networks",
+    "year": "2018"
+  },
+  {
+    "key": "kirk_survey_2023",
+    "type": "article",
+    "title": "A {Survey} of {Zero}-shot {Generalisation} in {Deep} {Reinforcement} {Learning",
+    "year": "2023"
+  },
+  {
+    "key": "r_deep_nodate",
+    "type": "article",
+    "title": "Deep {Learning} for {Cyber} {Security} {Applications}: {A} {Comprehensive} {Survey",
+    "year": null
+  },
+  {
+    "key": "oreyomi_challenges_2022",
+    "type": "incollection",
+    "title": "Challenges and {Opportunities} of {Autonomous} {Cyber} {Defence} ({ACyD}) {Against} {Cyber} {Attacks",
+    "year": "2022"
+  },
+  {
+    "key": "alazab_deep_2019",
+    "type": "book",
+    "title": "Deep {Learning} {Applications} for {Cyber} {Security",
+    "year": "2019"
+  },
+  {
+    "key": "sipola_defensive_2023",
+    "type": "incollection",
+    "title": "Defensive {Machine} {Learning} {Methods} and the {Cyber} {Defence} {Chain",
+    "year": "2023"
+  },
+  {
+    "key": "duddu_survey_2018",
+    "type": "article",
+    "title": "A survey of adversarial machine learning in cyber warfare",
+    "year": "2018"
+  },
+  {
+    "key": "lopes_antunes_age_2023",
+    "type": "inproceedings",
+    "title": "The {Age} of fighting machines: the use of cyber deception for {Adversarial} {Artificial} {Intelligence} in {Cyber} {Defence",
+    "year": "2023"
+  },
+  {
+    "key": "moustafa_explainable_2023",
+    "type": "article",
+    "title": "Explainable intrusion detection for cyber defences in the internet of things: {Opportunities} and solutions",
+    "year": "2023"
+  },
+  {
+    "key": "palmer_deep_2024",
+    "type": "misc",
+    "title": "Deep {Reinforcement} {Learning} for {Autonomous} {Cyber} {Defence}: {A} {Survey",
+    "year": "2024"
+  },
+  {
+    "key": "tlili_advancing_2024",
+    "type": "article",
+    "title": "Advancing {UAV} security with artificial intelligence: {A} comprehensive survey of techniques and future directions",
+    "year": "2024"
+  },
+  {
+    "key": "akinade_cloud_2025",
+    "type": "article",
+    "title": "Cloud security challenges and solutions: {A} review of current best practices",
+    "year": "2025"
+  },
+  {
+    "key": "khraisat_survey_2019",
+    "type": "article",
+    "title": "Survey of intrusion detection systems: techniques, datasets and challenges",
+    "year": "2019"
+  },
+  {
+    "key": "mckinnel_systematic_2019",
+    "type": "article",
+    "title": "A systematic literature review and meta-analysis on artificial intelligence in penetration testing and vulnerability assessment",
+    "year": "2019"
+  },
+  {
+    "key": "kanhere_overview_2020",
+    "type": "incollection",
+    "title": "An {Overview} of {Cyber} {Threat} {Intelligence} {Platform} and {Role} of {Artificial} {Intelligence} and {Machine} {Learning",
+    "year": "2020"
+  },
+  {
+    "key": "rajeswaran_meta-learning_2019",
+    "type": "article",
+    "title": "Meta-learning with implicit gradients",
+    "year": "2019"
+  },
+  {
+    "key": "laenen_episodes_2021",
+    "type": "article",
+    "title": "On episodes, prototypical networks, and few-shot learning",
+    "year": "2021"
+  },
+  {
+    "key": "gogoi_adaptive_2022",
+    "type": "misc",
+    "title": "Adaptive {Prototypical} {Networks",
+    "year": "2022"
+  },
+  {
+    "key": "cho_hypernetwork-based_2023",
+    "type": "article",
+    "title": "Hypernetwork-based meta-learning for low-rank physics-informed neural networks",
+    "year": "2023"
+  },
+  {
+    "key": "zhao_meta-learning_2020",
+    "type": "inproceedings",
+    "title": "Meta-learning via hypernetworks",
+    "year": "2020"
+  },
+  {
+    "key": "wang_survey_2021",
+    "type": "article",
+    "title": "A survey on curriculum learning",
+    "year": "2021"
+  },
+  {
+    "key": "parr_active_2022",
+    "type": "book",
+    "title": "Active inference: the free energy principle in mind, brain, and behavior",
+    "year": "2022"
+  },
+  {
+    "key": "friston_active_2015",
+    "type": "article",
+    "title": "Active inference and epistemic value",
+    "year": "2015"
+  },
+  {
+    "key": "pezzulo_generating_2024",
+    "type": "article",
+    "title": "Generating meaning: active inference and the scope and limits of passive {AI",
+    "year": "2024"
+  },
+  {
+    "key": "hodson_empirical_2024",
+    "type": "article",
+    "title": "The empirical status of predictive coding and active inference",
+    "year": "2024"
+  },
+  {
+    "key": "beurer-kellner_learning_2022",
+    "type": "article",
+    "title": "Learning to {Configure} {Computer} {Networks} with {Neural} {Algorithmic} {Reasoning",
+    "year": "2022"
+  },
+  {
+    "key": "dai_incs_2024",
+    "type": "article",
+    "title": "INCS}: {Intent}-driven network-wide configuration synthesis based on deep reinforcement learning",
+    "year": "2024"
+  },
+  {
+    "key": "zhang_algorithm-informed_2024",
+    "type": "misc",
+    "title": "Algorithm-{Informed} {Graph} {Neural} {Networks} for {Leakage} {Detection} and {Localization} in {Water} {Distribution} {Networks",
+    "year": "2024"
+  },
+  {
+    "key": "sun_fast_2024",
+    "type": "article",
+    "title": "Fast and {Scalable} {ACL} {Policy} {Solving} {Under} {Complex} {Constraints} {With} {Graph} {Neural} {Networks",
+    "year": "2024"
+  },
+  {
+    "key": "feng_botrgcn_2022",
+    "type": "inproceedings",
+    "title": "BotRGCN}: {Twitter} bot detection with relational graph convolutional networks",
+    "year": "2022"
+  },
+  {
+    "key": "feng_heterogeneity-aware_2022",
+    "type": "article",
+    "title": "Heterogeneity-{Aware} {Twitter} {Bot} {Detection} with {Relational} {Graph} {Transformers",
+    "year": "2022"
+  },
+  {
+    "key": "xu_dgbot_2024",
+    "type": "inproceedings",
+    "title": "DGBot}: {A} {DeGlobalizing} {Graph} {Transformer} {Model} for {Bot} {Detection",
+    "year": "2024"
+  },
+  {
+    "key": "franco_botrga_2024",
+    "type": "incollection",
+    "title": "BotRGA}: {Neighborhood}-{Aware} {Twitter} {Bot} {Detection} with {Relational} {Graph} {Aggregation",
+    "year": "2024"
+  },
+  {
+    "key": "kazato_improving_2020",
+    "type": "inproceedings",
+    "title": "Improving {Maliciousness} {Estimation} of {Indicator} of {Compromise} {Using} {Graph} {Convolutional} {Networks",
+    "year": "2020"
+  },
+  {
+    "key": "gao_hincti_2022",
+    "type": "article",
+    "title": "HinCTI}: {A} {Cyber} {Threat} {Intelligence} {Modeling} and {Identification} {System} {Based} on {Heterogeneous} {Information} {Network",
+    "year": "2022"
+  },
+  {
+    "key": "sun_heterogeneous_2022",
+    "type": "article",
+    "title": "Heterogeneous information networks: the past, the present, and the future",
+    "year": "2022"
+  },
+  {
+    "key": "zhao_cyber_2020",
+    "type": "inproceedings",
+    "title": "Cyber threat intelligence modeling based on heterogeneous graph convolutional network",
+    "year": "2020"
+  },
+  {
+    "key": "tang_attack_2023",
+    "type": "article",
+    "title": "Attack {Behavior} {Extraction} {Based} on {Heterogeneous} {Cyberthreat} {Intelligence} and {Graph} {Convolutional} {Networks}.",
+    "year": "2023"
+  },
+  {
+    "key": "thein_few-shot_2023",
+    "type": "article",
+    "title": "Few-shot learning-based malicious {IoT} traffic detection with prototypical graph neural networks",
+    "year": "2023"
+  },
+  {
+    "key": "pan_iot_2020",
+    "type": "misc",
+    "title": "IoT} {Network} {Behavioral} {Fingerprint} {Inference} with {Limited} {Network} {Trace} for {Cyber} {Investigation}: {A} {Meta} {Learning} {Approach",
+    "year": "2020"
+  },
+  {
+    "key": "ge_metacluster_2024",
+    "type": "article",
+    "title": "MetaCluster}: {A} {Universal} {Interpretable} {Classification} {Framework} for {Cybersecurity",
+    "year": "2024"
+  },
+  {
+    "key": "mackey_cross-domain_2023",
+    "type": "inproceedings",
+    "title": "Cross-{Domain} {Adaptation} for {RF} {Fingerprinting} {Using} {Prototypical} {Networks",
+    "year": "2023"
+  },
+  {
+    "key": "hung_challenges_2020",
+    "type": "article",
+    "title": "Challenges and {Trends} {inDeveloping} {Nonvolatile} {Memory}-{Enabled} {Computing} {Chips} for {Intelligent} {Edge} {Devices",
+    "year": "2020"
+  },
+  {
+    "key": "tran_one-shot_2018",
+    "type": "inproceedings",
+    "title": "One-shot {Learning} {Approach} for {Unknown} {Malware} {Classification",
+    "year": "2018"
+  },
+  {
+    "key": "tran_mannware_2020",
+    "type": "article",
+    "title": "MANNWARE}: {A} {Malware} {Classification} {Approach} with a {Few} {Samples} {Using} a {Memory} {Augmented} {Neural} {Network",
+    "year": "2020"
+  },
+  {
+    "key": "snell_prototypical_2017",
+    "type": "misc",
+    "title": "Prototypical {Networks} for {Few}-shot {Learning",
+    "year": "2017"
+  },
+  {
+    "key": "gong_memorizing_2019",
+    "type": "misc",
+    "title": "Memorizing {Normality} to {Detect} {Anomaly}: {Memory}-augmented {Deep} {Autoencoder} for {Unsupervised} {Anomaly} {Detection",
+    "year": "2019"
+  },
+  {
+    "key": "min_network_2021",
+    "type": "article",
+    "title": "Network {Anomaly} {Detection} {Using} {Memory}-{Augmented} {Deep} {Autoencoder",
+    "year": "2021"
+  },
+  {
+    "key": "rachabathuni_malicious_2023",
+    "type": "inproceedings",
+    "title": "Malicious {Domain} {Detection} {Using} {Memory} {Augmented} {Deep} {Autoencoder",
+    "year": "2023"
+  },
+  {
+    "key": "sun_anomaly_2022",
+    "type": "inproceedings",
+    "title": "Anomaly {Detection} for {CPS} via {Memory}-{Augmented} {Reconstruction} and {Time} {Series} {Prediction",
+    "year": "2022"
+  },
+  {
+    "key": "xing_fl-maae_2023",
+    "type": "article",
+    "title": "FL}-{MAAE}: {An} {Intrusion} {Detection} {Method} for the {Internet} of {Vehicles} {Based} on {Federated} {Learning} and {Memory}-{Augmented} {Autoencoder",
+    "year": "2023"
+  },
+  {
+    "key": "lillicrap_continuous_2019",
+    "type": "misc",
+    "title": "Continuous control with deep reinforcement learning",
+    "year": "2019"
+  },
+  {
+    "key": "hu_distributed_2021",
+    "type": "article",
+    "title": "Distributed {Multi}-{Agent} {Meta} {Learning} for {Trajectory} {Design} in {Wireless} {Drone} {Networks",
+    "year": "2021"
+  },
+  {
+    "key": "sarathchandra_age_2025",
+    "type": "misc",
+    "title": "Age and {Power} {Minimization} via {Meta}-{Deep} {Reinforcement} {Learning} in {UAV} {Networks",
+    "year": "2025"
+  },
+  {
+    "key": "yi_meta-reinforcement_2025",
+    "type": "article",
+    "title": "Meta-{Reinforcement} {Learning} for {Timely} and {Energy}-efficient {Data} {Collection} in {Solar}-powered {UAV}-assisted {IoT} {Networks",
+    "year": "2025"
+  },
+  {
+    "key": "peng_fast_2025",
+    "type": "misc",
+    "title": "Fast {Transmission} {Control} {Adaptation} for {URLLC} via {Channel} {Knowledge} {Map} and {Meta}-{Learning",
+    "year": "2025"
+  },
+  {
+    "key": "li_learning_2023",
+    "type": "misc",
+    "title": "Learning from {Limited} {Heterogeneous} {Training} {Data}: {Meta}-{Learning} for {Unsupervised} {Zero}-{Day} {Web} {Attack} {Detection} across {Web} {Domains",
+    "year": "2023"
+  },
+  {
+    "key": "tang_zerowall_2020",
+    "type": "inproceedings",
+    "title": "ZeroWall}: {Detecting} {Zero}-{Day} {Web} {Attacks} through {Encoder}-{Decoder} {Recurrent} {Neural} {Networks",
+    "year": "2020"
+  },
+  {
+    "key": "li_few-shot_2023",
+    "type": "misc",
+    "title": "Few-shot {Multi}-domain {Knowledge} {Rearming} for {Context}-aware {Defence} against {Advanced} {Persistent} {Threats",
+    "year": "2023"
+  },
+  {
+    "key": "yang_application_2023",
+    "type": "article",
+    "title": "Application of meta-learning in cyberspace security: a survey",
+    "year": "2023"
+  },
+  {
+    "key": "liu_review_2023",
+    "type": "article",
+    "title": "A review of federated meta-learning and its application in cyberspace security",
+    "year": "2023"
+  },
+  {
+    "key": "zoppi_meta-learning_2021",
+    "type": "article",
+    "title": "Meta-{Learning} to {Improve} {Unsupervised} {Intrusion} {Detection} in {Cyber}-{Physical} {Systems",
+    "year": "2021"
+  },
+  {
+    "key": "furlong_modelling_2024",
+    "type": "article",
+    "title": "Modelling neural probabilistic computationusing vector symbolic architectures",
+    "year": "2024"
+  },
+  {
+    "key": "hersche_probabilistic_2024",
+    "type": "misc",
+    "title": "Probabilistic {Abduction} for {Visual} {Abstract} {Reasoning} via {Learning} {Rules} in {Vector}-symbolic {Architectures",
+    "year": "2024"
+  },
+  {
+    "key": "hersche_neuro-vector-symbolic_2023",
+    "type": "misc",
+    "title": "A {Neuro}-vector-symbolic {Architecture} for {Solving} {Raven}'s {Progressive} {Matrices",
+    "year": "2023"
+  },
+  {
+    "key": "shaw_developing_2025",
+    "type": "misc",
+    "title": "Developing a {Foundation} of {Vector} {Symbolic} {Architectures} {Using} {Category} {Theory",
+    "year": "2025"
+  },
+  {
+    "key": "obrien_thinking_2012",
+    "type": "article",
+    "title": "Thinking, fast and slow by {Daniel} {Kahneman}.",
+    "year": "2012"
+  },
+  {
+    "key": "kahneman_fast_2011",
+    "type": "article",
+    "title": "Fast and slow thinking",
+    "year": "2011"
+  },
+  {
+    "key": "kahneman_2_2012",
+    "type": "article",
+    "title": "Of 2 minds: {How} fast and slow thinking shape perception and choice [{Excerpt}]",
+    "year": "2012"
+  },
+  {
+    "key": "bengio_gflownet_2023",
+    "type": "article",
+    "title": "Gflownet foundations",
+    "year": "2023"
+  },
+  {
+    "key": "jain_gflownets_2023",
+    "type": "article",
+    "title": "Gflownets for ai-driven scientific discovery",
+    "year": "2023"
+  },
+  {
+    "key": "malkin_gflownets_2023",
+    "type": "misc",
+    "title": "GFlowNets} and variational inference",
+    "year": "2023"
+  },
+  {
+    "key": "lecun_path_2022",
+    "type": "article",
+    "title": "A path towards autonomous machine intelligence version 0.9. 2, 2022-06-27",
+    "year": "2022"
+  },
+  {
+    "key": "jiang_implementing_2024",
+    "type": "inproceedings",
+    "title": "Implementing {Self} {Models} {Through} {Joint}-{Embedding} {Predictive} {Architecture",
+    "year": "2024"
+  },
+  {
+    "key": "friston_pixels_2024",
+    "type": "misc",
+    "title": "From pixels to planning: scale-free active inference",
+    "year": "2024"
+  },
+  {
+    "key": "liu_single_2024",
+    "type": "misc",
+    "title": "A {Single} {Goal} is {All} {You} {Need}: {Skills} and {Exploration} {Emerge} from {Contrastive} {RL} without {Rewards}, {Demonstrations}, or {Subgoals",
+    "year": "2024"
+  },
+  {
+    "key": "carvalho_naturalistic_2025",
+    "type": "misc",
+    "title": "Naturalistic {Computational} {Cognitive} {Science}: {Towards} generalizable models and theories that capture the full range of natural behavior",
+    "year": "2025"
+  },
+  {
+    "key": "romero_fitnets_2015",
+    "type": "misc",
+    "title": "FitNets}: {Hints} for {Thin} {Deep} {Nets",
+    "year": "2015"
+  },
+  {
+    "key": "geiger_inducing_2022",
+    "type": "inproceedings",
+    "title": "Inducing causal structure for interpretable neural networks",
+    "year": "2022"
+  },
+  {
+    "key": "qu_curriculum_2018",
+    "type": "inproceedings",
+    "title": "Curriculum {Learning} for {Heterogeneous} {Star} {Network} {Embedding} via {Deep} {Reinforcement} {Learning",
+    "year": "2018"
+  },
+  {
+    "key": "uppuluri_curla_2025",
+    "type": "misc",
+    "title": "CuRLA}: {Curriculum} {Learning} {Based} {Deep} {Reinforcement} {Learning} for {Autonomous} {Driving",
+    "year": "2025"
+  },
+  {
+    "key": "nichol_reptile_2018",
+    "type": "article",
+    "title": "Reptile: a scalable metalearning algorithm",
+    "year": "2018"
+  },
+  {
+    "key": "qi_pointnet_2017",
+    "type": "inproceedings",
+    "title": "Pointnet: {Deep} learning on point sets for 3d classification and segmentation",
+    "year": "2017"
+  },
+  {
+    "key": "li_survey_2021",
+    "type": "article",
+    "title": "A survey of convolutional neural networks: analysis, applications, and prospects",
+    "year": "2021"
+  },
+  {
+    "key": "zaheer_deep_2017",
+    "type": "article",
+    "title": "Deep sets",
+    "year": "2017"
+  },
+  {
+    "key": "li_graph_2024",
+    "type": "article",
+    "title": "Graph pooling for graph-level representation learning: a survey",
+    "year": "2024"
+  },
+  {
+    "key": "zhang_graph_2019",
+    "type": "article",
+    "title": "Graph convolutional networks: a comprehensive review",
+    "year": "2019"
+  },
+  {
+    "key": "hamilton_inductive_2017",
+    "type": "article",
+    "title": "Inductive representation learning on large graphs",
+    "year": "2017"
+  },
+  {
+    "key": "jurs_recursive_2023",
+    "type": "misc",
+    "title": "Recursive {Algorithmic} {Reasoning",
+    "year": "2023"
+  },
+  {
+    "key": "bounsi_transformers_2024",
+    "type": "misc",
+    "title": "Transformers meet {Neural} {Algorithmic} {Reasoners",
+    "year": "2024"
+  },
+  {
+    "key": "brody_how_2022",
+    "type": "misc",
+    "title": "How {Attentive} are {Graph} {Attention} {Networks}?",
+    "year": "2022"
+  },
+  {
+    "key": "gangemi_modeling_2018",
+    "type": "incollection",
+    "title": "Modeling {Relational} {Data} with {Graph} {Convolutional} {Networks",
+    "year": "2018"
+  },
+  {
+    "key": "khan_memory_2018",
+    "type": "misc",
+    "title": "Memory {Augmented} {Control} {Networks",
+    "year": "2018"
+  },
+  {
+    "key": "mezghan_memory-augmented_2022",
+    "type": "inproceedings",
+    "title": "Memory-augmented reinforcement learning for image-goal navigation",
+    "year": "2022"
+  },
+  {
+    "key": "le_stable_2024",
+    "type": "misc",
+    "title": "Stable {Hadamard} {Memory}: {Revitalizing} {Memory}-{Augmented} {Agents} for {Reinforcement} {Learning",
+    "year": "2024"
+  },
+  {
+    "key": "zhang_remember_2024",
+    "type": "inproceedings",
+    "title": "Remember the past for better future: {Memory}-augmented offline rl",
+    "year": "2024"
+  },
+  {
+    "key": "mitchell_abstraction_2021",
+    "type": "article",
+    "title": "Abstraction and analogy-making in artificial intelligence",
+    "year": "2021"
+  },
+  {
+    "key": "russin_frege_2024",
+    "type": "misc",
+    "title": "From {Frege} to {chatGPT}: {Compositionality} in language, cognition, and deep neural networks",
+    "year": "2024"
+  },
+  {
+    "key": "giallanza_toward_2024",
+    "type": "article",
+    "title": "Toward the {Emergence} of {Intelligent} {Control}: {Episodic} {Generalization} and {Optimization",
+    "year": "2024"
+  },
+  {
+    "key": "stammer_neural_2024",
+    "type": "misc",
+    "title": "Neural {Concept} {Binder",
+    "year": "2024"
+  },
+  {
+    "key": "trauble_discrete_2023",
+    "type": "inproceedings",
+    "title": "Discrete {Key}-{Value} {Bottleneck",
+    "year": "2023"
+  },
+  {
+    "key": "hinton_distributed_1984",
+    "type": "article",
+    "title": "Distributed representations",
+    "year": "1984"
+  },
+  {
+    "key": "beltagy_longformer_2020",
+    "type": "misc",
+    "title": "Longformer: {The} {Long}-{Document} {Transformer",
+    "year": "2020"
+  },
+  {
+    "key": "wang_linformer_2020",
+    "type": "misc",
+    "title": "Linformer: {Self}-{Attention} with {Linear} {Complexity",
+    "year": "2020"
+  },
+  {
+    "key": "katharopoulos_transformers_2020",
+    "type": "inproceedings",
+    "title": "Transformers are rnns: {Fast} autoregressive transformers with linear attention",
+    "year": "2020"
+  },
+  {
+    "key": "fang_scene_2019",
+    "type": "inproceedings",
+    "title": "Scene {Memory} {Transformer} for {Embodied} {Agents} in {Long}-{Horizon} {Tasks",
+    "year": "2019"
+  },
+  {
+    "key": "pritzel_neural_2017",
+    "type": "misc",
+    "title": "Neural {Episodic} {Control",
+    "year": "2017"
+  },
+  {
+    "key": "das_tarmac_2020",
+    "type": "misc",
+    "title": "TarMAC}: {Targeted} {Multi}-{Agent} {Communication",
+    "year": "2020"
+  },
+  {
+    "key": "ghiasi_multi-task_2021",
+    "type": "inproceedings",
+    "title": "Multi-{Task} {Self}-{Training} for {Learning} {General} {Representations",
+    "year": "2021"
+  },
+  {
+    "key": "fifty_efficiently_2021",
+    "type": "inproceedings",
+    "title": "Efficiently {Identifying} {Task} {Groupings} for {Multi}-{Task} {Learning",
+    "year": "2021"
+  },
+  {
+    "key": "yu_unleashing_2024",
+    "type": "misc",
+    "title": "Unleashing the {Power} of {Multi}-{Task} {Learning}: {A} {Comprehensive} {Survey} {Spanning} {Traditional}, {Deep}, and {Pretrained} {Foundation} {Model} {Eras",
+    "year": "2024"
+  },
+  {
+    "key": "yan_neural_2020",
+    "type": "misc",
+    "title": "Neural {Execution} {Engines}: {Learning} to {Execute} {Subroutines",
+    "year": "2020"
+  },
+  {
+    "key": "reed_neural_2016",
+    "type": "misc",
+    "title": "Neural {Programmer}-{Interpreters",
+    "year": "2016"
+  },
+  {
+    "key": "steenkiste_relational_2018",
+    "type": "misc",
+    "title": "Relational {Neural} {Expectation} {Maximization}: {Unsupervised} {Discovery} of {Objects} and their {Interactions",
+    "year": "2018"
+  },
+  {
+    "key": "li_meta-sgd_2017",
+    "type": "misc",
+    "title": "Meta-{SGD}: {Learning} to {Learn} {Quickly} for {Few}-{Shot} {Learning",
+    "year": "2017"
+  },
+  {
+    "key": "rusu_meta-learning_2019",
+    "type": "misc",
+    "title": "Meta-{Learning} with {Latent} {Embedding} {Optimization",
+    "year": "2019"
+  },
+  {
+    "key": "vinyals_matching_2017",
+    "type": "misc",
+    "title": "Matching {Networks} for {One} {Shot} {Learning",
+    "year": "2017"
+  },
+  {
+    "key": "sung_learning_2018",
+    "type": "misc",
+    "title": "Learning to {Compare}: {Relation} {Network} for {Few}-{Shot} {Learning",
+    "year": "2018"
+  },
+  {
+    "key": "graves_hybrid_2016",
+    "type": "article",
+    "title": "Hybrid computing using a neural network with dynamic external memory",
+    "year": "2016"
+  },
+  {
+    "key": "grefenstette_learning_2015",
+    "type": "misc",
+    "title": "Learning to {Transduce} with {Unbounded} {Memory",
+    "year": "2015"
+  },
+  {
+    "key": "miranda-garcia_deep_2024",
+    "type": "article",
+    "title": "Deep learning applications on cybersecurity: {A} practical approach",
+    "year": "2024"
+  },
+  {
+    "key": "ajala_review_2024",
+    "type": "article",
+    "title": "Review of {AI} and machine learning applications to predict and {Thwart} cyber-attacks in real-time",
+    "year": "2024"
+  },
+  {
+    "key": "chukwunweike_role_2024",
+    "type": "article",
+    "title": "The role of deep learning in ensuring privacy integrity and security: {Applications} in {AI}-driven cybersecurity solutions",
+    "year": "2024"
+  },
+  {
+    "key": "menghani_efficient_2023",
+    "type": "article",
+    "title": "Efficient {Deep} {Learning}: {A} {Survey} on {Making} {Deep} {Learning} {Models} {Smaller}, {Faster}, and {Better",
+    "year": "2023"
+  },
+  {
+    "key": "jiang_self-paced_2015",
+    "type": "article",
+    "title": "Self-{Paced} {Curriculum} {Learning",
+    "year": "2015"
+  },
+  {
+    "key": "bengio_curriculum_2009",
+    "type": "book",
+    "title": "Curriculum learning",
+    "year": "2009"
+  },
+  {
+    "key": "graves_automated_2017",
+    "type": "inproceedings",
+    "title": "Automated {Curriculum} {Learning} for {Neural} {Networks",
+    "year": "2017"
+  },
+  {
+    "key": "sinha_curriculum_2020",
+    "type": "inproceedings",
+    "title": "Curriculum {By} {Smoothing",
+    "year": "2020"
+  },
+  {
+    "key": "hammer_artificial_2023",
+    "type": "book",
+    "title": "Artificial {General} {Intelligence}: 16th {International} {Conference}, {AGI} 2023, {Stockholm}, {Sweden}, {June} 16\u201319, 2023, {Proceedings",
+    "year": "2023"
+  },
+  {
+    "key": "cevallos_m_hero_2025",
+    "type": "article",
+    "title": "HERO: From High-dimensional network traffic to zERO-Day attack detection",
+    "year": "2025"
+  },
+  {
+    "key": "finzi_entropy_2026",
+    "type": "misc",
+    "title": "From {Entropy} to {Epiplexity}: {Rethinking} {Information} for {Computationally} {Bounded} {Intelligence",
+    "year": "2026"
+  }
+]

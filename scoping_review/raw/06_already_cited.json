@@ -1,0 +1,162 @@
+{
+  "2203.15544v3": {
+    "arxiv_id": "2203.15544v3",
+    "url": "http://arxiv.org/abs/2203.15544v3",
+    "title": "Graph Neural Networks are Dynamic Programmers",
+    "published": "2022-03-29T13:27:28Z",
+    "updated": "2022-10-10T19:22:18Z",
+    "summary": "Recent advances in neural algorithmic reasoning with graph neural networks (GNNs) are propped up by the notion of algorithmic alignment. Broadly, a neural network will be better at learning to execute a reasoning task (in terms of sample complexity) if its individual components align well with the target algorithm. Specifically, GNNs are claimed to align with dynamic programming (DP), a general problem-solving strategy which expresses many polynomial-time algorithms. However, has this alignment truly been demonstrated and theoretically quantified? Here we show, using methods from category theory and abstract algebra, that there exists an intricate connection between GNNs and DP, going well beyond the initial observations over individual algorithms such as Bellman-Ford. Exposing this connection, we easily verify several prior findings in the literature, produce better-grounded GNN architectures for edge-centric tasks, and demonstrate empirical results on the CLRS algorithmic reasoning benchmark. We hope our exposition will serve as a foundation for building stronger algorithmically aligned GNNs.",
+    "authors": [
+      "Andrew Dudzik",
+      "Petar Veli\u010dkovi\u0107"
+    ],
+    "comment": "To appear at NeurIPS 2022. 18 pages, 4 figures",
+    "journal_ref": null,
+    "primary_category": "cs.LG",
+    "_topics": [
+      "algorithmic alignment"
+    ],
+    "_venue": "NeurIPS",
+    "_venue_source": "arxiv_metadata",
+    "_bib_key": "dudzik_graph_2022"
+  },
+  "1905.13211v4": {
+    "arxiv_id": "1905.13211v4",
+    "url": "http://arxiv.org/abs/1905.13211v4",
+    "title": "What Can Neural Networks Reason About?",
+    "published": "2019-05-30T17:53:30Z",
+    "updated": "2020-02-15T06:56:25Z",
+    "summary": "Neural networks have succeeded in many reasoning tasks. Empirically, these tasks require specialized network structures, e.g., Graph Neural Networks (GNNs) perform well on many such tasks, but less structured networks fail. Theoretically, there is limited understanding of why and when a network structure generalizes better than others, although they have equal expressive power. In this paper, we develop a framework to characterize which reasoning tasks a network can learn well, by studying how well its computation structure aligns with the algorithmic structure of the relevant reasoning process. We formally define this algorithmic alignment and derive a sample complexity bound that decreases with better alignment. This framework offers an explanation for the empirical success of popular reasoning models, and suggests their limitations. As an example, we unify seemingly different reasoning tasks, such as intuitive physics, visual question answering, and shortest paths, via the lens of a powerful algorithmic paradigm, dynamic programming (DP). We show that GNNs align with DP and thus are expected to solve these tasks. On several reasoning tasks, our theory is supported by empirical results.",
+    "authors": [
+      "Keyulu Xu",
+      "Jingling Li",
+      "Mozhi Zhang",
+      "Simon S. Du",
+      "Ken-ichi Kawarabayashi",
+      "Stefanie Jegelka"
+    ],
+    "comment": null,
+    "journal_ref": null,
+    "primary_category": "cs.LG",
+    "_topics": [
+      "algorithmic alignment"
+    ],
+    "_venue": "ICLR",
+    "_venue_source": "dblp_lookup_verified",
+    "_dblp_year": "2020",
+    "_bib_key": "xu_what_2020"
+  },
+  "2012.14601v2": {
+    "arxiv_id": "2012.14601v2",
+    "url": "http://arxiv.org/abs/2012.14601v2",
+    "title": "Emergent Symbols through Binding in External Memory",
+    "published": "2020-12-29T04:28:32Z",
+    "updated": "2021-03-10T01:13:38Z",
+    "summary": "A key aspect of human intelligence is the ability to infer abstract rules directly from high-dimensional sensory data, and to do so given only a limited amount of training experience. Deep neural network algorithms have proven to be a powerful tool for learning directly from high-dimensional data, but currently lack this capacity for data-efficient induction of abstract rules, leading some to argue that symbol-processing mechanisms will be necessary to account for this capacity. In this work, we take a step toward bridging this gap by introducing the Emergent Symbol Binding Network (ESBN), a recurrent network augmented with an external memory that enables a form of variable-binding and indirection. This binding mechanism allows symbol-like representations to emerge through the learning process without the need to explicitly incorporate symbol-processing machinery, enabling the ESBN to learn rules in a manner that is abstracted away from the particular entities to which those rules apply. Across a series of tasks, we show that this architecture displays nearly perfect generalization of learned rules to novel entities given only a limited number of training examples, and outperforms a number of other competitive neural network architectures.",
+    "authors": [
+      "Taylor W. Webb",
+      "Ishan Sinha",
+      "Jonathan D. Cohen"
+    ],
+    "comment": null,
+    "journal_ref": null,
+    "primary_category": "cs.AI",
+    "_topics": [
+      "variable binding"
+    ],
+    "_venue": "ICLR",
+    "_venue_source": "dblp_lookup_verified",
+    "_dblp_year": "2021",
+    "_bib_key": "webb_emergent_2021"
+  },
+  "2010.12621v1": {
+    "arxiv_id": "2010.12621v1",
+    "url": "http://arxiv.org/abs/2010.12621v1",
+    "title": "Learning to Execute Programs with Instruction Pointer Attention Graph Neural Networks",
+    "published": "2020-10-23T19:12:30Z",
+    "updated": "2020-10-23T19:12:30Z",
+    "summary": "Graph neural networks (GNNs) have emerged as a powerful tool for learning software engineering tasks including code completion, bug finding, and program repair. They benefit from leveraging program structure like control flow graphs, but they are not well-suited to tasks like program execution that require far more sequential reasoning steps than number of GNN propagation steps. Recurrent neural networks (RNNs), on the other hand, are well-suited to long sequential chains of reasoning, but they do not naturally incorporate program structure and generally perform worse on the above tasks. Our aim is to achieve the best of both worlds, and we do so by introducing a novel GNN architecture, the Instruction Pointer Attention Graph Neural Networks (IPA-GNN), which achieves improved systematic generalization on the task of learning to execute programs using control flow graphs. The model arises by considering RNNs operating on program traces with branch decisions as latent variables. The IPA-GNN can be seen either as a continuous relaxation of the RNN model or as a GNN variant more tailored to execution. To test the models, we propose evaluating systematic generalization on learning to execute using control flow graphs, which tests sequential reasoning and use of program structure. More practically, we evaluate these models on the task of learning to execute partial programs, as might arise if using the model as a heuristic function in program synthesis. Results show that the IPA-GNN outperforms a variety of RNN and GNN baselines on both tasks.",
+    "authors": [
+      "David Bieber",
+      "Charles Sutton",
+      "Hugo Larochelle",
+      "Daniel Tarlow"
+    ],
+    "comment": "Accepted at NeurIPS 2020",
+    "journal_ref": null,
+    "primary_category": "cs.LG",
+    "_topics": [
+      "systematic/compositional generalization"
+    ],
+    "_venue": "NeurIPS",
+    "_venue_source": "arxiv_metadata",
+    "_bib_key": "bieber_learning_2020"
+  },
+  "2306.13411v2": {
+    "arxiv_id": "2306.13411v2",
+    "url": "http://arxiv.org/abs/2306.13411v2",
+    "title": "Neural Algorithmic Reasoning Without Intermediate Supervision",
+    "published": "2023-06-23T09:57:44Z",
+    "updated": "2023-11-01T14:28:11Z",
+    "summary": "Neural algorithmic reasoning is an emerging area of machine learning focusing on building models that can imitate the execution of classic algorithms, such as sorting, shortest paths, etc. One of the main challenges is to learn algorithms that are able to generalize to out-of-distribution data, in particular with significantly larger input sizes. Recent work on this problem has demonstrated the advantages of learning algorithms step-by-step, giving models access to all intermediate steps of the original algorithm. In this work, we instead focus on learning neural algorithmic reasoning only from the input-output pairs without appealing to the intermediate supervision. We propose simple but effective architectural improvements and also build a self-supervised objective that can regularise intermediate computations of the model without access to the algorithm trajectory. We demonstrate that our approach is competitive to its trajectory-supervised counterpart on tasks from the CLRS Algorithmic Reasoning Benchmark and achieves new state-of-the-art results for several problems, including sorting, where we obtain significant improvements. Thus, learning without intermediate supervision is a promising direction for further research on neural reasoners.",
+    "authors": [
+      "Gleb Rodionov",
+      "Liudmila Prokhorenkova"
+    ],
+    "comment": "37th Conference on Neural Information Processing Systems (NeurIPS 2023)",
+    "journal_ref": null,
+    "primary_category": "cs.LG",
+    "_topics": [
+      "neural algorithmic reasoning (broad)"
+    ],
+    "_venue": "NeurIPS",
+    "_venue_source": "arxiv_metadata",
+    "_bib_key": "rodionov_neural_2023"
+  },
+  "2402.11628v3": {
+    "arxiv_id": "2402.11628v3",
+    "url": "http://arxiv.org/abs/2402.11628v3",
+    "title": "Discrete Neural Algorithmic Reasoning",
+    "published": "2024-02-18T16:03:04Z",
+    "updated": "2025-08-13T12:40:31Z",
+    "summary": "Neural algorithmic reasoning aims to capture computations with neural networks by training models to imitate the execution of classical algorithms. While common architectures are expressive enough to contain the correct model in the weight space, current neural reasoners struggle to generalize well on out-of-distribution data. On the other hand, classical computations are not affected by distributional shifts as they can be described as transitions between discrete computational states. In this work, we propose to force neural reasoners to maintain the execution trajectory as a combination of finite predefined states. To achieve this, we separate discrete and continuous data flows and describe the interaction between them. Trained with supervision on the algorithm's state transitions, such models are able to perfectly align with the original algorithm. To show this, we evaluate our approach on multiple algorithmic problems and achieve perfect test scores both in single-task and multitask setups. Moreover, the proposed architectural choice allows us to prove the correctness of the learned algorithms for any test data.",
+    "authors": [
+      "Gleb Rodionov",
+      "Liudmila Prokhorenkova"
+    ],
+    "comment": "Forty-Second International Conference on Machine Learning (ICML 2025)",
+    "journal_ref": null,
+    "primary_category": "cs.LG",
+    "_topics": [
+      "neural algorithmic reasoning (broad)"
+    ],
+    "_venue": "ICML",
+    "_venue_source": "arxiv_metadata",
+    "_bib_key": "rodionov_discrete_2024"
+  },
+  "2211.00692v2": {
+    "arxiv_id": "2211.00692v2",
+    "url": "http://arxiv.org/abs/2211.00692v2",
+    "title": "Towards Better Out-of-Distribution Generalization of Neural Algorithmic Reasoning Tasks",
+    "published": "2022-11-01T18:33:20Z",
+    "updated": "2023-03-18T08:23:33Z",
+    "summary": "In this paper, we study the OOD generalization of neural algorithmic reasoning tasks, where the goal is to learn an algorithm (e.g., sorting, breadth-first search, and depth-first search) from input-output pairs using deep neural networks. First, we argue that OOD generalization in this setting is significantly different than common OOD settings. For example, some phenomena in OOD generalization of image classifications such as \\emph{accuracy on the line} are not observed here, and techniques such as data augmentation methods do not help as assumptions underlying many augmentation techniques are often violated. Second, we analyze the main challenges (e.g., input distribution shift, non-representative data generation, and uninformative validation metrics) of the current leading benchmark, i.e., CLRS \\citep{deepmind2021clrs}, which contains 30 algorithmic reasoning tasks. We propose several solutions, including a simple-yet-effective fix to the input distribution shift and improved data generation. Finally, we propose an attention-based 2WL-graph neural network (GNN) processor which complements message-passing GNNs so their combination outperforms the state-of-the-art model by a 3% margin averaged over all algorithms. Our code is available at: \\url{https://github.com/smahdavi4/clrs}.",
+    "authors": [
+      "Sadegh Mahdavi",
+      "Kevin Swersky",
+      "Thomas Kipf",
+      "Milad Hashemi",
+      "Christos Thrampoulidis",
+      "Renjie Liao"
+    ],
+    "comment": "Transactions on Machine Learning Research (TMLR), 2023",
+    "journal_ref": null,
+    "primary_category": "cs.LG",
+    "_topics": [
+      "neural algorithmic reasoning (broad)"
+    ],
+    "_venue": "TMLR",
+    "_venue_source": "arxiv_metadata",
+    "_bib_key": "mahdavi_towards_2023"
+  }
+}

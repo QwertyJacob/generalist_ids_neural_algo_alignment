@@ -1,0 +1,224 @@
+{
+  "ARXIV:2307.00337": {
+    "arxiv_id": "2307.00337v2",
+    "url": "http://arxiv.org/abs/2307.00337v2",
+    "title": "Recursive Algorithmic Reasoning",
+    "published": "2023-07-01T13:33:03Z",
+    "updated": "2023-11-20T21:52:57Z",
+    "summary": "Learning models that execute algorithms can enable us to address a key problem in deep learning: generalizing to out-of-distribution data. However, neural networks are currently unable to execute recursive algorithms because they do not have arbitrarily large memory to store and recall state. To address this, we (1) propose a way to augment graph neural networks (GNNs) with a stack, and (2) develop an approach for capturing intermediate algorithm trajectories that improves algorithmic alignment with recursive algorithms over previous methods. The stack allows the network to learn to store and recall a portion of the state of the network at a particular time, analogous to the action of a call stack in a recursive algorithm. This augmentation permits the network to reason recursively. We empirically demonstrate that our proposals significantly improve generalization to larger input graphs over prior work on depth-first search (DFS).",
+    "authors": [
+      "Jonas J\u00fcr\u00df",
+      "Dulhan Jayalath",
+      "Petar Veli\u010dkovi\u0107"
+    ],
+    "comment": "14 pages, 5 figures. Accepted at LoG 2023 (Oral)",
+    "journal_ref": null,
+    "primary_category": "cs.LG",
+    "_topics": [
+      "algorithmic alignment"
+    ],
+    "_venue": null,
+    "_venue_source": "no_inscope_venue_found",
+    "_sources": [
+      "round1_arxiv",
+      "round2_s2_topic:algorithmic alignment"
+    ],
+    "_raw_venue": "LOG IN",
+    "s2_paper_id": "5dbdc48288136cd3b2f5718864a528800c8dab75",
+    "_s2_confirmed_venue_name": "LOG IN",
+    "_s2_paper_id_confirmed": "5dbdc48288136cd3b2f5718864a528800c8dab75",
+    "_bib_key": "jurs_recursive_2023"
+  },
+  "ARXIV:2309.06629": {
+    "arxiv_id": "2309.06629v5",
+    "url": "http://arxiv.org/abs/2309.06629v5",
+    "title": "The Relational Bottleneck as an Inductive Bias for Efficient Abstraction",
+    "published": "2023-09-12T22:44:14Z",
+    "updated": "2024-05-01T05:36:30Z",
+    "summary": "A central challenge for cognitive science is to explain how abstract concepts are acquired from limited experience. This has often been framed in terms of a dichotomy between connectionist and symbolic cognitive models. Here, we highlight a recently emerging line of work that suggests a novel reconciliation of these approaches, by exploiting an inductive bias that we term the relational bottleneck. In that approach, neural networks are constrained via their architecture to focus on relations between perceptual inputs, rather than the attributes of individual inputs. We review a family of models that employ this approach to induce abstractions in a data-efficient manner, emphasizing their potential as candidate models for the acquisition of abstract concepts in the human mind and brain.",
+    "authors": [
+      "Taylor W. Webb",
+      "Steven M. Frankland",
+      "Awni Altabaa",
+      "Simon Segert",
+      "Kamesh Krishnamurthy",
+      "Declan Campbell",
+      "Jacob Russin",
+      "Tyler Giallanza",
+      "Zack Dulberg",
+      "Randall O'Reilly",
+      "John Lafferty",
+      "Jonathan D. Cohen"
+    ],
+    "comment": null,
+    "journal_ref": null,
+    "primary_category": "cs.AI",
+    "_topics": [
+      "relational bottleneck"
+    ],
+    "_venue": null,
+    "_venue_source": "no_inscope_venue_found",
+    "_sources": [
+      "round1_arxiv"
+    ],
+    "_raw_venue": "Trends in Cognitive Sciences",
+    "_s2_confirmed_venue_name": "Trends in Cognitive Sciences",
+    "_s2_paper_id_confirmed": "1848a37a4e1ba628219c44b44d3f9cf8ba634dd7",
+    "s2_paper_id": "1848a37a4e1ba628219c44b44d3f9cf8ba634dd7",
+    "_bib_key": "webb_relational_2024"
+  },
+  "ARXIV:2402.18426": {
+    "arxiv_id": "2402.18426v1",
+    "url": "http://arxiv.org/abs/2402.18426v1",
+    "title": "A Relational Inductive Bias for Dimensional Abstraction in Neural Networks",
+    "published": "2024-02-28T15:51:05Z",
+    "updated": "2024-02-28T15:51:05Z",
+    "summary": "The human cognitive system exhibits remarkable flexibility and generalization capabilities, partly due to its ability to form low-dimensional, compositional representations of the environment. In contrast, standard neural network architectures often struggle with abstract reasoning tasks, overfitting, and requiring extensive data for training. This paper investigates the impact of the relational bottleneck -- a mechanism that focuses processing on relations among inputs -- on the learning of factorized representations conducive to compositional coding and the attendant flexibility of processing. We demonstrate that such a bottleneck not only improves generalization and learning efficiency, but also aligns network performance with human-like behavioral biases. Networks trained with the relational bottleneck developed orthogonal representations of feature dimensions latent in the dataset, reflecting the factorized structure thought to underlie human cognitive flexibility. Moreover, the relational network mimics human biases towards regularity without pre-specified symbolic primitives, suggesting that the bottleneck fosters the emergence of abstract representations that confer flexibility akin to symbols.",
+    "authors": [
+      "Declan Campbell",
+      "Jonathan D. Cohen"
+    ],
+    "comment": null,
+    "journal_ref": null,
+    "primary_category": "cs.AI",
+    "_topics": [
+      "relational bottleneck"
+    ],
+    "_venue": null,
+    "_venue_source": "no_inscope_venue_found",
+    "_sources": [
+      "round1_arxiv"
+    ],
+    "_raw_venue": "Annual Meeting of the Cognitive Science Society",
+    "_s2_confirmed_venue_name": "Annual Meeting of the Cognitive Science Society",
+    "_s2_paper_id_confirmed": "965a57e1113f21b15ef2f62ba94f4e3db890e68c",
+    "s2_paper_id": "965a57e1113f21b15ef2f62ba94f4e3db890e68c",
+    "_bib_key": "campbell_relational_2024"
+  },
+  "ARXIV:2105.02761": {
+    "arxiv_id": "2105.02761v1",
+    "url": "http://arxiv.org/abs/2105.02761v1",
+    "title": "Neural Algorithmic Reasoning",
+    "published": "2021-05-06T15:33:57Z",
+    "updated": "2021-05-06T15:33:57Z",
+    "summary": "Algorithms have been fundamental to recent global technological advances and, in particular, they have been the cornerstone of technical advances in one field rapidly being applied to another. We argue that algorithms possess fundamentally different qualities to deep learning methods, and this strongly suggests that, were deep learning methods better able to mimic algorithms, generalisation of the sort seen with algorithms would become possible with deep learning -- something far out of the reach of current machine learning methods. Furthermore, by representing elements in a continuous space of learnt algorithms, neural networks are able to adapt known algorithms more closely to real-world problems, potentially finding more efficient and pragmatic solutions than those proposed by human computer scientists. Here we present neural algorithmic reasoning -- the art of building neural networks that are able to execute algorithmic computation -- and provide our opinion on its transformative potential for running classical algorithms on inputs previously considered inaccessible to them.",
+    "authors": [
+      "Petar Veli\u010dkovi\u0107",
+      "Charles Blundell"
+    ],
+    "comment": "Accepted as an Opinion paper in Patterns. 7 pages, 1 figure",
+    "journal_ref": null,
+    "primary_category": "cs.LG",
+    "_topics": [
+      "neural algorithmic reasoning (broad)"
+    ],
+    "_venue": null,
+    "_venue_source": "no_inscope_venue_found_on_reverify",
+    "_dblp_year": "2023",
+    "_sources": [
+      "round1_arxiv",
+      "round2_s2_topic:neural algorithmic reasoning (broad)"
+    ],
+    "_raw_venue": "Patterns",
+    "s2_paper_id": "438a91dae6c0c7be7457055258699c0ccc40f43b",
+    "_s2_confirmed_venue_name": "Patterns",
+    "_s2_paper_id_confirmed": "438a91dae6c0c7be7457055258699c0ccc40f43b",
+    "_bib_key": "velickovic_neural_2021"
+  },
+  "ARXIV:2406.09308": {
+    "arxiv_id": "2406.09308v1",
+    "url": "http://arxiv.org/abs/2406.09308v1",
+    "title": "Transformers meet Neural Algorithmic Reasoners",
+    "published": "2024-06-13T16:42:06Z",
+    "updated": "2024-06-13T16:42:06Z",
+    "summary": "Transformers have revolutionized machine learning with their simple yet effective architecture. Pre-training Transformers on massive text datasets from the Internet has led to unmatched generalization for natural language understanding (NLU) tasks. However, such language models remain fragile when tasked with algorithmic forms of reasoning, where computations must be precise and robust. To address this limitation, we propose a novel approach that combines the Transformer's language understanding with the robustness of graph neural network (GNN)-based neural algorithmic reasoners (NARs). Such NARs proved effective as generic solvers for algorithmic tasks, when specified in graph form. To make their embeddings accessible to a Transformer, we propose a hybrid architecture with a two-phase training procedure, allowing the tokens in the language model to cross-attend to the node embeddings from the NAR. We evaluate our resulting TransNAR model on CLRS-Text, the text-based version of the CLRS-30 benchmark, and demonstrate significant gains over Transformer-only models for algorithmic reasoning, both in and out of distribution.",
+    "authors": [
+      "Wilfried Bounsi",
+      "Borja Ibarz",
+      "Andrew Dudzik",
+      "Jessica B. Hamrick",
+      "Larisa Markeeva",
+      "Alex Vitvitskyi",
+      "Razvan Pascanu",
+      "Petar Veli\u010dkovi\u0107"
+    ],
+    "comment": "To appear at CVPR 2024 Multimodal Algorithmic Reasoning (MAR) Workshop. 10 pages, 5 figures",
+    "journal_ref": null,
+    "primary_category": "cs.CL",
+    "_topics": [
+      "neural algorithmic reasoning (broad)"
+    ],
+    "_venue": null,
+    "_venue_source": "no_inscope_venue_found",
+    "_sources": [
+      "round1_arxiv",
+      "round2_s2_topic:neural algorithmic reasoning (broad)"
+    ],
+    "_raw_venue": "arXiv.org",
+    "s2_paper_id": "3fc132fff0fcda6d9f33d22e43499ca8478235f6",
+    "_s2_confirmed_venue_name": "arXiv.org",
+    "_s2_paper_id_confirmed": "3fc132fff0fcda6d9f33d22e43499ca8478235f6",
+    "_bib_key": "bounsi_transformers_2024"
+  },
+  "S2:9cd4bb8cee0ad8a3bcc14cfbc079a8601d75c451": {
+    "s2_paper_id": "9cd4bb8cee0ad8a3bcc14cfbc079a8601d75c451",
+    "arxiv_id": null,
+    "title": "NERO: NEural algorithmic reasoning for zeRO-day attack detection in the IoT: A hybrid approach",
+    "published": "2024-01-01T00:00:00Z",
+    "summary": "Anomaly detection approaches for network intrusion detection learn to identify deviations from normal behavior on a data-driven basis. However, current approaches strive to infer the degree of abnormality of out-of-distribution samples when these appertain to different zero-day attacks. Inspired by the successes of the neural algorithmic reasoning paradigm to leverage the generalization of rule-based behavior, this paper presents a deep learning strategy for solving zero-day network attack detection and categorization. Moreover, focusing on the particular scenario of the Internet of Things (IoT), the privacy preservation requirement may imply a low training data regime for any learning algorithm. To this respect, the presented framework uses metric-based meta-learning to achieve few-shot learning capabilities. The presented pipeline is called NERO , as it imports the encode-process-decode architecture from the NE ural algorithmic reasoning blueprint to converge ze RO -day attack detection policies within constrained training data.",
+    "s2_venue": "Computers & security",
+    "s2_publication_venue": {
+      "id": "d56ebe2f-b08f-4b5c-ae3a-63144701ed04",
+      "name": "Computers & security",
+      "type": "journal",
+      "alternate_names": [
+        "Comput  Secur",
+        "Computers & Security",
+        "Comput  secur"
+      ],
+      "issn": "0167-4048",
+      "url": "http://www.sciencedirect.com/science/journal/01674048"
+    },
+    "_topics": [
+      "neural algorithmic reasoning (broad)"
+    ],
+    "_sources": [
+      "round2_s2_topic:neural algorithmic reasoning (broad)"
+    ],
+    "_venue": null,
+    "_venue_source": null,
+    "_raw_venue": "Computers & security",
+    "_s2_confirmed_venue_name": "Computers & security",
+    "_s2_paper_id_confirmed": "9cd4bb8cee0ad8a3bcc14cfbc079a8601d75c451",
+    "_bib_key": "cevallos_m_nero_2024"
+  },
+  "ARXIV:1806.01261": {
+    "s2_paper_id": "3a58efcc4558727cc5c131c44923635da4524f33",
+    "arxiv_id": "1806.01261",
+    "title": "Relational inductive biases, deep learning, and graph networks",
+    "published": "2018-01-01T00:00:00Z",
+    "summary": "Artificial intelligence (AI) has undergone a renaissance recently, making major progress in key domains such as vision, language, control, and decision-making. This has been due, in part, to cheap data and cheap compute resources, which have fit the natural strengths of deep learning. However, many defining characteristics of human intelligence, which developed under much different pressures, remain out of reach for current approaches. In particular, generalizing beyond one's experiences--a hallmark of human intelligence from infancy--remains a formidable challenge for modern AI. \nThe following is part position paper, part review, and part unification. We argue that combinatorial generalization must be a top priority for AI to achieve human-like abilities, and that structured representations and computations are key to realizing this objective. Just as biology uses nature and nurture cooperatively, we reject the false choice between \"hand-engineering\" and \"end-to-end\" learning, and instead advocate for an approach which benefits from their complementary strengths. We explore how using relational inductive biases within deep learning architectures can facilitate learning about entities, relations, and rules for composing them. We present a new building block for the AI toolkit with a strong relational inductive bias--the graph network--which generalizes and extends various approaches for neural networks that operate on graphs, and provides a straightforward interface for manipulating structured knowledge and producing structured behaviors. We discuss how graph networks can support relational reasoning and combinatorial generalization, laying the foundation for more sophisticated, interpretable, and flexible patterns of reasoning. As a companion to this paper, we have released an open-source software library for building graph networks, with demonstrations of how to use them in practice.",
+    "s2_venue": "arXiv.org",
+    "s2_publication_venue": {
+      "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+      "name": "arXiv.org",
+      "alternate_names": [
+        "ArXiv"
+      ],
+      "issn": "2331-8422",
+      "url": "https://arxiv.org"
+    },
+    "_topics": [
+      "relational bottleneck"
+    ],
+    "_sources": [
+      "round2_s2_topic:relational bottleneck"
+    ],
+    "_venue": null,
+    "_venue_source": null,
+    "_raw_venue": "arXiv.org",
+    "_s2_confirmed_venue_name": "arXiv.org",
+    "_s2_paper_id_confirmed": "3a58efcc4558727cc5c131c44923635da4524f33",
+    "_bib_key": "battaglia_relational_2018"
+  }
+}

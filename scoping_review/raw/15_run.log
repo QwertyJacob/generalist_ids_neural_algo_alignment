@@ -1,0 +1,105 @@
+69 citations recorded as arXiv-only in the .bib files
+  65 have a parseable arXiv id; 4 do not: ['nichol_reptile_2018', 'gavranovic_categorical_2024', 'salvatori_brain-inspired_2023', 'gao_retrieval-augmented_2023']
+
+Batch-querying S2 for 65 arXiv ids...
+  [429 rate-limited] backing off 5.0s (attempt 1/8)
+    [dblp connection error: ReadTimeout] retrying in 4.0s
+    [dblp connection error: ConnectionError] retrying in 7.2s
+    [dblp connection error: ConnectionError] retrying in 13.0s
+    [dblp connection error: ConnectionError] retrying in 23.3s
+    [dblp connection error: ConnectionError] retrying in 42.0s
+  [confirmed_preprint_only] 'Developing a Foundation of Vector Symbolic Architectures Using Category Theory' -> confirmed_preprint_only
+  [confirmed_preprint_only] 'Basic Reasoning with Tensor Product Representations' -> confirmed_preprint_only
+  [s2] 'Prototypical Networks for Few-shot Learning' -> Neural Information Processing Systems
+  [confirmed_preprint_only] 'Automated Cyber Defence: A Review' -> confirmed_preprint_only
+  [s2] 'Neural Programmer-Interpreters' -> International Conference on Learning Representations
+  [s2] 'Meta-Learning: A Survey' -> Automated Machine Learning
+  [confirmed_preprint_only] 'Longformer: The Long-Document Transformer' -> confirmed_preprint_only
+  [confirmed_preprint_only] 'Towards Out-Of-Distribution Generalization: A Survey' -> confirmed_preprint_only
+  [s2] 'TarMAC: Targeted Multi-Agent Communication' -> International Conference on Machine Learning
+  [confirmed_preprint_only] 'Approximation of relation functions and attention mechanisms' -> confirmed_preprint_only
+  [s2] 'Late Breaking Results: Scalable and Efficient Hyperdimensional Computing for Network Intrusion Detection' -> Design Automation Conference
+  [confirmed_preprint_only] 'From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence' -> confirmed_preprint_only
+    [dblp 503] retrying in 4.0s
+    [dblp 503] retrying in 7.2s
+  [confirmed_preprint_only] 'Understanding Deep Learning Generalization by Maximum Entropy' -> confirmed_preprint_only
+  [s2] 'Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation' -> Conference on Empirical Methods in Natural Language Processing
+  [confirmed_preprint_only] 'From Frege to chatGPT: Compositionality in language, cognition, and deep neural networks' -> confirmed_preprint_only
+  [s2] 'Memformer: A Memory-Augmented Transformer for Sequence Modeling' -> AACL/IJCNLP
+  [confirmed_preprint_only] 'Reptile: a scalable metalearning algorithm' -> confirmed_preprint_only
+  [s2] 'A rotation-equivariant convolutional neural network model of primary visual cortex' -> International Conference on Learning Representations
+  [s2] 'CuRLA: Curriculum Learning Based Deep Reinforcement Learning for Autonomous Driving' -> International Conference on Agents and Artificial Intelligence
+    [dblp 429] retrying in 4.0s
+    [dblp connection error: ReadTimeout] retrying in 7.2s
+    [dblp connection error: ConnectTimeout] retrying in 13.0s
+    [dblp connection error: ReadTimeout] retrying in 23.3s
+    [dblp connection error: ReadTimeout] retrying in 42.0s
+  [confirmed_preprint_only] 'Negative Sampling for Contrastive Representation Learning: A Review' -> confirmed_preprint_only
+  [s2] 'Relational inductive bias for physical construction in humans and machines' -> Annual Meeting of the Cognitive Science Society
+  [s2] 'Recurrent Neural Networks Learn to Store and Generate Sequences using Non-Linear Representations' -> BlackboxNLP Workshop on Analyzing and Interpreting Neural Networks for NLP
+  [confirmed_preprint_only] 'Naturalistic Computational Cognitive Science: Towards generalizable models and theories that capture the full range of natural behavior' -> confirmed_preprint_only
+  [confirmed_preprint_only] 'Neural Attention Memory' -> confirmed_preprint_only
+    [dblp connection error: ConnectTimeout] retrying in 4.0s
+  [confirmed_preprint_only] 'Relational Graph Attention Networks' -> confirmed_preprint_only
+  [s2] 'Neural Episodic Control' -> International Conference on Machine Learning
+  [confirmed_preprint_only] 'Unleashing the Power of Multi-Task Learning: A Comprehensive Survey Spanning Traditional, Deep, and Pretrained Foundation Model Eras' -> confirmed_preprint_only
+  [dblp] 'Algorithm-Informed Graph Neural Networks for Leakage Detection and Localization in Water Distribution Networks' -> Reliab. Eng. Syst. Saf.
+  [s2] 'Memory Augmented Control Networks' -> International Conference on Learning Representations
+  [s2] 'Learning from Limited Heterogeneous Training Data: Meta-Learning for Unsupervised Zero-Day Web Attack Detection across Web Domains' -> Conference on Computer and Communications Security
+  [s2] 'Stable Hadamard Memory: Revitalizing Memory-Augmented Agents for Reinforcement Learning' -> International Conference on Learning Representations
+  [s2] 'Relational Neural Expectation Maximization: Unsupervised Discovery of Objects and their Interactions' -> International Conference on Learning Representations
+  [s2] 'Sparse Attentive Backtracking: Temporal CreditAssignment Through Reminding' -> Neural Information Processing Systems
+  [s2] 'Learning Transformer Programs' -> Neural Information Processing Systems
+  [confirmed_preprint_only] 'ActPC-Geom: Towards Scalable Online Neural-Symbolic Learning via Accelerating Active Predictive Coding with Information Geometry \\& Diverse Cognitive Mechanisms' -> confirmed_preprint_only
+    [dblp connection error: ConnectTimeout] retrying in 4.0s
+    [dblp 503] retrying in 7.2s
+    [dblp 503] retrying in 13.0s
+  [confirmed_preprint_only] 'The Elements of Differentiable Programming' -> confirmed_preprint_only
+  [confirmed_preprint_only] 'Machine Theory of Mind for Autonomous Cyber-Defence' -> confirmed_preprint_only
+  [confirmed_preprint_only] 'Deep Reinforcement Learning for Autonomous Cyber Defence: A Survey' -> confirmed_preprint_only
+  [s2] 'GFlowNets and variational inference' -> International Conference on Learning Representations
+  [s2] 'Meta-Learning with Latent Embedding Optimization' -> International Conference on Learning Representations
+  [confirmed_preprint_only] 'Categorical deep learning: An algebraic theory of architectures' -> confirmed_preprint_only
+  [s2] 'Recursive Algorithmic Reasoning' -> LOG IN
+  [confirmed_preprint_only] 'Transformers meet Neural Algorithmic Reasoners' -> confirmed_preprint_only
+  [s2] "A Neuro-vector-symbolic Architecture for Solving Raven's Progressive Matrices" -> Nature Machine Intelligence
+  [confirmed_preprint_only] 'A Review of Neuroscience-Inspired Machine Learning' -> confirmed_preprint_only
+  [confirmed_preprint_only] 'Message passing all the way up' -> confirmed_preprint_only
+  [s2] 'xLSTM: Extended Long Short-Term Memory' -> Neural Information Processing Systems
+    [dblp 503] retrying in 4.0s
+    [dblp 503] retrying in 7.2s
+  [confirmed_preprint_only] 'Linformer: Self-Attention with Linear Complexity' -> confirmed_preprint_only
+  [s2] 'Few-shot Multi-domain Knowledge Rearming for Context-aware Defence against Advanced Persistent Threats' -> International Conference on Smart Communications and Networking
+  [confirmed_preprint_only] 'Neural Turing Machines' -> confirmed_preprint_only
+  [s2] 'Neural Arithmetic Logic Units' -> Neural Information Processing Systems
+  [confirmed_preprint_only] 'Adaptive Prototypical Networks' -> confirmed_preprint_only
+  [confirmed_preprint_only] 'Brain-inspired computational intelligence via predictive coding' -> confirmed_preprint_only
+  [confirmed_preprint_only] 'Retrieval-augmented generation for large language models: A survey' -> confirmed_preprint_only
+  [s2] 'Relational recurrent neural networks' -> Neural Information Processing Systems
+    [dblp 503] retrying in 4.0s
+    [dblp 503] retrying in 7.2s
+    [dblp 503] retrying in 13.0s
+  [confirmed_preprint_only] 'IoT Network Behavioral Fingerprint Inference with Limited Network Trace for Cyber Investigation: A Meta Learning Approach' -> confirmed_preprint_only
+  [s2] 'FitNets: Hints for Thin Deep Nets' -> International Conference on Learning Representations
+  [confirmed_preprint_only] 'Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications' -> confirmed_preprint_only
+  [s2] 'Learning Hierarchical Relational Representations through Relational Convolutions' -> Trans. Mach. Learn. Res.
+  [s2] 'Attention Heads of Large Language Models: A Survey' -> Patterns
+    [dblp 503] retrying in 4.0s
+    [dblp 503] retrying in 7.2s
+  [confirmed_preprint_only] 'Distributed Representations for Compositional Semantics' -> confirmed_preprint_only
+  [s2] 'Memorizing Normality to Detect Anomaly: Memory-augmented Deep Autoencoder for Unsupervised Anomaly Detection' -> IEEE International Conference on Computer Vision
+  [confirmed_preprint_only] 'Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges' -> confirmed_preprint_only
+  [confirmed_preprint_only] 'On Neural Architecture Inductive Biases for Relational Tasks' -> confirmed_preprint_only
+  [s2] 'Matching Networks for One Shot Learning' -> Neural Information Processing Systems
+  [confirmed_preprint_only] 'Meta-SGD: Learning to Learn Quickly for Few-Shot Learning' -> confirmed_preprint_only
+  [s2] 'Generalization of Reinforcement Learners with Working and Episodic Memory' -> Neural Information Processing Systems
+  [confirmed_preprint_only] 'Pooling Methods in Deep Neural Networks, a Review' -> confirmed_preprint_only
+  [s2] 'Augmented Language Models: a Survey' -> Trans. Mach. Learn. Res.
+
+=== SUMMARY ===
+Total arXiv-only citations checked: 73
+Found an actual publication venue: 34
+Confirmed preprint-only (no venue found anywhere): 31
+Unresolved (lookup failed / no id to check): 4
+
+Saved raw/15_arxiv_preprint_venue_findings.json

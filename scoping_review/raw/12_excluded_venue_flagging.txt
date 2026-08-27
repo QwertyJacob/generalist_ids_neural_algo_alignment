@@ -1,0 +1,31 @@
+EXCLUDED-BUT-CITED PAPERS -- VENUES TO REVIEW FOR THIRD-ITERATION WHITELIST
+==============================================================================
+Generated from round-2 search. 7 papers are already cited
+in the manuscript but did NOT confirm a venue on the current allow-list
+(NeurIPS/ICML/ICLR/JMLR/TMLR/IEEE S&P/USENIX Security/ACM CCS/NDSS/CCN/COSYNE).
+
+PART 1 -- real, non-preprint venues, ranked by how many already-cited
+papers appear there (the actual candidates for whitelisting)
+------------------------------------------------------------------------------
+
+[1] LoG (Learning on Graphs Conference) [S2 field misread as 'LOG IN'; confirmed via DBLP]
+    - Recursive Algorithmic Reasoning (2023) [bib: jurs_recursive_2023]
+
+[1] Trends in Cognitive Sciences
+    - The Relational Bottleneck as an Inductive Bias for Efficient Abstraction (2023) [bib: webb_relational_2024]
+
+[1] Annual Meeting of the Cognitive Science Society
+    - A Relational Inductive Bias for Dimensional Abstraction in Neural Networks (2024) [bib: campbell_relational_2024]
+
+[1] Patterns
+    - Neural Algorithmic Reasoning (2021) [bib: velickovic_neural_2021]
+
+[1] Computers & security
+    - NERO: NEural algorithmic reasoning for zeRO-day attack detection in the IoT: A hybrid approach (2024) [bib: cevallos_m_nero_2024]
+
+------------------------------------------------------------------------------
+PART 2 -- 2 already-cited excluded papers with NO
+confirmed formal venue at all (arXiv preprint per both S2 and DBLP/CoRR --
+i.e. genuinely unpublished, not a venue-whitelist question):
+    - Transformers meet Neural Algorithmic Reasoners (2024) [bib: bounsi_transformers_2024]
+    - Relational inductive biases, deep learning, and graph networks (2018) [bib: battaglia_relational_2018]

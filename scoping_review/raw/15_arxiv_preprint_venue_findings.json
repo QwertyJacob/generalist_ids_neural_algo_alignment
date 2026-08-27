@@ -1,0 +1,558 @@
+{
+  "shaw_developing_2025": {
+    "title": "Developing a Foundation of Vector Symbolic Architectures Using Category Theory",
+    "arxiv_id": "2501.05368",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "smolensky_basic_2016": {
+    "title": "Basic Reasoning with Tensor Product Representations",
+    "arxiv_id": "1601.02745",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "snell_prototypical_2017": {
+    "title": "Prototypical Networks for Few-shot Learning",
+    "arxiv_id": "1703.05175",
+    "found_venue": "Neural Information Processing Systems",
+    "found_year": 2017,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "vyas_automated_2023": {
+    "title": "Automated Cyber Defence: A Review",
+    "arxiv_id": "2303.04926",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "reed_neural_2016": {
+    "title": "Neural Programmer-Interpreters",
+    "arxiv_id": "1511.06279",
+    "found_venue": "International Conference on Learning Representations",
+    "found_year": 2015,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "vanschoren_meta-learning_2018": {
+    "title": "Meta-Learning: A Survey",
+    "arxiv_id": "1810.03548",
+    "found_venue": "Automated Machine Learning",
+    "found_year": 2018,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "beltagy_longformer_2020": {
+    "title": "Longformer: The Long-Document Transformer",
+    "arxiv_id": "2004.05150",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "liu_towards_2023": {
+    "title": "Towards Out-Of-Distribution Generalization: A Survey",
+    "arxiv_id": "2108.13624",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "das_tarmac_2020": {
+    "title": "TarMAC: Targeted Multi-Agent Communication",
+    "arxiv_id": "1810.11187",
+    "found_venue": "International Conference on Machine Learning",
+    "found_year": 2018,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "altabaa_approximation_2024": {
+    "title": "Approximation of relation functions and attention mechanisms",
+    "arxiv_id": "2402.08856",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "wang_late_2023": {
+    "title": "Late Breaking Results: Scalable and Efficient Hyperdimensional Computing for Network Intrusion Detection",
+    "arxiv_id": "2304.06728",
+    "found_venue": "Design Automation Conference",
+    "found_year": 2023,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "finzi_entropy_2026": {
+    "title": "From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence",
+    "arxiv_id": "2601.03220",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "zheng_understanding_2017": {
+    "title": "Understanding Deep Learning Generalization by Maximum Entropy",
+    "arxiv_id": "1711.07758",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "cho_learning_2014": {
+    "title": "Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation",
+    "arxiv_id": "1406.1078",
+    "found_venue": "Conference on Empirical Methods in Natural Language Processing",
+    "found_year": 2014,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "russin_frege_2024": {
+    "title": "From Frege to chatGPT: Compositionality in language, cognition, and deep neural networks",
+    "arxiv_id": "2405.15164",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "wu_memformer_2022": {
+    "title": "Memformer: A Memory-Augmented Transformer for Sequence Modeling",
+    "arxiv_id": "2010.06891",
+    "found_venue": "AACL/IJCNLP",
+    "found_year": 2020,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "nichol_reptile_2018": {
+    "title": "Reptile: a scalable metalearning algorithm",
+    "arxiv_id": null,
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null,
+    "_note": "no arXiv id parseable from .bib doi/url field, but DBLP title search (no id needed) confirmed no non-CoRR venue exists"
+  },
+  "ecker_rotation-equivariant_2018": {
+    "title": "A rotation-equivariant convolutional neural network model of primary visual cortex",
+    "arxiv_id": "1809.10504",
+    "found_venue": "International Conference on Learning Representations",
+    "found_year": 2018,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "uppuluri_curla_2025": {
+    "title": "CuRLA: Curriculum Learning Based Deep Reinforcement Learning for Autonomous Driving",
+    "arxiv_id": "2501.04982",
+    "found_venue": "International Conference on Agents and Artificial Intelligence",
+    "found_year": 2025,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "xu_negative_2022": {
+    "title": "Negative Sampling for Contrastive Representation Learning: A Review",
+    "arxiv_id": "2206.00212",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "hamrick_relational_2018": {
+    "title": "Relational inductive bias for physical construction in humans and machines",
+    "arxiv_id": "1806.01203",
+    "found_venue": "Annual Meeting of the Cognitive Science Society",
+    "found_year": 2018,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "csordas_recurrent_2024": {
+    "title": "Recurrent Neural Networks Learn to Store and Generate Sequences using Non-Linear Representations",
+    "arxiv_id": "2408.10920",
+    "found_venue": "BlackboxNLP Workshop on Analyzing and Interpreting Neural Networks for NLP",
+    "found_year": 2024,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "carvalho_naturalistic_2025": {
+    "title": "Naturalistic Computational Cognitive Science: Towards generalizable models and theories that capture the full range of natural behavior",
+    "arxiv_id": "2502.20349",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "nam_neural_2023": {
+    "title": "Neural Attention Memory",
+    "arxiv_id": "2302.09422",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "busbridge_relational_2019": {
+    "title": "Relational Graph Attention Networks",
+    "arxiv_id": "1904.05811",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "pritzel_neural_2017": {
+    "title": "Neural Episodic Control",
+    "arxiv_id": "1703.01988",
+    "found_venue": "International Conference on Machine Learning",
+    "found_year": 2017,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "yu_unleashing_2024": {
+    "title": "Unleashing the Power of Multi-Task Learning: A Comprehensive Survey Spanning Traditional, Deep, and Pretrained Foundation Model Eras",
+    "arxiv_id": "2404.18961",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "zhang_algorithm-informed_2024": {
+    "title": "Algorithm-Informed Graph Neural Networks for Leakage Detection and Localization in Water Distribution Networks",
+    "arxiv_id": "2408.02797",
+    "found_venue": "Reliab. Eng. Syst. Saf.",
+    "found_year": "2026",
+    "found_source": "dblp",
+    "dblp_key": "journals/ress/ZhangF26"
+  },
+  "khan_memory_2018": {
+    "title": "Memory Augmented Control Networks",
+    "arxiv_id": "1709.05706",
+    "found_venue": "International Conference on Learning Representations",
+    "found_year": 2017,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "li_learning_2023": {
+    "title": "Learning from Limited Heterogeneous Training Data: Meta-Learning for Unsupervised Zero-Day Web Attack Detection across Web Domains",
+    "arxiv_id": "2309.03660",
+    "found_venue": "Conference on Computer and Communications Security",
+    "found_year": 2023,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "le_stable_2024": {
+    "title": "Stable Hadamard Memory: Revitalizing Memory-Augmented Agents for Reinforcement Learning",
+    "arxiv_id": "2410.10132",
+    "found_venue": "International Conference on Learning Representations",
+    "found_year": 2024,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "steenkiste_relational_2018": {
+    "title": "Relational Neural Expectation Maximization: Unsupervised Discovery of Objects and their Interactions",
+    "arxiv_id": "1802.10353",
+    "found_venue": "International Conference on Learning Representations",
+    "found_year": 2018,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "ke_sparse_2018": {
+    "title": "Sparse Attentive Backtracking: Temporal CreditAssignment Through Reminding",
+    "arxiv_id": "1809.03702",
+    "found_venue": "Neural Information Processing Systems",
+    "found_year": 2018,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "friedman_learning_2023": {
+    "title": "Learning Transformer Programs",
+    "arxiv_id": "2306.01128",
+    "found_venue": "Neural Information Processing Systems",
+    "found_year": 2023,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "goertzel_actpc-geom_2025": {
+    "title": "ActPC-Geom: Towards Scalable Online Neural-Symbolic Learning via Accelerating Active Predictive Coding with Information Geometry \\& Diverse Cognitive Mechanisms",
+    "arxiv_id": "2501.04832",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "blondel_elements_2024": {
+    "title": "The Elements of Differentiable Programming",
+    "arxiv_id": "2403.14606",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "swaby_machine_2024": {
+    "title": "Machine Theory of Mind for Autonomous Cyber-Defence",
+    "arxiv_id": "2412.04367",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "palmer_deep_2024": {
+    "title": "Deep Reinforcement Learning for Autonomous Cyber Defence: A Survey",
+    "arxiv_id": "2310.07745",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "malkin_gflownets_2023": {
+    "title": "GFlowNets and variational inference",
+    "arxiv_id": "2210.00580",
+    "found_venue": "International Conference on Learning Representations",
+    "found_year": 2022,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "rusu_meta-learning_2019": {
+    "title": "Meta-Learning with Latent Embedding Optimization",
+    "arxiv_id": "1807.05960",
+    "found_venue": "International Conference on Learning Representations",
+    "found_year": 2018,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "gavranovic_categorical_2024": {
+    "title": "Categorical deep learning: An algebraic theory of architectures",
+    "arxiv_id": null,
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null,
+    "_note": "no arXiv id parseable from .bib doi/url field, but DBLP title search (no id needed) confirmed no non-CoRR venue exists"
+  },
+  "jurs_recursive_2023": {
+    "title": "Recursive Algorithmic Reasoning",
+    "arxiv_id": "2307.00337",
+    "found_venue": "LOG IN",
+    "found_year": 2023,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "bounsi_transformers_2024": {
+    "title": "Transformers meet Neural Algorithmic Reasoners",
+    "arxiv_id": "2406.09308",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "hersche_neuro-vector-symbolic_2023": {
+    "title": "A Neuro-vector-symbolic Architecture for Solving Raven's Progressive Matrices",
+    "arxiv_id": "2203.04571",
+    "found_venue": "Nature Machine Intelligence",
+    "found_year": 2022,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "ororbia_review_2024": {
+    "title": "A Review of Neuroscience-Inspired Machine Learning",
+    "arxiv_id": "2403.18929",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "velickovic_message_2022": {
+    "title": "Message passing all the way up",
+    "arxiv_id": "2202.11097",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "beck_xlstm_2024": {
+    "title": "xLSTM: Extended Long Short-Term Memory",
+    "arxiv_id": "2405.04517",
+    "found_venue": "Neural Information Processing Systems",
+    "found_year": 2024,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "wang_linformer_2020": {
+    "title": "Linformer: Self-Attention with Linear Complexity",
+    "arxiv_id": "2006.04768",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "li_few-shot_2023": {
+    "title": "Few-shot Multi-domain Knowledge Rearming for Context-aware Defence against Advanced Persistent Threats",
+    "arxiv_id": "2306.07685",
+    "found_venue": "International Conference on Smart Communications and Networking",
+    "found_year": 2023,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "graves_neural_2014": {
+    "title": "Neural Turing Machines",
+    "arxiv_id": "1410.5401",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "trask_neural_2018": {
+    "title": "Neural Arithmetic Logic Units",
+    "arxiv_id": "1808.00508",
+    "found_venue": "Neural Information Processing Systems",
+    "found_year": 2018,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "gogoi_adaptive_2022": {
+    "title": "Adaptive Prototypical Networks",
+    "arxiv_id": "2211.12479",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "salvatori_brain-inspired_2023": {
+    "title": "Brain-inspired computational intelligence via predictive coding",
+    "arxiv_id": null,
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null,
+    "_note": "no arXiv id parseable from .bib doi/url field, but DBLP title search (no id needed) confirmed no non-CoRR venue exists"
+  },
+  "gao_retrieval-augmented_2023": {
+    "title": "Retrieval-augmented generation for large language models: A survey",
+    "arxiv_id": null,
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null,
+    "_note": "no arXiv id parseable from .bib doi/url field, but DBLP title search (no id needed) confirmed no non-CoRR venue exists"
+  },
+  "santoro_relational_2018": {
+    "title": "Relational recurrent neural networks",
+    "arxiv_id": "1806.01822",
+    "found_venue": "Neural Information Processing Systems",
+    "found_year": 2018,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "pan_iot_2020": {
+    "title": "IoT Network Behavioral Fingerprint Inference with Limited Network Trace for Cyber Investigation: A Meta Learning Approach",
+    "arxiv_id": "2001.04705",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "romero_fitnets_2015": {
+    "title": "FitNets: Hints for Thin Deep Nets",
+    "arxiv_id": "1412.6550",
+    "found_venue": "International Conference on Learning Representations",
+    "found_year": 2014,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "khosla_survey_2023": {
+    "title": "Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications",
+    "arxiv_id": "2312.06141",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "altabaa_learning_2024": {
+    "title": "Learning Hierarchical Relational Representations through Relational Convolutions",
+    "arxiv_id": "2310.03240",
+    "found_venue": "Trans. Mach. Learn. Res.",
+    "found_year": 2023,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "zheng_attention_2024": {
+    "title": "Attention Heads of Large Language Models: A Survey",
+    "arxiv_id": "2409.03752",
+    "found_venue": "Patterns",
+    "found_year": 2024,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "hermann_distributed_2014": {
+    "title": "Distributed Representations for Compositional Semantics",
+    "arxiv_id": "1411.3146",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "gong_memorizing_2019": {
+    "title": "Memorizing Normality to Detect Anomaly: Memory-augmented Deep Autoencoder for Unsupervised Anomaly Detection",
+    "arxiv_id": "1904.02639",
+    "found_venue": "IEEE International Conference on Computer Vision",
+    "found_year": 2019,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "bronstein_geometric_2021": {
+    "title": "Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges",
+    "arxiv_id": "2104.13478",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "kerg_neural_2022": {
+    "title": "On Neural Architecture Inductive Biases for Relational Tasks",
+    "arxiv_id": "2206.05056",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "vinyals_matching_2017": {
+    "title": "Matching Networks for One Shot Learning",
+    "arxiv_id": "1606.04080",
+    "found_venue": "Neural Information Processing Systems",
+    "found_year": 2016,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "li_meta-sgd_2017": {
+    "title": "Meta-SGD: Learning to Learn Quickly for Few-Shot Learning",
+    "arxiv_id": "1707.09835",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "fortunato_generalization_2020": {
+    "title": "Generalization of Reinforcement Learners with Working and Episodic Memory",
+    "arxiv_id": "1910.13406",
+    "found_venue": "Neural Information Processing Systems",
+    "found_year": 2019,
+    "found_source": "s2",
+    "dblp_key": null
+  },
+  "gholamalinezhad_pooling_2020": {
+    "title": "Pooling Methods in Deep Neural Networks, a Review",
+    "arxiv_id": "2009.07485",
+    "found_venue": null,
+    "found_year": null,
+    "found_source": "confirmed_preprint_only",
+    "dblp_key": null
+  },
+  "mialon_augmented_2023": {
+    "title": "Augmented Language Models: a Survey",
+    "arxiv_id": "2302.07842",
+    "found_venue": "Trans. Mach. Learn. Res.",
+    "found_year": 2023,
+    "found_source": "s2",
+    "dblp_key": null
+  }
+}

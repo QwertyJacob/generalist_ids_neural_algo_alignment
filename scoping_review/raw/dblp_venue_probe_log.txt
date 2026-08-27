@@ -1,0 +1,45 @@
+DBLP venue-string probe log (2026-08-26)
+Purpose: empirically confirm the exact `venue` field string DBLP uses for
+each target venue, by looking up a known landmark paper from that venue,
+before relying on these strings for automated filtering.
+
+Query: "Neural Message Passing for Quantum Chemistry" (Gilmer et al.)
+  -> venue="ICML", year=2017, type=Conference and Workshop Papers   [CONFIRMED: ICML]
+  -> venue="CoRR" (arXiv duplicate record, ignored)
+
+Query: "DeepLog deep learning log" (Du et al.)
+  -> venue="CCS", year=2017, title="DeepLog: Anomaly Detection and
+     Diagnosis from System Logs through Deep Learning"              [CONFIRMED: CCS]
+
+Query: "Kitsune ensemble autoencoders online network intrusion"
+  -> venue="NDSS", year=2018                                        [CONFIRMED: NDSS]
+  -> venue="CoRR" (arXiv duplicate, ignored)
+
+Query: "TESSERACT Eliminating Experimental Bias Malware Classification"
+  -> venue="USENIX Security Symposium", year=2019                   [CONFIRMED: USENIX Security Symposium]
+
+Query: "Towards Evaluating Robustness Neural Networks Carlini"
+  -> venue="IEEE Symposium on Security and Privacy", year=2017      [CONFIRMED: IEEE Symposium on Security and Privacy]
+
+Query: "Attention is all you need Vaswani"
+  -> venue="NIPS", year=2017                                        [CONFIRMED: NIPS (pre-2019 naming)]
+
+Query: "Adam Method Stochastic Optimization Kingma"
+  -> venue="ICLR", year=2015                                        [CONFIRMED: ICLR]
+
+Query: "Dropout Simple Way Prevent Neural Networks Overfitting"
+  -> venue="J. Mach. Learn. Res.", year=2014                        [CONFIRMED: J. Mach. Learn. Res. (JMLR)]
+
+Query: "Discovering Symbolic Models Deep Learning Inductive Biases"
+  -> venue="NeurIPS", year=2020                                     [CONFIRMED: NeurIPS (post-2019 naming)]
+
+Query: "Emergent Abilities Large Language Models" (TMLR probe)
+  -> no exact-title match returned in top hits; TMLR venue string
+     NOT empirically confirmed. Using "Trans. Mach. Learn. Res." as a
+     best-effort guess pending a positive match. FLAGGED AS UNVERIFIED.
+
+Known gap: DBLP does not index COSYNE or CCN (Cognitive Computational
+Neuroscience) -- these are cognitive-science-community venues outside
+DBLP's CS bibliographic scope. Venue confirmation for neuroscience-track
+candidates therefore relies solely on arXiv self-reported comment/
+journal_ref metadata, which is a stated protocol limitation.

@@ -1,0 +1,167 @@
+OUT-OF-SCOPE CITATION SUMMARY -- 199 papers cited in the manuscript
+that are NOT at a venue on the current whitelist (post the 14-entry .bib fix)
+==============================================================================
+
+-- Top venues/venue families --
+  35  arXiv (preprint, per .bib record)
+  31  (no journal/booktitle/publisher field -- book/thesis/techreport/etc.)
+   9  IEEE Transactions (family, various titles)
+   4  MIT Press
+   4  Computer Networks
+   3  Proceedings of the AAAI Conference on Artificial Intelligence
+   3  Neurocomputing
+   2  PLoS computational biology
+   2  Neural computation
+   2  Science
+   2  Proceedings of the Annual Meeting of the Cognitive Science Society
+   2  Patterns
+   2  Electronics
+   2  Nature Machine Intelligence
+   1  2017 IEEE 60th international midwest symposium on circuits and systems (MWSCAS)
+   1  Journal of Neuroscience
+   1  Nature reviews neuroscience
+   1  Bulletin of the American Mathematical Society
+   1  International Conference on Smart Communications and Networking
+   1  Conference on Empirical Methods in Natural Language Processing
+   1  IEEE/ACM Transactions on Networking
+   1  Internet of Things
+   1  Cognitive Science
+   1  Approaches and Applications of Inductive Programming
+   1  Computational Science – ICCS 2024
+   1  International Conference on Agents and Artificial Intelligence
+   1  Proceedings of the IEEE/CVF international conference on computer vision
+   1  Proceedings of the IEEE international conference on computer vision
+   1  Computers, Materials \& Continua
+   1  Digital Discovery
+   1  2018 5th Asian Conference on Defense Technology (ACDT)
+   1  SN Computer Science
+   1  bioRxiv
+   1  Computers \& Security
+   1  2022 IEEE 19th International Conference on Mobile Ad Hoc and Smart Systems (MASS)
+   1  Proceedings of the 2021 IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining
+   1  Behavioral and brain sciences
+   1  Blockchain and Other Emerging Technologies for Digital Business Strategies
+   1  Artificial Neural Networks — ICANN 2001
+   1  Proceedings of the 20th ACM Conference on Embedded Networked Sensor Systems
+   1  ACM Computing Surveys
+   1  2022 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+   1  Frontiers in computational neuroscience
+   1  IEEE INFOCOM 2020 - IEEE Conference on Computer Communications
+   1  Computational Social Networks
+   1  Authorea Preprints
+   1  Allen Lane and Penguin Books, New York
+   1  Annual Meeting of the Cognitive Science Society
+   1  Digital Communications and Networks
+   1  Annals of the New York Academy of Sciences
+   1  Proceedings of the VLDB Endowment
+   1  Learning on Graphs Conference
+   1  J. Mach. Learn. Res.
+   1  Cognitive Neurodynamics
+   1  IEEE Internet of Things Journal
+   1  BioMed Research International
+   1  Foundations and Trends in Machine Learning
+   1  Proceedings of the IEEE International Conference on Computer Vision
+   1  Topics in Cognitive Science
+   1  23rd international symposium on research in attacks, intrusions and defenses (RAID 2020)
+   1  IEEE Computer Society
+   1  Psychological review
+   1  Proceedings of the Workshop on Autonomous Cybersecurity
+   1  Procedia Computer Science
+   1  Deep Neural Networks in a Mathematical Framework
+   1  The Semantic Web
+   1  Journal of Artificial Intelligence Research
+   1  Proceedings of the National Academy of Sciences
+   1  Defence Science Journal
+   1  Proceedings of the IEEE
+   1  Int J Multidiscip Res Growth Eval
+   1  Proceedings of the 18th International Conference on Availability, Reliability and Security
+   1  Machine Learning Meets Quantum Physics
+   1  Innovations in Computer Science and Engineering
+   1  Proceedings of Cyber-Physical Systems and Internet of Things Week 2023
+   1  Entropy
+   1  Information Systems Security
+   1  Automated Machine Learning
+   1  2024 IEEE/ACIS 27th International Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing (SNPD)
+   1  International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems
+   1  Proceedings of the IEEE conference on computer vision and pattern recognition
+   1  BlackboxNLP Workshop on Analyzing and Interpreting Neural Networks for NLP
+   1  2024 International Joint Conference on Neural Networks (IJCNN)
+   1  World Journal of Advanced Research and Reviews
+   1  Open Review
+   1  Cognitive computation
+   1  NOMS 2024-2024 IEEE Network Operations and Management Symposium
+   1  Scientific American
+   1  Information
+   1  Artificial intelligence
+   1  Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences
+   1  IEEE Access
+   1  Springer International Publishing
+   1  Nature Reviews Methods Primers
+   1  Artificial Intelligence Review
+   1  Elsevier
+   1  Magna Scientia Advanced Research and Reviews
+   1  IEEE Communications Surveys \& Tutorials
+   1  ACM Trans. Cyber-Phys. Syst.
+   1  Cerebral Cortex
+   1  Trends in Cognitive Sciences
+   1  Design Automation Conference
+   1  Proceedings of the Eleventh ACM International Conference on Web Search and Data Mining
+   1  Reliability Engineering \& System Safety
+   1  Computers \& Electrical Engineering
+   1  IEICE TRANSACTIONS on Information and Systems
+   1  Open Mind
+   1  AACL-IJCNLP
+   1  Springer Science \& Business Media
+   1  Artificial Intelligence and Cybersecurity
+
+-- Top authors (>=2 co-authorships in this set) --
+   6  Veličković, Petar
+   4  Rizzardi, Alessandra
+   4  Sicari, Sabrina
+   4  Coen-Porisini, Alberto
+   4  Bengio, Yoshua
+   3  Cohen, Jonathan D.
+   3  Tenenbaum, Joshua B.
+   3  Cevallos-Moreno, Jesus F.
+   3  Hinton, Geoffrey E.
+   3  Friston, Karl
+   3  Salvatori, Tommaso
+   2  European Commission
+   2  Frankland, Steven M.
+   2  Cohen, Taco
+   2  Dudzik, Andrew
+   2  Vanschoren, Joaquin
+   2  Hamrick, Jessica B.
+   2  Smolensky, Paul
+   2  Kanerva, Pentti
+   2  Rahimi, Abbas
+   2  O’Reilly, Randall C.
+   2  Hochreiter, Sepp
+   2  Segert, Simon
+   2  Wang, Haofen
+   2  Altabaa, Awni
+   2  Campbell, Declan
+   2  Russin, Jacob
+   2  Giallanza, Tyler
+   2  Lafferty, John
+   2  Wang, Junyao
+   2  Huang, Sitao
+   2  Willis, Chris
+   2  Palmer, Gregory
+   2  Mali, Ankur
+   2  Ororbia, Alexander
+   2  Millidge, Beren
+   2  Parr, Thomas
+   2  Wang, Jingyu
+   2  Liao, Jianxin
+   2  Feng, Shangbin
+   2  Luo, Minnan
+   2  Wang, Qi
+   2  Yu, Philip S.
+   2  Han, Jiawei
+   2  Tang, Binhui
+   2  Wang, Junfeng
+   2  Sato, Hiroshi
+   2  Kubo, Masao
+   2  Furlong, P. Michael
+   2  Kahneman, Daniel
