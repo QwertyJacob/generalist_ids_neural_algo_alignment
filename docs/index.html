@@ -12,17 +12,21 @@
 
 <header class="hero">
   <div class="wrap">
-    <div class="kicker"><span class="dot"></span>Review Article &middot; Cybersecurity &amp; Deep Learning</div>
+    <div class="kicker"><span class="dot"></span>Research Project &middot; Manuscript Under Review</div>
     <h1 class="title">Generalist Intrusion Detection through Neural Algorithmic Alignment</h1>
     <p class="subtitle">Vision, applications &amp; research challenges</p>
 
     <p class="authors">
       Jesus F. Cevallos&#8209;Moreno &middot;
-      <a href="mailto:alessandra.rizzardi@uninsubria.it">Alessandra Rizzardi</a> &middot;
-      Sabrina Sicari &middot;
+      Alessandra Rizzardi &middot;
+      <a href="mailto:sabrina.sicari@uninsubria.it">Sabrina Sicari</a> &middot;
       Alberto Coen&#8209;Porisini
     </p>
     <p class="affil">Dipartimento di Scienze Teoriche ed Applicate, Universit&agrave; degli Studi dell'Insubria &middot; Varese, Italy</p>
+
+    <div class="callout" style="margin: 6px 0 26px; max-width: 640px;">
+      <p>This is the project page for an ongoing research effort. The associated manuscript is <b>currently under peer review</b> at a Springer Nature journal; the material below reflects work in progress and is subject to change until publication.</p>
+    </div>
 
     <div class="badges">
       <span class="badge">📝 Manuscript under review</span>
@@ -32,7 +36,7 @@
 
     <div class="cta-row">
       <a class="btn primary" href="#abstract">Read the abstract ↓</a>
-      <a class="btn" href="#taxonomy">Explore the taxonomy</a>
+      <a class="btn" href="#outline">See the paper outline</a>
       <a class="btn" href="#cite">Cite this work</a>
     </div>
   </div>
@@ -43,7 +47,6 @@
     <a href="#abstract">Abstract</a>
     <a href="#contributions">Contributions</a>
     <a href="#overview">Overview</a>
-    <a href="#taxonomy">Taxonomy</a>
     <a href="#outline">Paper outline</a>
     <a href="#research">Research directions</a>
     <a href="#complementary">Complementary material</a>
@@ -110,65 +113,9 @@
     </div>
   </section>
 
-  <section id="taxonomy">
-    <div class="wrap-wide">
-      <div class="section-num">04</div>
-      <h2 class="section-title">A taxonomy of algorithmic inductive biases</h2>
-      <p class="section-lede">Classical algorithmic design defines an algorithm as the interplay between a set of <b>rules</b> (the logic) and a set of <b>variables</b> (the data structures) upon which those rules operate. This distinction yields two primary pathways for injecting algorithmic structure into deep learning.</p>
-
-      <div class="taxonomy">
-        <div class="tax-col rules">
-          <span class="tax-tag">Pathway A &middot; Isomorphism</span>
-          <h3>Rule learning</h3>
-          <p>Networks that only memorise input/output pairs act as lookup tables (<i>shortcut learning</i>). To reason instead of remembering, a network's transformations must be structurally <b>isomorphic</b> to the logical rules of the target algorithm.</p>
-          <ul class="tax-list">
-            <li><span class="mono-tag">Architecture</span> Group invariance &amp; equivariance, forced input interactions</li>
-            <li><span class="mono-tag">Training</span> Curriculum learning, meta-learning, hint-based supervision</li>
-            <li><span class="mono-tag">Composite</span> Message-passing, neural algorithmic reasoning, relational convolutions</li>
-          </ul>
-          <div class="fig-block">
-            <figure>
-              <img src="assets/figures/basic_rule_learning.png" alt="Architectural and training inductive biases for rule-learning in neural networks, with representative example models." loading="lazy">
-              <figcaption><b>Figure 2.</b> Algorithmic inductive biases for rule-learning, divided into architectural and training inductive biases, with representative examples.</figcaption>
-            </figure>
-          </div>
-          <div class="fig-block">
-            <figure>
-              <img src="assets/figures/composite_rule_learning.png" alt="Composite frameworks combining training and architectural inductive biases for efficient algorithmic reasoning over complex scenarios." loading="lazy">
-              <figcaption><b>Figure 3.</b> Combinations of training and architectural inductive biases for rule learning generate frameworks for efficient algorithmic reasoning over complex scenarios.</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="tax-col vars">
-          <span class="tax-tag">Pathway B &middot; Indirection</span>
-          <h3>Variable-binding</h3>
-          <p>General computation manipulates data by its <b>role</b>, not its specific value. Standard networks entangle logic and data; variable-binding mechanisms decouple algorithmic processing from the concrete examples seen during training.</p>
-          <ul class="tax-list">
-            <li><span class="mono-tag">Geometric</span> Distributed &amp; compositional (conjunctive) representations</li>
-            <li><span class="mono-tag">Associative</span> Recurrence, attention, memory-augmented networks</li>
-            <li><span class="mono-tag">Composite</span> Working &amp; episodic memory interleaving, hybrid binding</li>
-          </ul>
-          <div class="fig-block">
-            <figure>
-              <img src="assets/figures/basic_variable_binding.png" alt="Architectural inductive biases enabling variable-binding behaviour in neural networks, geometric and associative approaches." loading="lazy">
-              <figcaption><b>Figure 4.</b> The proposed algorithmic inductive biases for enabling variable-binding behaviour.</figcaption>
-            </figure>
-          </div>
-          <div class="fig-block">
-            <figure>
-              <img src="assets/figures/composite_variable_binding.png" alt="Geometric and associative approaches combined to leverage an interleave between working memory and episodic memory in neural networks." loading="lazy">
-              <figcaption><b>Figure 5.</b> Geometric and associative approaches are combined to leverage an interleave between short-term (<i>working</i>) memory and long-term (<i>episodic</i>) memory in neural networks.</figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section id="outline">
     <div class="wrap">
-      <div class="section-num">05</div>
+      <div class="section-num">04</div>
       <h2 class="section-title">Paper outline</h2>
       <p class="section-lede">The manuscript is organised into six parts, moving from foundations to concrete research directions.</p>
       <ul class="outline">
@@ -220,7 +167,7 @@
 
   <section id="research">
     <div class="wrap">
-      <div class="section-num">06</div>
+      <div class="section-num">05</div>
       <h2 class="section-title">Research directions</h2>
       <p class="section-lede">Two promising avenues for extending the algorithmic alignment of intrusion detection systems are outlined in the discussion.</p>
       <div class="cards">
@@ -245,7 +192,7 @@
 
   <section id="complementary">
     <div class="wrap">
-      <div class="section-num">07</div>
+      <div class="section-num">06</div>
       <h2 class="section-title">Complementary material</h2>
       <p class="section-lede">The taxonomy in this paper was built from the authors' domain expertise. To check how well it reflects the top tier of the relevant literature, a bounded, reproducible literature-coverage search was run afterwards &mdash; scripted queries against arXiv, Semantic Scholar and DBLP, screened by a fixed venue allow-list. The full report, the browsable list of all 218 papers it surfaced, and the scripts themselves are published as complementary material.</p>
       <div class="cards">
@@ -274,7 +221,7 @@
 
   <section id="cite">
     <div class="wrap">
-      <div class="section-num">08</div>
+      <div class="section-num">07</div>
       <h2 class="section-title">Cite this work</h2>
       <p class="section-lede">This manuscript is currently under review. A finalised citation (with volume, pages, and DOI) will be posted here upon publication &mdash; the entry below reflects the submitted version.</p>
       <div class="cite-box">
@@ -297,13 +244,13 @@
 
   <section id="authors">
     <div class="wrap">
-      <div class="section-num">09</div>
+      <div class="section-num">08</div>
       <h2 class="section-title">Authors</h2>
       <p class="section-lede">Dipartimento di Scienze Teoriche ed Applicate, Universit&agrave; degli Studi dell'Insubria &middot; Via O. Rossi, 9, 21100 Varese, Italy</p>
       <div class="people">
         <div class="person">
           <div class="pname">Jesus F. Cevallos-Moreno</div>
-          <div class="prole">Corresponding author</div>
+          <div class="prole">Author</div>
           <a href="mailto:jf.cevallosmoreno@uninsubria.it">jf.cevallosmoreno@uninsubria.it</a>
         </div>
         <div class="person">
@@ -313,7 +260,7 @@
         </div>
         <div class="person">
           <div class="pname">Sabrina Sicari</div>
-          <div class="prole">Author</div>
+          <div class="prole">Corresponding author</div>
           <a href="mailto:sabrina.sicari@uninsubria.it">sabrina.sicari@uninsubria.it</a>
         </div>
         <div class="person">
