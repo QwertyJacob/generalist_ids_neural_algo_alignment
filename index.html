@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Generalist Intrusion Detection through Neural Algorithmic Alignment</title>
+<meta name="description" content="Vision, applications & research challenges for algorithmic inductive biases in deep learning-based intrusion detection.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+<style>
+  :root{
+    --bg: #f7f7f5;
+    --bg-elevated: #ffffff;
+    --text: #1c1c1e;
+    --text-muted: #55565c;
+    --border: #e2e1dc;
+    --accent: #a13d2f;
+    --accent-soft: #f3e4de;
+    --accent-2: #2f5d62;
+    --accent-2-soft: #e2ece9;
+    --code-bg: #f0efe9;
+    --shadow: 0 1px 3px rgba(20,20,20,0.06), 0 8px 24px rgba(20,20,20,0.05);
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg: #16171a;
+      --bg-elevated: #1e2023;
+      --text: #ecebe7;
+      --text-muted: #a7a7ad;
+      --border: #303236;
+      --accent: #e29383;
+      --accent-soft: #33221f;
+      --accent-2: #8fc7c0;
+      --accent-2-soft: #1c2c2b;
+      --code-bg: #232427;
+      --shadow: 0 1px 3px rgba(0,0,0,0.4), 0 8px 24px rgba(0,0,0,0.35);
+    }
+  }
+  *{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+  body{
+    margin:0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a{ color: var(--accent-2); }
+  a:hover{ text-decoration: none; }
+  .wrap{ max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  .wrap-wide{ max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+  /* ---------- Hero ---------- */
+  header.hero{
+    padding: 72px 0 48px;
+    border-bottom: 1px solid var(--border);
+    background:
+      radial-gradient(1200px 400px at 15% -10%, var(--accent-soft), transparent 60%),
+      radial-gradient(1000px 380px at 100% -20%, var(--accent-2-soft), transparent 55%);
+  }
+  .kicker{
+    font-family: var(--mono);
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 18px;
+    display:flex;
+    align-items:center;
+    gap: 10px;
+  }
+  .kicker .dot{ width:6px; height:6px; border-radius:50%; background: var(--accent); display:inline-block; }
+  h1.title{
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(1.9rem, 4vw, 2.7rem);
+    line-height: 1.18;
+    margin: 0 0 10px;
+    letter-spacing: -0.01em;
+  }
+  .subtitle{
+    font-family: var(--serif);
+    font-style: italic;
+    color: var(--text-muted);
+    font-size: clamp(1.05rem, 2vw, 1.25rem);
+    margin: 0 0 28px;
+  }
+  .authors{
+    font-size: 1rem;
+    margin-bottom: 6px;
+  }
+  .authors a{ color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--text-muted); }
+  .authors a:hover{ color: var(--accent-2); border-color: var(--accent-2); }
+  .affil{
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    margin-bottom: 28px;
+  }
+  .badges{ display:flex; flex-wrap: wrap; gap: 10px; margin-bottom: 30px; }
+  .badge{
+    display:inline-flex; align-items:center; gap:6px;
+    font-family: var(--mono);
+    font-size: 0.76rem;
+    padding: 5px 11px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    color: var(--text-muted);
+  }
+  .cta-row{ display:flex; flex-wrap: wrap; gap: 12px; }
+  .btn{
+    display:inline-flex; align-items:center; gap: 8px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    color: var(--text);
+    box-shadow: var(--shadow);
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  .btn:hover{ transform: translateY(-1px); border-color: var(--accent-2); text-decoration:none; }
+  .btn.primary{ background: var(--accent); border-color: var(--accent); color: #fff8f6; }
+  .btn.primary:hover{ border-color: var(--accent); }
+
+  /* ---------- Nav ---------- */
+  nav.toc{
+    position: sticky; top: 0; z-index: 10;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  nav.toc .wrap-wide{
+    display:flex; gap: 22px; overflow-x:auto;
+    padding-top:12px; padding-bottom:12px;
+    scrollbar-width: none;
+  }
+  nav.toc .wrap-wide::-webkit-scrollbar{ display:none; }
+  nav.toc a{
+    white-space:nowrap;
+    color: var(--text-muted);
+    text-decoration:none;
+    font-size: 0.86rem;
+    font-weight: 600;
+    letter-spacing:0.01em;
+  }
+  nav.toc a:hover{ color: var(--accent); }
+
+  /* ---------- Sections ---------- */
+  main section{ padding: 56px 0; border-bottom: 1px solid var(--border); }
+  main section:last-of-type{ border-bottom: none; }
+  h2.section-title{
+    font-family: var(--serif);
+    font-size: 1.6rem;
+    margin: 0 0 6px;
+    letter-spacing: -0.01em;
+  }
+  .section-num{
+    font-family: var(--mono);
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+  .section-lede{ color: var(--text-muted); margin: 0 0 30px; max-width: 680px; }
+
+  p{ margin: 0 0 16px; }
+  .prose p{ max-width: 720px; }
+
+  figure{ margin: 0; }
+  figure img{
+    width: 100%;
+    display:block;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #fff;
+    box-shadow: var(--shadow);
+  }
+  figcaption{
+    font-size: 0.86rem;
+    color: var(--text-muted);
+    margin-top: 12px;
+    line-height: 1.55;
+  }
+  figcaption b{ color: var(--text); }
+
+  .cover-figure{ margin: 8px 0 6px; }
+
+  /* Contribution cards */
+  .cards{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 8px;
+  }
+  @media (max-width: 760px){ .cards{ grid-template-columns: 1fr; } }
+  .card{
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px 20px;
+    box-shadow: var(--shadow);
+  }
+  .card .num{
+    font-family: var(--serif);
+    font-style: italic;
+    color: var(--accent);
+    font-size: 1.6rem;
+    display:block;
+    margin-bottom: 8px;
+  }
+  .card h3{ margin: 0 0 8px; font-size: 1.02rem; }
+  .card p{ margin: 0; color: var(--text-muted); font-size: 0.92rem; }
+
+  /* Taxonomy split */
+  .taxonomy{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 26px;
+    margin-top: 34px;
+  }
+  @media (max-width: 760px){ .taxonomy{ grid-template-columns: 1fr; } }
+  .tax-col{
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: var(--shadow);
+  }
+  .tax-col h3{
+    font-family: var(--serif);
+    font-size: 1.2rem;
+    margin: 0 0 4px;
+  }
+  .tax-col .tax-tag{
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-weight: 700;
+  }
+  .tax-col.rules .tax-tag{ color: var(--accent); }
+  .tax-col.vars .tax-tag{ color: var(--accent-2); }
+  .tax-col p{ color: var(--text-muted); font-size: 0.94rem; }
+  .tax-list{ list-style:none; margin: 16px 0 0; padding:0; }
+  .tax-list li{
+    padding: 9px 0;
+    border-top: 1px solid var(--border);
+    font-size: 0.9rem;
+    display:flex; gap:10px; align-items:baseline;
+  }
+  .tax-list li:first-child{ border-top:none; }
+  .tax-list .mono-tag{
+    font-family: var(--mono); font-size: 0.72rem;
+    color: var(--text-muted); flex:none; width: 92px;
+  }
+
+  /* Figure gallery within taxonomy */
+  .fig-block{ margin-top: 20px; }
+  .fig-block:first-of-type{ margin-top: 20px; }
+
+  /* Outline / accordion-like list */
+  .outline{ list-style:none; margin:0; padding:0; counter-reset: sec; }
+  .outline li{
+    counter-increment: sec;
+    padding: 20px 0;
+    border-top: 1px solid var(--border);
+    display:grid;
+    grid-template-columns: 90px 1fr;
+    gap: 20px;
+  }
+  .outline li:first-child{ border-top:none; }
+  @media (max-width: 640px){ .outline li{ grid-template-columns: 1fr; gap: 6px; } }
+  .outline .oi-num{
+    font-family: var(--serif);
+    font-style: italic;
+    color: var(--accent);
+    font-size: 1.5rem;
+  }
+  .outline h4{ margin: 0 0 6px; font-size: 1.05rem; }
+  .outline p{ margin:0; color: var(--text-muted); font-size: 0.92rem; max-width: 620px; }
+
+  /* Citation box */
+  .cite-box{
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px;
+  }
+  .cite-box pre{
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    white-space: pre-wrap;
+    word-break: break-word;
+    color: var(--text);
+  }
+  .cite-head{
+    display:flex; justify-content: space-between; align-items:center; gap: 12px;
+    margin-bottom: 14px;
+  }
+  .copy-btn{
+    font-family: var(--mono);
+    font-size: 0.74rem;
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    color: var(--text-muted);
+    border-radius: 6px;
+    padding: 6px 10px;
+    cursor: pointer;
+  }
+  .copy-btn:hover{ color: var(--accent-2); border-color: var(--accent-2); }
+  .copy-btn.copied{ color: var(--accent-2); }
+
+  /* Authors grid */
+  .people{
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+  }
+  .person{
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    border-radius: 12px;
+    padding: 16px 18px;
+    box-shadow: var(--shadow);
+  }
+  .person .pname{ font-weight: 700; font-size: 0.95rem; }
+  .person .prole{ font-size: 0.78rem; color: var(--accent); font-family: var(--mono); margin: 4px 0 8px; }
+  .person a{ font-size: 0.82rem; word-break: break-all; }
+
+  footer{
+    padding: 40px 0 60px;
+    text-align:center;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+  footer a{ color: var(--text-muted); }
+  footer .heart{ color: var(--accent); }
+
+  .keywords{ display:flex; flex-wrap:wrap; gap:8px; margin-top: 14px; }
+  .kw{
+    font-size: 0.78rem;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: var(--accent-2-soft);
+    color: var(--accent-2);
+    font-family: var(--mono);
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker"><span class="dot"></span>Review Article &middot; Cybersecurity &amp; Deep Learning</div>
+    <h1 class="title">Generalist Intrusion Detection through Neural Algorithmic Alignment</h1>
+    <p class="subtitle">Vision, applications &amp; research challenges</p>
+
+    <p class="authors">
+      Jesus F. Cevallos&#8209;Moreno &middot;
+      <a href="mailto:alessandra.rizzardi@uninsubria.it">Alessandra Rizzardi</a> &middot;
+      Sabrina Sicari &middot;
+      Alberto Coen&#8209;Porisini
+    </p>
+    <p class="affil">Dipartimento di Scienze Teoriche ed Applicate, Universit&agrave; degli Studi dell'Insubria &middot; Varese, Italy</p>
+
+    <div class="badges">
+      <span class="badge">📝 Manuscript under review</span>
+      <span class="badge">🧠 Algorithmic Inductive Biases</span>
+      <span class="badge">🔐 Cyber-Intrusion Detection</span>
+    </div>
+
+    <div class="cta-row">
+      <a class="btn primary" href="#abstract">Read the abstract ↓</a>
+      <a class="btn" href="#taxonomy">Explore the taxonomy</a>
+      <a class="btn" href="#cite">Cite this work</a>
+    </div>
+  </div>
+</header>
+
+<nav class="toc">
+  <div class="wrap-wide">
+    <a href="#abstract">Abstract</a>
+    <a href="#contributions">Contributions</a>
+    <a href="#overview">Overview</a>
+    <a href="#taxonomy">Taxonomy</a>
+    <a href="#outline">Paper outline</a>
+    <a href="#research">Research directions</a>
+    <a href="#cite">Cite</a>
+    <a href="#authors">Authors</a>
+  </div>
+</nav>
+
+<main>
+
+  <section id="abstract">
+    <div class="wrap">
+      <div class="section-num">01</div>
+      <h2 class="section-title">Abstract</h2>
+      <div class="prose">
+        <p>Intelligent environments increasingly rely on deep learning-based intrusion detection systems to safeguard interconnected sensors, actuators, and processing nodes. While current approaches predominantly rely on massively scaling neural network sizes, limited gains are observed in open-world deployment due to poor out-of-distribution generalisation, excessive data requirements, and lack of interpretable decision-making &mdash; critical barriers in real-world cybersecurity contexts.</p>
+        <p>This work provides an in-depth review of <b>algorithmic inductive biases</b> that enable principled deep learning for intrusion detection, decomposing neural network design into two fundamental algorithmic components: <b>rule learning</b> and <b>variable-binding</b>. Rule learning progresses from basic architectural symmetries (invariance, equivariance) through training strategies (meta-learning, curriculum learning) to composite frameworks (message-passing, neural algorithmic reasoning). Variable-binding advances from geometric representations (distributed and compositional codes) to associative mechanisms (recurrence, attention, memory augmentation), establishing a progression from simple operators to complex reasoning architectures.</p>
+        <p>Drawing on evidence from state-of-the-art intrusion detection systems across diverse network scenarios &mdash; from IoT to cyber-physical systems &mdash; this paper demonstrates how these inductive biases improve data efficiency and, crucially, out-of-distribution generalisation whilst maintaining interpretability through explicit algorithmic alignment. The envisioned taxonomy provides concrete guidance for cybersecurity researchers to move beyond heuristic scaling towards reliable, adaptive, and explainable AI-based defensive systems suitable for heterogeneous intelligent environments.</p>
+        <div class="keywords">
+          <span class="kw">Inductive biases</span>
+          <span class="kw">Algorithmic reasoning</span>
+          <span class="kw">Abstract reasoning</span>
+          <span class="kw">Generalisation</span>
+          <span class="kw">Cyber-intrusion detection</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contributions">
+    <div class="wrap">
+      <div class="section-num">02</div>
+      <h2 class="section-title">Main contributions</h2>
+      <p class="section-lede">This review offers a principled foundation for designing the next generation of data- and computation-efficient, DL-based cyber-defensive systems.</p>
+      <div class="cards">
+        <div class="card">
+          <span class="num">I</span>
+          <h3>A map from neurons to logic</h3>
+          <p>A clear mapping of neural operators, layers, architectures and training techniques onto abstract programming concepts, clarifying their algorithmic roles.</p>
+        </div>
+        <div class="card">
+          <span class="num">II</span>
+          <h3>A structured decomposition</h3>
+          <p>Of <i>algorithmic alignment</i> &mdash; the strategies in deep learning that allow abstraction and reasoning to emerge from simple components.</p>
+        </div>
+        <div class="card">
+          <span class="num">III</span>
+          <h3>A distillation for intrusion detection</h3>
+          <p>Of algorithmic inductive biases from the current landscape of DL-based cyber-intrusion detection, identifying the key benefits of each.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap-wide">
+      <div class="section-num">03</div>
+      <h2 class="section-title">The big picture</h2>
+      <p class="section-lede">Generalist intrusion detection pipelines combine neural operators, layers, modules, and training paradigms to overcome the unstructured, brute-force scaling of neural networks and their training data.</p>
+      <figure class="cover-figure">
+        <img src="assets/figures/cover.png" alt="Overview diagram: generalist intrusion detection pipelines combined with neural operators, layers, modules, and training paradigms, contrasting brute-force scaling with algorithmic inductive biases." loading="lazy">
+        <figcaption><b>Figure 1.</b> Generalist intrusion detection pipelines combined with neural operators, layers, modules, and training paradigms in order to solve the unstructured, massive scaling of neural networks and related training data.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="taxonomy">
+    <div class="wrap-wide">
+      <div class="section-num">04</div>
+      <h2 class="section-title">A taxonomy of algorithmic inductive biases</h2>
+      <p class="section-lede">Classical algorithmic design defines an algorithm as the interplay between a set of <b>rules</b> (the logic) and a set of <b>variables</b> (the data structures) upon which those rules operate. This distinction yields two primary pathways for injecting algorithmic structure into deep learning.</p>
+
+      <div class="taxonomy">
+        <div class="tax-col rules">
+          <span class="tax-tag">Pathway A &middot; Isomorphism</span>
+          <h3>Rule learning</h3>
+          <p>Networks that only memorise input/output pairs act as lookup tables (<i>shortcut learning</i>). To reason instead of remembering, a network's transformations must be structurally <b>isomorphic</b> to the logical rules of the target algorithm.</p>
+          <ul class="tax-list">
+            <li><span class="mono-tag">Architecture</span> Group invariance &amp; equivariance, forced input interactions</li>
+            <li><span class="mono-tag">Training</span> Curriculum learning, meta-learning, hint-based supervision</li>
+            <li><span class="mono-tag">Composite</span> Message-passing, neural algorithmic reasoning, relational convolutions</li>
+          </ul>
+          <div class="fig-block">
+            <figure>
+              <img src="assets/figures/basic_rule_learning.png" alt="Architectural and training inductive biases for rule-learning in neural networks, with representative example models." loading="lazy">
+              <figcaption><b>Figure 2.</b> Algorithmic inductive biases for rule-learning, divided into architectural and training inductive biases, with representative examples.</figcaption>
+            </figure>
+          </div>
+          <div class="fig-block">
+            <figure>
+              <img src="assets/figures/composite_rule_learning.png" alt="Composite frameworks combining training and architectural inductive biases for efficient algorithmic reasoning over complex scenarios." loading="lazy">
+              <figcaption><b>Figure 3.</b> Combinations of training and architectural inductive biases for rule learning generate frameworks for efficient algorithmic reasoning over complex scenarios.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="tax-col vars">
+          <span class="tax-tag">Pathway B &middot; Indirection</span>
+          <h3>Variable-binding</h3>
+          <p>General computation manipulates data by its <b>role</b>, not its specific value. Standard networks entangle logic and data; variable-binding mechanisms decouple algorithmic processing from the concrete examples seen during training.</p>
+          <ul class="tax-list">
+            <li><span class="mono-tag">Geometric</span> Distributed &amp; compositional (conjunctive) representations</li>
+            <li><span class="mono-tag">Associative</span> Recurrence, attention, memory-augmented networks</li>
+            <li><span class="mono-tag">Composite</span> Working &amp; episodic memory interleaving, hybrid binding</li>
+          </ul>
+          <div class="fig-block">
+            <figure>
+              <img src="assets/figures/basic_variable_binding.png" alt="Architectural inductive biases enabling variable-binding behaviour in neural networks, geometric and associative approaches." loading="lazy">
+              <figcaption><b>Figure 4.</b> The proposed algorithmic inductive biases for enabling variable-binding behaviour.</figcaption>
+            </figure>
+          </div>
+          <div class="fig-block">
+            <figure>
+              <img src="assets/figures/composite_variable_binding.png" alt="Geometric and associative approaches combined to leverage an interleave between working memory and episodic memory in neural networks." loading="lazy">
+              <figcaption><b>Figure 5.</b> Geometric and associative approaches are combined to leverage an interleave between short-term (<i>working</i>) memory and long-term (<i>episodic</i>) memory in neural networks.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="outline">
+    <div class="wrap">
+      <div class="section-num">05</div>
+      <h2 class="section-title">Paper outline</h2>
+      <p class="section-lede">The manuscript is organised into six parts, moving from foundations to concrete research directions.</p>
+      <ul class="outline">
+        <li>
+          <span class="oi-num">1</span>
+          <div>
+            <h4>Introduction &amp; Related Works</h4>
+            <p>Positions the review against surveys of inductive biases, relational reasoning, and DL-based cyber-defence, arguing for a shift from heuristic scaling toward principled algorithmic reasoning.</p>
+          </div>
+        </li>
+        <li>
+          <span class="oi-num">2</span>
+          <div>
+            <h4>Preliminaries</h4>
+            <p>Frames deep learning as high-dimensional <i>program induction</i>: an artificial neural network is a composition of vector-space transformations, bridged to a real-world domain by input/output maps, and shaped by inductive biases that narrow the search for its optimal parameters. Includes a PRISMA-ScR literature-coverage validation of the taxonomy.</p>
+          </div>
+        </li>
+        <li>
+          <span class="oi-num">3</span>
+          <div>
+            <h4>Rule Learning</h4>
+            <p>Surveys layer symmetries and forced interactions (invariance, equivariance), training-time inductive biases (curriculum and meta-learning), and composite frameworks such as message-passing and neural algorithmic reasoning, with applications to autonomous cyber-defence agents.</p>
+          </div>
+        </li>
+        <li>
+          <span class="oi-num">4</span>
+          <div>
+            <h4>Variable-Binding</h4>
+            <p>Surveys geometric (distributed vs. compositional) representations and associative mechanisms &mdash; recurrence, attention, memory-augmented neural networks &mdash; culminating in composite architectures that interleave working and episodic memory.</p>
+          </div>
+        </li>
+        <li>
+          <span class="oi-num">5</span>
+          <div>
+            <h4>Discussion</h4>
+            <p>Discusses the scope and limitations of a purely sub-symbolic taxonomy, outlines two research avenues &mdash; dynamic representational machinery and hybrid binding frameworks &mdash; and surveys ongoing international research projects in AI-based cybersecurity.</p>
+          </div>
+        </li>
+        <li>
+          <span class="oi-num">6</span>
+          <div>
+            <h4>Conclusions</h4>
+            <p>Argues that shifting from heuristic scaling toward principled algorithmic inductive biases is essential for overcoming data-inefficiency and out-of-distribution generalisation failures in open-world cybersecurity environments.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="research">
+    <div class="wrap">
+      <div class="section-num">06</div>
+      <h2 class="section-title">Research directions</h2>
+      <p class="section-lede">Two promising avenues for extending the algorithmic alignment of intrusion detection systems are outlined in the discussion.</p>
+      <div class="cards">
+        <div class="card">
+          <span class="num">→</span>
+          <h3>Dynamic representational machinery</h3>
+          <p>Fast, context-driven reorganisation of representations &mdash; inspired by hippocampal complementary learning systems and predictive coding &mdash; to overcome the <i>curse of generalisation</i> that limits how many elements a fixed representation can compose.</p>
+        </div>
+        <div class="card">
+          <span class="num">→</span>
+          <h3>Hybrid binding frameworks</h3>
+          <p>Combining the relational bottleneck with memory-augmented networks (e.g. Emergent Symbol Binding Networks) to force explicit indirection, whose benefits for intrusion detection remain largely unexplored.</p>
+        </div>
+        <div class="card">
+          <span class="num">→</span>
+          <h3>Ongoing funded initiatives</h3>
+          <p>The paper surveys active programmes &mdash; including Horizon Europe's KINAITICS, AIAS, SYNAPSE, AI4CYBER and Sec4AI4Sec, and US/CCI and Australian initiatives &mdash; as collaboration opportunities for applying these inductive biases.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cite">
+    <div class="wrap">
+      <div class="section-num">07</div>
+      <h2 class="section-title">Cite this work</h2>
+      <p class="section-lede">This manuscript is currently under review. A finalised citation (with volume, pages, and DOI) will be posted here upon publication &mdash; the entry below reflects the submitted version.</p>
+      <div class="cite-box">
+        <div class="cite-head">
+          <strong style="font-family:var(--mono); font-size:0.8rem; color:var(--text-muted);">BibTeX</strong>
+          <button class="copy-btn" onclick="copyCite(this)">Copy</button>
+        </div>
+        <pre id="bibtex">@article{cevallosmoreno_generalist_2026,
+  title   = {Generalist Intrusion Detection through Neural Algorithmic
+             Alignment: vision, applications \& research challenges},
+  author  = {Cevallos-Moreno, Jesus F. and Rizzardi, Alessandra and
+             Sicari, Sabrina and Coen-Porisini, Alberto},
+  year    = {2026},
+  note    = {Manuscript under review},
+  institution = {Universit\`a degli Studi dell'Insubria}
+}</pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="authors">
+    <div class="wrap">
+      <div class="section-num">08</div>
+      <h2 class="section-title">Authors</h2>
+      <p class="section-lede">Dipartimento di Scienze Teoriche ed Applicate, Universit&agrave; degli Studi dell'Insubria &middot; Via O. Rossi, 9, 21100 Varese, Italy</p>
+      <div class="people">
+        <div class="person">
+          <div class="pname">Jesus F. Cevallos-Moreno</div>
+          <div class="prole">Corresponding author</div>
+          <a href="mailto:jf.cevallosmoreno@uninsubria.it">jf.cevallosmoreno@uninsubria.it</a>
+        </div>
+        <div class="person">
+          <div class="pname">Alessandra Rizzardi</div>
+          <div class="prole">Author</div>
+          <a href="mailto:alessandra.rizzardi@uninsubria.it">alessandra.rizzardi@uninsubria.it</a>
+        </div>
+        <div class="person">
+          <div class="pname">Sabrina Sicari</div>
+          <div class="prole">Author</div>
+          <a href="mailto:sabrina.sicari@uninsubria.it">sabrina.sicari@uninsubria.it</a>
+        </div>
+        <div class="person">
+          <div class="pname">Alberto Coen-Porisini</div>
+          <div class="prole">Author</div>
+          <a href="mailto:alberto.coenporisini@uninsubria.it">alberto.coenporisini@uninsubria.it</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Cevallos-Moreno, Rizzardi, Sicari &amp; Coen-Porisini &middot; Universit&agrave; degli Studi dell'Insubria</p>
+    <p>Project page for the manuscript <i>&ldquo;Generalist Intrusion Detection through Neural Algorithmic Alignment&rdquo;</i>.</p>
+  </div>
+</footer>
+
+<script>
+function copyCite(btn){
+  var text = document.getElementById('bibtex').innerText;
+  navigator.clipboard.writeText(text).then(function(){
+    var old = btn.textContent;
+    btn.textContent = 'Copied ✓';
+    btn.classList.add('copied');
+    setTimeout(function(){ btn.textContent = old; btn.classList.remove('copied'); }, 1800);
+  });
+}
+</script>
+
+</body>
+</html>
