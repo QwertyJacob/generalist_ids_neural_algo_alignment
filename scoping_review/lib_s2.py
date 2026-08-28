@@ -9,7 +9,7 @@ import requests
 
 BASE = "https://api.semanticscholar.org/graph/v1"
 
-_KEY_PATH = os.path.join(os.path.dirname(__file__), "..", "unversioned", ".sematic_scholar_api_key")
+_KEY_PATH = os.path.join(os.path.dirname(__file__), "..", "..", "unversioned", ".sematic_scholar_api_key")
 with open(_KEY_PATH) as _f:
     API_KEY = _f.read().strip()
 
